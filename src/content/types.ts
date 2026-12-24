@@ -1,0 +1,84 @@
+export type MysteryCategory =
+  | 'murmures-du-vivant'
+  | 'musiques-de-la-maison'
+  | 'matieres-qui-parlent'
+  | 'petites-meteorologies'
+  | 'gestes-ordinaires'
+  | 'resonances-urbaines'
+  | 'sons-presque-invisibles';
+
+export const CATEGORY_LABELS: Record<MysteryCategory, string> = {
+  'murmures-du-vivant': 'Les murmures du vivant',
+  'musiques-de-la-maison': 'Les musiques de la maison',
+  'matieres-qui-parlent': 'Les matières qui parlent',
+  'petites-meteorologies': 'Les petites météorologies',
+  'gestes-ordinaires': 'Les gestes ordinaires',
+  'resonances-urbaines': 'Les résonances urbaines',
+  'sons-presque-invisibles': 'Les sons presque invisibles',
+};
+
+/** Sept zones de coloration du papillon, une par mystère de la saison. */
+export type ButterflyZone =
+  | 'aile-gauche-haute'
+  | 'aile-gauche-basse'
+  | 'aile-droite-haute'
+  | 'aile-droite-basse'
+  | 'corps'
+  | 'antennes'
+  | 'halo';
+
+export const BUTTERFLY_ZONES: ButterflyZone[] = [
+  'aile-gauche-haute',
+  'aile-gauche-basse',
+  'aile-droite-haute',
+  'aile-droite-basse',
+  'corps',
+  'antennes',
+  'halo',
+];
+
+export interface MysteryOption {
+  id: string;
+  label: string;
+}
+
+export interface Credits {
+  title: string;
+  author: string;
+  source: string;
+  url: string;
+  license: string;
+  licenseUrl: string;
+}
+
+export interface Mystery {
+  id: string;
+  seasonId: string;
+  order: number;
+  title: string;
+  sourceName: string;
+  audioSrc: string;
+  mysteryStart: number;
+  mysteryEnd: number;
+  contemplationStart: number;
+  contemplationEnd: number;
+  options: MysteryOption[];
+  correctOptionId: string;
+  poeticSentence: string;
+  resonanceWords: string[];
+  realWorldInvitation: string;
+  butterflyColor: string;
+  butterflyZone: ButterflyZone;
+  category: MysteryCategory;
+  credits: Credits;
+  /** Indice textuel facultatif pour les personnes qui n'entendent pas ce son. */
+  listeningHint?: string;
+}
+
+export interface Season {
+  id: string;
+  title: string;
+  subtitle: string;
+  closingSentence: string;
+  mysteries: Mystery[];
+}
