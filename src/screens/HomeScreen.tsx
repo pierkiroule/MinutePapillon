@@ -1,4 +1,4 @@
-import { Mark } from '../components/Mark';
+import { Logotype } from '../components/Logotype';
 import type { Discovery, DayStatus, WingColoring } from '../lib/progress';
 import type { Mystery, Season } from '../content/types';
 import type { Mode } from '../lib/mode';
@@ -14,6 +14,7 @@ interface HomeScreenProps {
   onStart: () => void;
   onOpenHerbarium: () => void;
   onOpenCreate: () => void;
+  onOpenPhoto: () => void;
   onOpenFeedback: () => void;
   onReplayLast: () => void;
   onRestartDemo: () => void;
@@ -31,6 +32,7 @@ export function HomeScreen({
   onStart,
   onOpenHerbarium,
   onOpenCreate,
+  onOpenPhoto,
   onOpenFeedback,
   onReplayLast,
   onRestartDemo,
@@ -41,18 +43,10 @@ export function HomeScreen({
 
   return (
     <div className="screen">
-      <div className="mark-stage">
-        <Mark
-          coloring={coloring}
-          label="Visage de Minute Papillon : ses ailes-oreilles se colorent au fil des mystères cueillis"
-        />
-      </div>
+      <Logotype coloring={coloring} />
 
       <div className="stack stack--loose">
         <header className="center stack" style={{ gap: '0.35rem' }}>
-          <h1 className="brand">
-            Minute Papillon<span className="brand__glyph">•°</span>
-          </h1>
           <p className="signature">Posons-nous sur ces ptits riens du quotidien !</p>
         </header>
 
@@ -115,6 +109,9 @@ export function HomeScreen({
           </button>
           <button type="button" className="btn btn--quiet btn--wide" onClick={onOpenCreate}>
             Mystifier un proche
+          </button>
+          <button type="button" className="linkish linkish--quiet" onClick={onOpenPhoto}>
+            Proposer une photo
           </button>
         </div>
 

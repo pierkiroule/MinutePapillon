@@ -9,9 +9,17 @@ interface ContemplateStepProps {
   analyser: AnalyserNode | null;
   onToggle: () => void;
   onKeep: () => void;
+  onProposePhoto: () => void;
 }
 
-export function ContemplateStep({ mystery, playing, analyser, onToggle, onKeep }: ContemplateStepProps) {
+export function ContemplateStep({
+  mystery,
+  playing,
+  analyser,
+  onToggle,
+  onKeep,
+  onProposePhoto,
+}: ContemplateStepProps) {
   const [ready, setReady] = useState(false);
   const [revealed, setRevealed] = useState(1);
 
@@ -52,6 +60,33 @@ export function ContemplateStep({ mystery, playing, analyser, onToggle, onKeep }
           <p className="muted">{mystery.title}</p>
           <p className="poem">{mystery.poeticSentence}</p>
         </div>
+        {mystery.photo ? (
+          <figure className="reveal__line reveal__line--photo photo-card photo-card--reveal">
+            <img
+              src={mystery.photo.src}
+              alt={mystery.photo.alt}
+              loading="lazy"
+              decoding="async"
+              width={1200}
+              height={800}
+            />
+            <figcaption className="tiny">
+              {mystery.photo.caption ? `${mystery.photo.caption} — ` : ''}
+              {mystery.photo.credits.author} · {mystery.photo.credits.license} ·{' '}
+              <a href={mystery.photo.credits.url} target="_blank" rel="noreferrer">
+                {mystery.photo.credits.source}
+              </a>
+            </figcaption>
+          </figure>
+        ) : (
+          <p className="tiny center reveal__line reveal__line--photo">
+            Pas encore de photo pour ce son.{' '}
+            <button type="button" className="linkish" onClick={onProposePhoto}>
+              Propose la tienne
+            </button>
+          </p>
+        )}
+
         <div className="reveal__line reveal__line--3 stack">
           <p className="lead">Et si tu l’écoutais autrement, maintenant ?</p>
           <PlayButton

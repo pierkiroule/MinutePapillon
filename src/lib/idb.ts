@@ -1,6 +1,7 @@
 const DB_NAME = 'minute-papillon';
-const DB_VERSION = 1;
+const DB_VERSION = 2;
 const STORE = 'signatures';
+const PHOTOS = 'photos';
 
 function openDb(): Promise<IDBDatabase | null> {
   return new Promise((resolve) => {
@@ -18,6 +19,7 @@ function openDb(): Promise<IDBDatabase | null> {
     request.onupgradeneeded = () => {
       const db = request.result;
       if (!db.objectStoreNames.contains(STORE)) db.createObjectStore(STORE);
+      if (!db.objectStoreNames.contains(PHOTOS)) db.createObjectStore(PHOTOS, { keyPath: 'id' });
     };
     request.onsuccess = () => resolve(request.result);
     request.onerror = () => resolve(null);
@@ -60,4 +62,50 @@ export async function writeSignature(key: string, envelope: number[]): Promise<v
       resolve();
     }
   });
+}
+
+export interface StoredProposal {
+  id: string;
+  mysteryId: string;
+  mysteryTitle: string;
+  caption: string;
+  createdAt: string;
+  mime: string;
+  width: number;
+  height: number;
+  blob: Blob;
+  status: 'a-envoyer' | 'exportee';
+}
+
+function withPhotos<T>(mode: IDBTransactionMode, run: (store: IDBObjectStore) => IDBRequest<T>): Promise<T | null> {
+  return openDb().then(
+    (db) =>
+      new Promise<T | null>((resolve) => {
+        if (!db) {
+          resolve(null);
+          return;
+        }
+        try {
+          const tx = db.transaction(PHOTOS, mode);
+          const request = run(tx.objectStore(PHOTOS));
+          request.onsuccess = () => resolve(request.result as T);
+          request.onerror = () => resolve(null);
+          tx.oncomplete = () => db.close();
+        } catch {
+          resolve(null);
+        }
+      }),
+  );
+}
+
+export function saveProposal(proposal: StoredProposal): Promise<unknown> {
+  return withPhotos('readwrite', (store) => store.put(proposal));
+}
+
+export function listProposals(): Promise<StoredProposal[]> {
+  return withPhotos<StoredProposal[]>('readonly', (store) => store.getAll()).then((rows) => rows ?? []);
+}
+
+export function deleteProposal(id: string): Promise<unknown> {
+  return withPhotos('readwrite', (store) => store.delete(id));
 }

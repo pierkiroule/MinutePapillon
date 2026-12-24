@@ -1,19 +1,20 @@
-# Minute Papillon•°
+# La minute du papillon sonore
 
 **Posons-nous sur ces ptits riens du quotidien !**
 
 > Une minute pour jouer. Toute une journée pour s’émerveiller.
 
-Minute Papillon est un petit jeu quotidien de curiosité sonore et poétique. Chaque jour, un son mystérieux venu du quotidien : on l’écoute, on tente de le reconnaître, on découvre ce qu’il était vraiment — puis on le réécoute autrement.
+La minute du papillon sonore est un petit jeu quotidien de curiosité sonore et poétique. Chaque jour, un son mystérieux venu du quotidien : on l’écoute, on tente de le reconnaître, on découvre ce qu’il était vraiment — puis on le réécoute autrement.
 
 Un même son, deux écoutes. La première pour deviner, la seconde pour s’émerveiller.
 
-La marque s’écrit **Minute Papillon•°** — P majuscule, le symbole collé au mot. Le visage de l’accueil est un portrait à l’encre, paupières closes : ses deux ailes lui tiennent lieu d’oreilles, et se colorent à l’aquarelle au fil des sons cueillis.
+Le logotype est un papillon à l’encre fine, ailes ouvertes, avec le titre posé dessus comme l’étiquette d’une planche naturaliste. Sept zones de ses ailes se colorent à l’aquarelle au fil des sons cueillis — jamais selon la réussite aux devinettes.
 
 <p align="center">
-  <img src="docs/captures/home.webp" width="200" alt="Accueil — le portrait à l’encre aux ailes-oreilles et le bouton Mon mystère du jour" />
+  <img src="docs/captures/home.webp" width="200" alt="Accueil — le logotype papillon et le bouton Mon mystère du jour" />
   <img src="docs/captures/guess.webp" width="200" alt="Deviner — extrait sonore, quatre propositions, trois essais" />
   <img src="docs/captures/contemplate.webp" width="200" alt="Contempler — la source révélée et la réécoute" />
+  <img src="docs/captures/photo.webp" width="200" alt="Proposer une photo — préparation locale et envoi à la modération" />
   <img src="docs/captures/herbarium.webp" width="200" alt="L’herbier sonore — spécimen avec sa signature acoustique" />
 </p>
 
@@ -25,7 +26,7 @@ Ce n’est ni un outil thérapeutique, ni un programme de développement personn
 
 ## Le parcours
 
-1. **Le rendez-vous** — l’accueil, le visage de Minute Papillon (un portrait à l’encre dont les ailes tiennent lieu d’oreilles), un bouton : « Mon mystère du jour ».
+1. **Le rendez-vous** — l’accueil, le logotype papillon, un bouton : « Mon mystère du jour ».
 2. **Deviner** — un extrait de 3 à 8 secondes, quatre propositions plausibles, trois essais, des formulations douces.
 3. **Contempler** — la source est révélée, avec son titre poétique et une phrase ; une réécoute de 15 à 30 secondes du même enregistrement est proposée, jamais imposée. Sous le son, « le monde sonore » : six fragments sensoriels qui font entendre le grain, la matière, le mouvement — et s’ouvrent un à un pendant l’écoute.
 4. **Garder** — un mot emporté, ou aucun ; le mystère rejoint l’herbier et une nuance se diffuse dans les ailes du papillon.
@@ -45,7 +46,7 @@ npm run dev        # http://localhost:5173/MinutePapillon/
 ```
 
 ```bash
-npm run test       # 67 tests unitaires et d’intégrité
+npm run test       # 85 tests unitaires et d’intégrité
 npm run build      # tsc -b && vite build  → dist/
 npm run preview    # sert le build sur http://localhost:4173/MinutePapillon/
 ```
@@ -93,12 +94,14 @@ src/
     signature.ts    enveloppe acoustique → tracé SVG
     standalone.ts   génération sécurisée d’un mystère HTML autonome
     share.ts        partage natif, copie, téléchargement
+    photo.ts        redimensionnement, paquet de proposition, canal de modération
     storage.ts, idb.ts, dates.ts, mode.ts, assets.ts
-  components/     Mark (visage aux ailes-oreilles), papillon SVG, boutons, onde sonore
-  screens/        accueil, deviner, contempler, garder, prolonger, herbier, création, bilan
+  components/     Logotype (papillon + titre), papillon audioréactif, boutons
+  screens/        accueil, deviner, contempler, garder, prolonger, herbier, création, photo, bilan
   styles/app.css  direction artistique
 public/
   audio/          les sept enregistrements (MP3)
+  photos/         photos de la base (WebP) — voir docs/photos-et-moderation.md
   icons/          icônes PWA originales
   manifest.webmanifest
 scripts/
@@ -118,6 +121,22 @@ Procédure complète : [`docs/ajouter-un-mystere.md`](docs/ajouter-un-mystere.md
 3. décrire le mystère dans `src/content/season-one.ts` (ou une nouvelle saison) ;
 4. mettre à jour `src/content/audio-manifest.json` et `CREDITS.md` ;
 5. `npm run test` : la validation refuse les contenus incomplets.
+
+## Les photos de la base
+
+La révélation peut s’accompagner d’une photo de la source. Elle est facultative,
+n’apparaît qu’au moment de la révélation, et n’est affichée que si ses crédits
+sont complets (`photo.credits`).
+
+La base n’est pas encore remplie : les photos arrivent par **contributions
+modérées**. Depuis la révélation ou l’accueil, « Proposer une photo » permet de
+photographier ou choisir une image, de la recadrer et de la compresser sur
+l’appareil (WebP, 1400 px au plus), puis de préparer un fichier `proposition-photo-*.json`.
+Rien n’est envoyé automatiquement : le joueur dépose lui-même ce fichier sur le
+dépôt du projet, ou l’envoie par le canal de l’expérimentation.
+
+Procédure de modération, critères de relecture et format d’intégration :
+[`docs/photos-et-moderation.md`](docs/photos-et-moderation.md).
 
 Aucun composant d’interface n’a besoin d’être modifié pour accueillir un nouveau mystère ou une nouvelle saison.
 

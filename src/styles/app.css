@@ -268,60 +268,43 @@ body {
 
 /* ---------- Papillon ---------- */
 
-.mark-stage {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 0.75rem 0 0.25rem;
+.logotype {
+  position: relative;
+  display: grid;
+  place-items: center;
+  padding: 0.5rem 0 0.25rem;
 }
 
-.mark {
-  width: min(15rem, 62vw);
+.logotype__symbol {
+  grid-area: 1 / 1;
+  width: min(20rem, 86vw);
   height: auto;
   overflow: visible;
 }
 
-.mark__wing {
-  transform-box: view-box;
-  animation-duration: 8s;
-  animation-timing-function: ease-in-out;
-  animation-iteration-count: infinite;
+.logotype__title {
+  grid-area: 1 / 1;
+  margin: 0;
+  text-align: center;
+  font-family: var(--serif);
+  font-weight: 400;
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  padding: 0.5rem 1.4rem;
+  background: radial-gradient(60% 70% at 50% 50%, rgba(247, 243, 233, 0.96) 40%, rgba(247, 243, 233, 0) 82%);
 }
 
-.mark__wing--left {
-  transform-origin: 80px 108px;
-  animation-name: mark-breathe-left;
+.logotype__main {
+  font-size: clamp(1.4rem, 6.2vw, 1.85rem);
+  letter-spacing: 0.01em;
 }
 
-.mark__wing--right {
-  transform-origin: 160px 108px;
-  animation-name: mark-breathe-right;
-}
-
-@keyframes mark-breathe-left {
-  0%,
-  100% {
-    transform: scale(1) rotate(0deg);
-  }
-  50% {
-    transform: scale(1.03) rotate(-1.4deg);
-  }
-}
-
-@keyframes mark-breathe-right {
-  0%,
-  100% {
-    transform: scale(1) rotate(0deg);
-  }
-  50% {
-    transform: scale(1.03) rotate(1.4deg);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .mark__wing {
-    animation: none;
-  }
+.logotype__sub {
+  font-size: clamp(0.82rem, 3.5vw, 0.98rem);
+  font-style: italic;
+  color: var(--ink-soft);
+  letter-spacing: 0.015em;
 }
 
 .sonic-world {
@@ -769,9 +752,12 @@ input[type='range'] {
 
 .topbar__brand {
   font-family: var(--serif);
-  font-size: 0.95rem;
+  font-size: 0.8rem;
   margin: 0;
   opacity: 0.75;
+  max-width: 62%;
+  text-align: right;
+  line-height: 1.3;
 }
 
 .footer {
@@ -863,5 +849,100 @@ input[type='range'] {
 
   .butterfly {
     width: 18rem;
+  }
+}
+
+/* --- Photos de la base et propositions ------------------------------- */
+
+.photo-card {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.photo-card img {
+  width: 100%;
+  height: auto;
+  max-height: 52vh;
+  object-fit: contain;
+  display: block;
+  border-radius: 2px;
+  background: rgba(48, 61, 55, 0.06);
+  filter: saturate(0.94);
+}
+
+.photo-card figcaption {
+  color: var(--ink-soft);
+  line-height: 1.5;
+}
+
+.photo-card figcaption a {
+  color: inherit;
+}
+
+.photo-card--reveal {
+  opacity: 0;
+  transform: translateY(0.4rem);
+  animation: photo-appear 1.4s ease-out 1.9s forwards;
+}
+
+@keyframes photo-appear {
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.checkbox {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  font-size: 0.86rem;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+
+.checkbox input {
+  margin-top: 0.25rem;
+  accent-color: var(--sage, #8fa78d);
+  width: 1.05rem;
+  height: 1.05rem;
+  flex: 0 0 auto;
+}
+
+.proposal-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.proposal-list__item {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: 0.9rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid rgba(48, 61, 55, 0.12);
+}
+
+.proposal-list__text {
+  color: var(--ink);
+}
+
+.linkish--quiet {
+  opacity: 0.6;
+  font-size: 0.9rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .photo-card--reveal {
+    opacity: 1;
+    transform: none;
+    animation: none;
   }
 }

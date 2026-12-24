@@ -5,6 +5,7 @@ import type { DiscoveryInput } from './screens/PlayFlow';
 import { HerbariumScreen } from './screens/HerbariumScreen';
 import { CreateScreen } from './screens/CreateScreen';
 import { FeedbackScreen } from './screens/FeedbackScreen';
+import { PhotoScreen } from './screens/PhotoScreen';
 import { currentSeason, findMystery } from './content/catalog';
 import { dayKey } from './lib/dates';
 import {
@@ -18,6 +19,7 @@ import type { ProgressState } from './lib/progress';
 import {
   createExperiment,
   noteCreation,
+  notePhotoProposal,
   noteDiscoveryDay,
   noteInvitation,
   noteListening,
@@ -40,6 +42,7 @@ type Route =
   | { name: 'herbarium' }
   | { name: 'create' }
   | { name: 'feedback' }
+  | { name: 'photo'; mysteryId?: string }
   | { name: 'shared-end' };
 
 const season = currentSeason;
@@ -129,7 +132,7 @@ export function App() {
     async (mystery: Mystery) => {
       const url = buildShareUrl(window.location.href, mystery.id);
       const outcome = await shareOrCopy({
-        title: 'Minute Papillon•°',
+        title: 'La minute du papillon sonore',
         text: 'Un petit mystère sonore t’attend. Écoute, devine, puis découvre.',
         url,
       });
@@ -186,6 +189,7 @@ export function App() {
           }}
           onOpenHerbarium={() => setRoute({ name: 'herbarium' })}
           onOpenCreate={() => setRoute({ name: 'create' })}
+          onOpenPhoto={() => setRoute({ name: 'photo' })}
           onOpenFeedback={() => setRoute({ name: 'feedback' })}
           onReplayLast={() => {
             if (lastDiscovery) startFlow(lastDiscovery.mystery, 'contemplate');
@@ -214,6 +218,7 @@ export function App() {
           onShareMystery={() => shareMystery(route.mystery)}
           onInvitationOpened={() => setExperiment((value) => noteInvitation(value))}
           onCreateMystery={() => setRoute({ name: 'create' })}
+          onProposePhoto={() => setRoute({ name: 'photo', mysteryId: route.mystery.id })}
           onAttempt={onAttempt}
           onReplay={onReplay}
           onListening={onListening}
@@ -251,6 +256,18 @@ export function App() {
         <CreateScreen
           onBack={() => setRoute({ name: 'home' })}
           onCreation={() => setExperiment((value) => noteCreation(value))}
+        />
+      ) : null}
+
+      {route.name === 'photo' ? (
+        <PhotoScreen
+          season={season}
+          initialMysteryId={route.mysteryId ?? (status.kind === 'available' ? status.mystery.id : undefined)}
+          onBack={() => setRoute({ name: 'home' })}
+          onProposed={() => {
+            setExperiment((value) => notePhotoProposal(value));
+            setToast('Proposition gardée sur cet appareil.');
+          }}
         />
       ) : null}
 

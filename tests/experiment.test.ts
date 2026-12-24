@@ -63,7 +63,7 @@ describe('export du bilan', () => {
     const json = exportExperiment(state, '2026-03-08T10:00:00.000Z');
     const parsed = JSON.parse(json);
 
-    expect(parsed.application).toBe('Minute Papillon');
+    expect(parsed.application).toBe('La minute du papillon sonore');
     expect(parsed.visitDays).toEqual(['2026-03-01']);
     expect(parsed.discoveriesCount).toBe(1);
     expect(parsed.mysteries['pluie-miniature'].listeningSeconds).toBe(15);

@@ -86,6 +86,19 @@ function validateMystery(
   if (!/^https?:\/\//.test(credits?.url ?? '')) fail('URL de crédit invalide');
   if (!/^https?:\/\//.test(credits?.licenseUrl ?? '')) fail('URL de licence invalide');
   if (!credits?.license) fail('licence manquante');
+
+  if (mystery.photo) {
+    const photo = mystery.photo;
+    if (!/^\.\/photos\/[a-z0-9-]+\.webp$/.test(photo.src)) {
+      fail('photo : src doit pointer vers ./photos/<nom>.webp');
+    }
+    if ((photo.alt ?? '').trim().length < 20) fail('photo : description alternative trop courte');
+    if (photo.caption !== undefined && photo.caption.length > 120) fail('photo : légende trop longue');
+    const pc = photo.credits;
+    if (!pc?.author || !pc?.license || !pc?.source) fail('photo : crédits incomplets');
+    if (!/^https?:\/\//.test(pc?.url ?? '')) fail('photo : URL de crédit invalide');
+    if (!/^https?:\/\//.test(pc?.licenseUrl ?? '')) fail('photo : URL de licence invalide');
+  }
 }
 
 export function validateSeasons(seasons: Season[]): ValidationIssue[] {

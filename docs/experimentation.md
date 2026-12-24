@@ -49,7 +49,7 @@ Ces limites sont affichées dans l’écran « Retour d’expérience » et ne d
 
 ```json
 {
-  "application": "Minute Papillon",
+  "application": "La minute du papillon sonore",
   "nature": "bilan local d’expérimentation, sans identifiant personnel",
   "exportedAt": "…",
   "firstVisit": "…",
