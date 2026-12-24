@@ -127,11 +127,6 @@ export function HomeScreen({
         ) : null}
 
         <footer className="footer">
-          <div className="progress-dots" aria-hidden="true">
-            {season.mysteries.map((mystery) => (
-              <span key={mystery.id} data-done={coloring.some((tint) => tint.mysteryId === mystery.id)} />
-            ))}
-          </div>
           <button type="button" className="linkish" onClick={onOpenFeedback}>
             Retour d’expérience
           </button>

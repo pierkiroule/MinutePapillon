@@ -5,6 +5,11 @@ import { blobToDataUrl, canShareFiles, downloadFile } from '../lib/share';
 
 const MAX_RECORDING_SECONDS = 30;
 const MAX_IMPORT_BYTES = 8 * 1024 * 1024;
+/** Durée lisible à la française : 5,2 s. */
+function seconds(value: number): string {
+  return `${value.toFixed(1).replace('.', ',')} s`;
+}
+
 const MIN_TRIM = 2;
 
 interface Source {
@@ -203,6 +208,8 @@ export function CreateScreen({
   const [sentence, setSentence] = useState(defaultSentence);
   const [feedback, setFeedback] = useState<string | null>(null);
   const previewRef = useRef<HTMLAudioElement | null>(null);
+  const [previewing, setPreviewing] = useState(false);
+  const [progress, setProgress] = useState(0);
   const fileInput = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
@@ -252,21 +259,35 @@ export function CreateScreen({
 
   const preview = (start: number, end: number) => {
     if (!source) return;
-    previewRef.current?.pause();
     const audio = previewRef.current ?? new Audio();
     previewRef.current = audio;
-    audio.src = source.url;
+    if (audio.src !== source.url) audio.src = source.url;
     audio.currentTime = start;
-    const stopAt = end;
+    const span = Math.max(0.1, end - start);
+    setProgress(0);
     const tick = () => {
-      if (audio.paused) return;
-      if (audio.currentTime >= stopAt - 0.02) {
+      if (audio.paused) {
+        setPreviewing(false);
+        return;
+      }
+      setProgress(Math.min(1, Math.max(0, (audio.currentTime - start) / span)));
+      if (audio.currentTime >= end - 0.02) {
         audio.pause();
+        setPreviewing(false);
         return;
       }
       requestAnimationFrame(tick);
     };
-    void audio.play().then(() => requestAnimationFrame(tick)).catch(() => {});
+    setPreviewing(true);
+    void audio
+      .play()
+      .then(() => requestAnimationFrame(tick))
+      .catch(() => setPreviewing(false));
+  };
+
+  const stopPreview = () => {
+    previewRef.current?.pause();
+    setPreviewing(false);
   };
 
   const validateDetails = (): string | null => {
@@ -405,10 +426,22 @@ export function CreateScreen({
 
         {stage === 'trim' && source ? (
           <div className="stack">
-            <audio controls src={source.url} style={{ width: '100%' }} />
+            <div className="preview">
+              <button
+                type="button"
+                className="btn"
+                aria-pressed={previewing}
+                onClick={() => (previewing ? stopPreview() : preview(trim.start, trim.end))}
+              >
+                {previewing ? 'Pause' : 'Écouter l’extrait'}
+              </button>
+              <div className="preview__bar" aria-hidden="true">
+                <span style={{ width: `${Math.round(progress * 100)}%` }} />
+              </div>
+            </div>
             <p className="muted">
-              Choisis l’extrait mystérieux : {trim.start.toFixed(1)} s → {trim.end.toFixed(1)} s (
-              {(trim.end - trim.start).toFixed(1)} s).
+              Extrait mystérieux : {seconds(trim.start)} → {seconds(trim.end)} ·{' '}
+              {seconds(trim.end - trim.start)} d’écoute.
             </p>
             <div className="field">
               <label htmlFor="trim-start">Début</label>
@@ -443,9 +476,6 @@ export function CreateScreen({
               />
             </div>
             <div className="actions actions--row">
-              <button type="button" className="btn" onClick={() => preview(trim.start, trim.end)}>
-                Écouter l’extrait
-              </button>
               <button type="button" className="btn btn--primary" onClick={() => setStage('details')}>
                 Choisir les propositions
               </button>

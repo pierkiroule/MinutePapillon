@@ -547,6 +547,33 @@ body {
   gap: 0.5rem;
 }
 
+/* ---------- Écoute d’un extrait ---------- */
+
+.preview {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.preview .btn {
+  align-self: flex-start;
+}
+
+.preview__bar {
+  flex: 1;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--hairline);
+  overflow: hidden;
+}
+
+.preview__bar > span {
+  display: block;
+  height: 100%;
+  background: var(--sage);
+  transition: width 120ms linear;
+}
+
 /* ---------- Formulaires ---------- */
 
 .field {
@@ -680,23 +707,8 @@ input[type='range'] {
   margin: 0;
 }
 
-.progress-dots {
-  display: flex;
-  gap: 0.35rem;
-  justify-content: center;
-  align-items: center;
-}
 
-.progress-dots span {
-  width: 0.42rem;
-  height: 0.42rem;
-  border-radius: 50%;
-  background: var(--hairline-strong);
-}
 
-.progress-dots span[data-done='true'] {
-  background: var(--sage);
-}
 
 .toast {
   position: fixed;

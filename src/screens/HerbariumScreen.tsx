@@ -21,11 +21,13 @@ function Specimen({
   word,
   dayKey,
   index,
+  onOpen,
 }: {
   mystery: Mystery;
   word: string | null;
   dayKey: string;
   index: number;
+  onOpen: () => void;
 }) {
   const [envelope, setEnvelope] = useState<number[] | null>(null);
   const engine = getAudioEngine();
@@ -115,6 +117,9 @@ function Specimen({
         <button type="button" className="btn btn--quiet" onClick={toggle} aria-pressed={playing}>
           {playing ? 'Pause' : 'Réécouter'}
         </button>
+        <button type="button" className="btn btn--quiet" onClick={onOpen}>
+          Rouvrir
+        </button>
       </div>
       <p className="tiny">Invitation : {mystery.realWorldInvitation}</p>
     </li>
@@ -170,6 +175,7 @@ export function HerbariumScreen({ season, progress, onBack, onOpenMystery }: Her
                   word={discovery.word}
                   dayKey={discovery.dayKey}
                   index={index + 1}
+                  onOpen={() => onOpenMystery(mystery)}
                 />
               );
             })}
@@ -177,21 +183,7 @@ export function HerbariumScreen({ season, progress, onBack, onOpenMystery }: Her
         )}
 
         {discovered.length > 0 ? (
-          <div className="stack">
-            <p className="tiny center">Tu peux rouvrir un mystère pour le réécouter ou le partager.</p>
-            <div className="actions actions--row">
-              {discovered.map((mystery) => (
-                <button
-                  key={mystery.id}
-                  type="button"
-                  className="btn btn--quiet"
-                  onClick={() => onOpenMystery(mystery)}
-                >
-                  {mystery.title}
-                </button>
-              ))}
-            </div>
-          </div>
+          <p className="tiny center">Rouvrir un mystère permet de le réécouter et de le partager.</p>
         ) : null}
       </div>
     </div>
