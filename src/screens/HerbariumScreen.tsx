@@ -135,7 +135,7 @@ export function HerbariumScreen({ season, progress, onBack, onOpenMystery }: Her
         <button type="button" className="linkish" onClick={onBack}>
           ← Retour
         </button>
-        <p className="topbar__brand">Minute papillon •°</p>
+        <p className="topbar__brand">La minute du papillon sonore</p>
       </div>
 
       <div className="stack stack--loose">
@@ -144,8 +144,8 @@ export function HerbariumScreen({ season, progress, onBack, onOpenMystery }: Her
           <h1 className="brand">Mon herbier sonore</h1>
           <p className="lead">
             {discovered.length === 0
-              ? 'Il attend ton premier petit merveilleux.'
-              : `${discovered.length} ${discovered.length > 1 ? 'petits merveilleux' : 'petit merveilleux'} déjà cueilli${discovered.length > 1 ? 's' : ''}.`}
+              ? 'Il attend ton premier petit rien.'
+              : `${discovered.length} ${discovered.length > 1 ? 'petits riens' : 'petit rien'} déjà cueilli${discovered.length > 1 ? 's' : ''}.`}
           </p>
         </header>
 

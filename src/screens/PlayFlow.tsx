@@ -22,6 +22,7 @@ interface PlayFlowProps {
   onShareMystery: () => Promise<'shared' | 'copied' | 'unavailable' | 'cancelled' | 'downloaded'>;
   onInvitationOpened: () => void;
   onCreateMystery: () => void;
+  onProposePhoto: () => void;
   onAttempt: () => void;
   onReplay: () => void;
   onListening: (durationMs: number) => void;
@@ -36,6 +37,7 @@ export function PlayFlow({
   onShareMystery,
   onInvitationOpened,
   onCreateMystery,
+  onProposePhoto,
   onAttempt,
   onReplay,
   onListening,
@@ -108,6 +110,7 @@ export function PlayFlow({
           analyser={player.analyser}
           onToggle={() => player.toggle('contemplation')}
           onKeep={() => goTo('keep')}
+          onProposePhoto={onProposePhoto}
         />
       ) : null}
 

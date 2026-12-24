@@ -29,7 +29,7 @@ describe('mystère autonome', () => {
   it('génère un document complet sans dépendance réseau', () => {
     const html = buildStandaloneHtml(base());
     expect(html.startsWith('<!doctype html>')).toBe(true);
-    expect(html).toContain('Minute papillon');
+    expect(html).toContain('La minute du papillon sonore');
     expect(html).toContain(AUDIO);
     expect(html).not.toMatch(/https?:\/\//);
     expect(html).toContain('Trois');

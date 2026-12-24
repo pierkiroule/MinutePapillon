@@ -51,6 +51,25 @@ export interface Credits {
   licenseUrl: string;
 }
 
+/**
+ * Une photo de la source, facultative. Elle n'illustre jamais le mystère
+ * avant la révélation, et n'apparaît que si ses crédits sont complets.
+ */
+export interface PhotoCredits {
+  author: string;
+  license: string;
+  licenseUrl: string;
+  source: string;
+  url: string;
+}
+
+export interface MysteryPhoto {
+  src: string;
+  alt: string;
+  caption?: string;
+  credits: PhotoCredits;
+}
+
 export interface Mystery {
   id: string;
   seasonId: string;
@@ -78,6 +97,8 @@ export interface Mystery {
   credits: Credits;
   /** Indice textuel facultatif pour les personnes qui n'entendent pas ce son. */
   listeningHint?: string;
+  /** Photo de la source, révélée avec le nom. Absente tant que la base n'est pas nourrie. */
+  photo?: MysteryPhoto;
 }
 
 export interface Season {

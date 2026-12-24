@@ -111,7 +111,7 @@ async function playMystery(page, { answerCorrectly = true } = {}) {
   await page.locator('.word-chip').first().click();
   await page.getByRole('button', { name: 'Déposer dans mon herbier' }).click();
   await page.waitForSelector('.card');
-  check('étape prolonger atteinte', (await page.getByText('Le merveilleux continue dehors.').count()) >= 1);
+  check('étape prolonger atteinte', (await page.getByText('Les petits riens continuent dehors.').count()) >= 1);
   await page.getByRole('button', { name: 'Partager ce mystère' }).click();
   await page.waitForTimeout(500);
   const manual = page.locator('input[aria-label="Lien du mystère à copier"]');
@@ -123,7 +123,7 @@ async function playMystery(page, { answerCorrectly = true } = {}) {
   );
   await shot(page, `${page.__tag}-prolong`);
   await page.getByRole('button', { name: 'Terminer pour aujourd’hui' }).click();
-  await page.waitForSelector('.brand');
+  await page.waitForSelector('.logotype__title');
 }
 
 async function run(viewport, tag) {
@@ -136,8 +136,9 @@ async function run(viewport, tag) {
     () => document.documentElement.scrollWidth - document.documentElement.clientWidth,
   );
   check('aucun débordement horizontal', overflow <= 1);
-  check('signature présente', (await page.locator('.signature').innerText()).includes('merveilleux du quotidien'));
-  check('visage aux ailes-oreilles affiché', (await page.locator('.mark').count()) === 1);
+  check('signature présente', (await page.locator('.signature').innerText()).includes('ptits riens du quotidien'));
+  check('logotype papillon affiché', (await page.locator('.logotype__symbol').count()) === 1);
+  check('titre du logotype', (await page.locator('.logotype__title').innerText()).replace(/\n/g, ' ') === 'La minute du papillon sonore');
   await shot(page, `${tag}-home`);
 
   await playMystery(page);
@@ -153,7 +154,7 @@ async function run(viewport, tag) {
   check('signature acoustique générée', Boolean(signature && signature.length > 20));
 
   await page.getByRole('button', { name: '← Retour' }).click();
-  await page.waitForSelector('.brand');
+  await page.waitForSelector('.logotype__title');
 
   const storage = await page.evaluate(() => Object.keys(localStorage));
   check('progression persistée', storage.some((key) => key.startsWith('mp:daily:')));
@@ -163,6 +164,44 @@ async function run(viewport, tag) {
 
 await run({ width: 390, height: 844 }, 'mobile');
 await run({ width: 1280, height: 860 }, 'desktop');
+
+// Photos : contribution préparée sur l'appareil, aucun envoi réseau.
+console.log('\n=== proposition de photo ===');
+{
+  const { context, page } = await newPage({ width: 390, height: 844 }, BASE);
+  await page.getByRole('button', { name: 'Proposer une photo' }).click();
+  await page.waitForSelector('h1:has-text("Proposer une photo")');
+  check('écran de proposition ouvert', true);
+
+  await page.locator('input[type=file]').setInputFiles('public/icons/icon-192.png');
+  await page.waitForSelector('.photo-card img');
+  check('photo préparée sur l’appareil', true);
+
+  const keep = page.getByRole('button', { name: 'Garder sur cet appareil' });
+  check('enregistrement impossible sans déclaration', await keep.isDisabled());
+  await page.locator('.checkbox input').check();
+  check('enregistrement possible après déclaration', await keep.isEnabled());
+
+  await page.locator('#proposal-caption').fill('Devant ma fenêtre, après l’orage.');
+  await keep.click();
+  await page.waitForSelector('.proposal-list__item');
+  check('proposition listée localement', (await page.locator('.proposal-list__item').count()) === 1);
+
+  const [download] = await Promise.all([
+    page.waitForEvent('download'),
+    page.getByRole('button', { name: 'Préparer l’envoi à la modération' }).click(),
+  ]);
+  const stream = await download.createReadStream();
+  const chunks = [];
+  for await (const chunk of stream) chunks.push(chunk);
+  const bundle = JSON.parse(Buffer.concat(chunks).toString('utf8'));
+  check('paquet de proposition conforme', bundle.kind === 'minute-papillon/photo-proposal' && bundle.photo.dataUrl.startsWith('data:image/webp;base64,'));
+  check('aucune identité dans le paquet', !('email' in bundle) && !('user' in bundle));
+  await page.waitForSelector('a.btn:has-text("Déposer la proposition")');
+  check('canal de modération proposé', (await page.locator('a.btn:has-text("Déposer la proposition")').getAttribute('href')).includes('MinutePapillon/issues/new'));
+  await shot(page, 'photo');
+  await context.close();
+}
 
 // Démonstration : les sept mystères sont accessibles librement.
 console.log('\n=== démonstration ===');
@@ -179,7 +218,7 @@ console.log('\n=== démonstration ===');
   await page.locator('.word-chip').first().click();
   await page.getByRole('button', { name: 'Déposer dans mon herbier' }).click();
   await page.getByRole('button', { name: 'Terminer pour aujourd’hui' }).click();
-  await page.waitForSelector('.brand');
+  await page.waitForSelector('.logotype__title');
   check(
     'mystère suivant disponible le même jour en démo',
     (await page.getByRole('button', { name: /Mystère 2 sur 7/ }).count()) === 1,
@@ -313,7 +352,7 @@ console.log('\n=== bilan ===');
   await page.getByRole('button', { name: 'Exporter mon bilan (JSON)' }).click();
   const download = await downloadPromise;
   const json = JSON.parse(readFileSync(await download.path(), 'utf8'));
-  check('bilan exporté', json.application === 'Minute papillon');
+  check('bilan exporté', json.application === 'La minute du papillon sonore');
   check('bilan sans identité', !/@/.test(JSON.stringify(json)) && !('word' in (json.mysteries ?? {})));
   await shot(page, 'feedback');
   await context.close();
@@ -328,8 +367,8 @@ console.log('\n=== hors connexion ===');
   const registered = await page.evaluate(() => navigator.serviceWorker.controller !== null);
   await context.setOffline(true);
   await page.reload({ waitUntil: 'domcontentloaded' });
-  await page.waitForSelector('.brand', { timeout: 15000 });
-  check('application jouable hors connexion', (await page.locator('.brand').count()) === 1);
+  await page.waitForSelector('.logotype__title', { timeout: 15000 });
+  check('application jouable hors connexion', (await page.locator('.logotype__title').count()) === 1);
   check('service worker actif', registered || (await page.evaluate(() => navigator.serviceWorker.controller !== null)));
   await context.setOffline(false);
   await context.close();

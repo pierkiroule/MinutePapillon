@@ -1,6 +1,6 @@
-# Crédits sonores — Minute papillon •°
+# Crédits — La minute du papillon sonore
 
-Chaque mystère de la saison « Les petits merveilleux » repose sur **un seul enregistrement authentique** du quotidien. L’extrait mystérieux et la séquence contemplative sont **deux fenêtres du même fichier** : le joueur réécoute exactement le son qu’il a tenté de deviner.
+Chaque mystère de la saison « Les petits riens » repose sur **un seul enregistrement authentique** du quotidien. L’extrait mystérieux et la séquence contemplative sont **deux fenêtres du même fichier** : le joueur réécoute exactement le son qu’il a tenté de deviner.
 
 Aucun son n’a été remplacé par une synthèse électronique.
 
@@ -59,3 +59,11 @@ Certains candidats ont été écartés avant intégration : bruit de fond trop p
 ## Ajouter un son
 
 Voir `docs/ajouter-un-mystere.md`. Toute nouvelle ressource doit être vérifiée individuellement et documentée dans ce fichier.
+
+
+## Photos de la base
+
+La base photographique est en cours de constitution par contributions modérées.
+Aucune photo n'est publiée pour l'instant. Chaque photo intégrée sera créditée
+ici (auteur, licence, source, lien), et la procédure est décrite dans
+[`docs/photos-et-moderation.md`](docs/photos-et-moderation.md).
