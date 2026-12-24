@@ -95,7 +95,15 @@ async function playMystery(page, { answerCorrectly = true } = {}) {
 
   await page.waitForSelector('.source-name', { timeout: 6000 });
   check('révélation affichée', (await page.locator('.source-name').count()) === 1);
-  await page.waitForTimeout(2400);
+
+  const world = page.locator('.sonic-world__lines li');
+  check('monde sonore composé de six fragments', (await world.count()) === 6);
+  await page.waitForTimeout(9200);
+  check(
+    'monde sonore révélé fragment par fragment',
+    (await page.locator('.sonic-world__lines li[data-visible="true"]').count()) === 6,
+  );
+  await page.waitForTimeout(1200);
   await shot(page, `${page.__tag}-contemplate`);
 
   await page.getByRole('button', { name: 'Garder cet instant' }).click({ timeout: 6000 });
@@ -129,6 +137,7 @@ async function run(viewport, tag) {
   );
   check('aucun débordement horizontal', overflow <= 1);
   check('signature présente', (await page.locator('.signature').innerText()).includes('merveilleux du quotidien'));
+  check('visage aux ailes-oreilles affiché', (await page.locator('.mark').count()) === 1);
   await shot(page, `${tag}-home`);
 
   await playMystery(page);

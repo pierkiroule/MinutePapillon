@@ -1,14 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Minute papillon">
-  <rect width="64" height="64" rx="14" fill="#F7F3E9" />
-  <g fill="none" stroke="#303D37" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M32 31C28 21 20 15 13 15.5 6.5 16 4 22 7 27.8c2.8 5.5 9.8 8.2 16.5 7.5 3.8-.5 6.8-2 8.5-4.3z" fill="#9BB8C5" fill-opacity="0.35" />
-    <path d="M32 31c4-10 12-16 19-15.5 6.5.5 9 6.5 6 12.3-2.8 5.5-9.8 8.2-16.5 7.5-3.8-.5-6.8-2-8.5-4.3z" fill="#D4A45F" fill-opacity="0.35" />
-    <path d="M32 33c-3.2 5-8.5 9.5-14 10.5-4.5.8-7.2-2-6.5-6 .8-3.5 5-6.2 10.2-6.7 3.8-.5 7.5.2 10.3 2.2z" fill="#8FA78D" fill-opacity="0.3" />
-    <path d="M32 33c3.2 5 8.5 9.5 14 10.5 4.5.8 7.2-2 6.5-6-.8-3.5-5-6.2-10.2-6.7-3.8-.5-7.5.2-10.3 2.2z" fill="#BF8978" fill-opacity="0.3" />
-    <path d="M32 27.5c1.2 3.5 1.2 14.5 0 19-1.2-4.5-1.2-15.5 0-19z" fill="#303D37" fill-opacity="0.15" />
-    <circle cx="32" cy="25.5" r="1.7" fill="#303D37" fill-opacity="0.2" />
-    <path d="M32 24c-1.8-4-4.2-7-7.2-9M32 24c1.8-4 4.2-7 7.2-9" />
-    <circle cx="24.4" cy="14.6" r="0.9" fill="#303D37" stroke="none" />
-    <circle cx="39.6" cy="14.6" r="0.9" fill="#303D37" stroke="none" />
+  <rect width="64" height="64" fill="#F7F3E9" />
+  <g fill="none" stroke="#303D37" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24.5 29.5C21.5 22.5 15.5 14.5 9.5 10.8C5.8 8.5 2.6 10.6 3.1 14.2C3.8 19 6.8 24.4 11.4 27.8C15 30.4 20.5 31.4 24.5 29.5Z" fill="#9BB8C5" fill-opacity="0.3" stroke-width="1.7" />
+    <path d="M39.5 29.5C42.5 22.5 48.5 14.5 54.5 10.8C58.2 8.5 61.4 10.6 60.9 14.2C60.2 19 57.2 24.4 52.6 27.8C49 30.4 43.5 31.4 39.5 29.5Z" fill="#D4A45F" fill-opacity="0.26" stroke-width="1.7" />
+    <path d="M24.5 34.5C21.5 39.5 16.5 45 11.5 47.8C8.2 49.6 5.4 47.6 6.2 44.2C7.2 40 11.2 35.6 16.8 34.2C19.6 33.5 22.5 33.7 24.5 34.5Z" fill="#8FA78D" fill-opacity="0.26" stroke-width="1.7" />
+    <path d="M39.5 34.5C42.5 39.5 47.5 45 52.5 47.8C55.8 49.6 58.6 47.6 57.8 44.2C56.8 40 52.8 35.6 47.2 34.2C44.4 33.5 41.5 33.7 39.5 34.5Z" fill="#BF8978" fill-opacity="0.26" stroke-width="1.7" />
+    <path d="M32 17.5C37.6 17.5 41.2 21.6 41.2 27.2C41.2 32.4 38.2 38.2 33.6 40.7C32.9 41.1 31.1 41.1 30.4 40.7C25.8 38.2 22.8 32.4 22.8 27.2C22.8 21.6 26.4 17.5 32 17.5Z" fill="#FFFDF7" stroke-width="1.7" />
+    <path d="M27.2 28.6C28.2 27.5 29.8 27.5 30.7 28.4M33.3 28.4C34.2 27.5 35.8 27.5 36.8 28.6" stroke-width="1.3" />
+    <path d="M29.4 34.9C30.4 36.1 33.6 36.1 34.6 34.9" stroke-width="1.3" />
   </g>
 </svg>

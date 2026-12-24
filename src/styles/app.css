@@ -117,7 +117,7 @@ body {
 .brand__glyph {
   white-space: nowrap;
   font-style: italic;
-  color: var(--sage);
+  color: var(--ink-soft);
 }
 
 .signature {
@@ -266,6 +266,103 @@ body {
 }
 
 /* ---------- Papillon ---------- */
+
+.mark-stage {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0.75rem 0 0.25rem;
+}
+
+.mark {
+  width: min(15rem, 62vw);
+  height: auto;
+  overflow: visible;
+}
+
+.mark__wing {
+  transform-box: view-box;
+  animation-duration: 8s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+.mark__wing--left {
+  transform-origin: 80px 108px;
+  animation-name: mark-breathe-left;
+}
+
+.mark__wing--right {
+  transform-origin: 160px 108px;
+  animation-name: mark-breathe-right;
+}
+
+@keyframes mark-breathe-left {
+  0%,
+  100% {
+    transform: scale(1) rotate(0deg);
+  }
+  50% {
+    transform: scale(1.03) rotate(-1.4deg);
+  }
+}
+
+@keyframes mark-breathe-right {
+  0%,
+  100% {
+    transform: scale(1) rotate(0deg);
+  }
+  50% {
+    transform: scale(1.03) rotate(1.4deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mark__wing {
+    animation: none;
+  }
+}
+
+.sonic-world {
+  display: grid;
+  gap: 0.55rem;
+  padding-left: 0.9rem;
+  border-left: 1px solid rgba(48, 61, 55, 0.16);
+}
+
+.sonic-world__lines {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.7rem;
+}
+
+.sonic-world__lines li {
+  font-family: var(--serif);
+  font-size: 1.02rem;
+  line-height: 1.62;
+  color: var(--ink-soft);
+  text-wrap: pretty;
+  opacity: 0;
+  transform: translateY(0.4rem);
+  transition:
+    opacity 1100ms var(--ease),
+    transform 1100ms var(--ease);
+}
+
+.sonic-world__lines li[data-visible='true'] {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sonic-world__lines li {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
 
 .butterfly-stage {
   display: flex;
@@ -440,6 +537,10 @@ body {
 
 .reveal__line--4 {
   animation-delay: 1150ms;
+}
+
+.reveal__line--5 {
+  animation-delay: 1500ms;
 }
 
 @keyframes rise {

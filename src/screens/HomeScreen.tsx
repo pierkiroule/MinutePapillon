@@ -1,4 +1,4 @@
-import { Butterfly } from '../components/Butterfly';
+import { Mark } from '../components/Mark';
 import type { Discovery, DayStatus, WingColoring } from '../lib/progress';
 import type { Mystery, Season } from '../content/types';
 import type { Mode } from '../lib/mode';
@@ -41,8 +41,11 @@ export function HomeScreen({
 
   return (
     <div className="screen">
-      <div className="butterfly-stage">
-        <Butterfly coloring={coloring} label="Papillon de ton herbier sonore" />
+      <div className="mark-stage">
+        <Mark
+          coloring={coloring}
+          label="Visage de Minute papillon : ses ailes-oreilles se colorent au fil des mystères cueillis"
+        />
       </div>
 
       <div className="stack stack--loose">

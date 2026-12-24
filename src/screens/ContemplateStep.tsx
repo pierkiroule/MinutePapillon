@@ -13,11 +13,25 @@ interface ContemplateStepProps {
 
 export function ContemplateStep({ mystery, playing, analyser, onToggle, onKeep }: ContemplateStepProps) {
   const [ready, setReady] = useState(false);
+  const [revealed, setRevealed] = useState(1);
 
   useEffect(() => {
     const timer = window.setTimeout(() => setReady(true), 1500);
     return () => window.clearTimeout(timer);
   }, []);
+
+  // Les fragments du monde sonore s'ouvrent un à un, comme une écoute lente.
+  useEffect(() => {
+    const lines = mystery.sonicWorld;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      setRevealed(lines.length);
+      return;
+    }
+    const timers = lines
+      .slice(1)
+      .map((_, index) => window.setTimeout(() => setRevealed(index + 2), 1600 * (index + 1)));
+    return () => timers.forEach((timer) => window.clearTimeout(timer));
+  }, [mystery.sonicWorld]);
 
   return (
     <div className="screen">
@@ -47,7 +61,17 @@ export function ContemplateStep({ mystery, playing, analyser, onToggle, onKeep }
             hint={playing ? 'Le son se déploie…' : 'Une réécoute de quelques secondes, si tu le souhaites'}
           />
         </div>
-        <div className="reveal__line reveal__line--4 stack">
+        <section className="sonic-world reveal__line reveal__line--4" aria-label="Le monde sonore">
+          <p className="eyebrow">Le monde sonore</p>
+          <ul className="sonic-world__lines">
+            {mystery.sonicWorld.map((line, index) => (
+              <li key={line} data-visible={index < revealed}>
+                {line}
+              </li>
+            ))}
+          </ul>
+        </section>
+        <div className="reveal__line reveal__line--5 stack">
           <button type="button" className="btn btn--primary btn--wide" onClick={onKeep} disabled={!ready}>
             Garder cet instant
           </button>
