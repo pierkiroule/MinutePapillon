@@ -1,0 +1,144 @@
+# Minute papillon •°
+
+**En quête du merveilleux du quotidien.**
+
+> Une minute pour jouer. Toute une journée pour s’émerveiller.
+
+Minute papillon est un petit jeu quotidien de curiosité sonore et poétique. Chaque jour, un son mystérieux venu du quotidien : on l’écoute, on tente de le reconnaître, on découvre ce qu’il était vraiment — puis on le réécoute autrement.
+
+Un même son, deux écoutes. La première pour deviner, la seconde pour s’émerveiller.
+
+<p align="center">
+  <img src="docs/captures/home.webp" width="200" alt="Accueil — le papillon à l’encre et le bouton Mon mystère du jour" />
+  <img src="docs/captures/guess.webp" width="200" alt="Deviner — extrait sonore, quatre propositions, trois essais" />
+  <img src="docs/captures/contemplate.webp" width="200" alt="Contempler — la source révélée et la réécoute" />
+  <img src="docs/captures/herbarium.webp" width="200" alt="L’herbier sonore — spécimen avec sa signature acoustique" />
+</p>
+
+## Ce que le jeu ne fait pas
+
+Aucun classement, aucun score, aucun chronomètre, aucune série à préserver, aucune pénalité, aucun échec, aucune publicité, aucune mécanique de rappel culpabilisant. Le jeu ne demande ni compte, ni e-mail, ni téléphone.
+
+Ce n’est ni un outil thérapeutique, ni un programme de développement personnel, ni une validation scientifique. C’est un jeu, et il doit le rester.
+
+## Le parcours
+
+1. **Le rendez-vous** — l’accueil, le papillon, un bouton : « Mon mystère du jour ».
+2. **Deviner** — un extrait de 3 à 8 secondes, quatre propositions plausibles, trois essais, des formulations douces.
+3. **Contempler** — la source est révélée, avec son titre poétique et une phrase ; une réécoute de 15 à 30 secondes du même enregistrement est proposée, jamais imposée.
+4. **Garder** — un mot emporté, ou aucun ; le mystère rejoint l’herbier et une nuance se diffuse dans les ailes du papillon.
+5. **Prolonger** — une invitation à écouter le monde réel, et la possibilité de mystifier un proche.
+
+## Stack
+
+React 18 · Vite 5 · TypeScript · CSS natif · SVG · Web Audio API · MediaRecorder · IndexedDB + localStorage · PWA.
+
+Aucun backend, aucun compte, aucune API payante, aucune IA en production, aucun traqueur, aucune police distante.
+
+## Démarrer
+
+```bash
+npm install
+npm run dev        # http://localhost:5173/MinutePapillon/
+```
+
+```bash
+npm run test       # 67 tests unitaires et d’intégrité
+npm run build      # tsc -b && vite build  → dist/
+npm run preview    # sert le build sur http://localhost:4173/MinutePapillon/
+```
+
+Parcours navigateur automatisés (mobile et bureau), sur le build de production :
+
+```bash
+npm run build
+npm run preview -- --port 4173 &
+node scripts/e2e.mjs http://localhost:4173/MinutePapillon/
+```
+
+Le script utilise le Chromium du système via `playwright-core` (`CHROMIUM_PATH` pour changer de binaire). Les captures sont écrites dans `.e2e-shots/`.
+
+Il couvre : lecture réelle et arrêt, quatre propositions, trois essais sans
+pénalité, révélation, dérive douce, herbier, mode démonstration, mystère
+partagé, navigation clavier, import et découpage, enregistrement au
+microphone (périphérique simulé), export HTML autonome rouvert en `file://`,
+export du bilan et rechargement hors connexion.
+
+## Modes d’URL
+
+| URL | Effet |
+|-----|-------|
+| `/MinutePapillon/` | jeu quotidien normal |
+| `/MinutePapillon/?demo=1` | démonstration : les sept mystères sont accessibles immédiatement, stockage totalement séparé |
+| `/MinutePapillon/?mystere=<id>` | mystère officiel partagé, jouable tout de suite, sans toucher à la progression du destinataire |
+
+## Structure
+
+```
+src/
+  content/        catalogue éditorial (aucune logique d’interface)
+    types.ts        types + catégories + zones du papillon
+    season-one.ts   les sept mystères de la saison 1
+    validate.ts     validation des contenus
+    catalog.ts      accès, saisons disponibles, erreurs au démarrage
+    audio-manifest.json  durées réelles des fichiers (vérifiées par les tests)
+  lib/            moteurs indépendants de React
+    audioEngine.ts  lecture, analyse, arrêt, libération des ressources
+    useMysteryPlayer.ts  branchement React du moteur audio
+    progress.ts     calendrier, découvertes, coloration
+    experiment.ts   mesures locales et export
+    quiz.ts         trois essais, ordre stable des propositions
+    signature.ts    enveloppe acoustique → tracé SVG
+    standalone.ts   génération sécurisée d’un mystère HTML autonome
+    share.ts        partage natif, copie, téléchargement
+    storage.ts, idb.ts, dates.ts, mode.ts, assets.ts
+  components/     papillon SVG, boutons, onde sonore
+  screens/        accueil, deviner, contempler, garder, prolonger, herbier, création, bilan
+  styles/app.css  direction artistique
+public/
+  audio/          les sept enregistrements (MP3)
+  icons/          icônes PWA originales
+  manifest.webmanifest
+scripts/
+  process-audio.mjs  découpe + normalisation EBU R128
+  audio-sources.json sources et fenêtres
+  sw-plugin.ts       service worker versionné par contenu
+  e2e.mjs            parcours navigateur
+tests/            contenus, essais, calendrier, papillon, signatures, export, HTML autonome, audio
+```
+
+## Ajouter un mystère
+
+Procédure complète : [`docs/ajouter-un-mystere.md`](docs/ajouter-un-mystere.md). En résumé :
+
+1. choisir un enregistrement du quotidien et **vérifier sa licence** ;
+2. l’ajouter à `scripts/audio-sources.json`, lancer `node scripts/process-audio.mjs` ;
+3. décrire le mystère dans `src/content/season-one.ts` (ou une nouvelle saison) ;
+4. mettre à jour `src/content/audio-manifest.json` et `CREDITS.md` ;
+5. `npm run test` : la validation refuse les contenus incomplets.
+
+Aucun composant d’interface n’a besoin d’être modifié pour accueillir un nouveau mystère ou une nouvelle saison.
+
+## Données et vie privée
+
+Tout reste sur l’appareil : progression, mots choisis, mesures d’usage, enregistrements personnels. Rien n’est transmis automatiquement. Le bilan JSON est exporté uniquement sur demande, sans identifiant, sans mots personnels, sans enregistrements. Un bouton permet de tout effacer (`Retour d’expérience`).
+
+## Déploiement
+
+Le build est prévu pour GitHub Pages avec `base: '/MinutePapillon/'` et un service worker généré à chaque build (version dérivée du contenu, donc jamais bloqué sur une ancienne version).
+
+- Application : <https://pierkiroule.github.io/MinutePapillon/>
+- Démonstration : <https://pierkiroule.github.io/MinutePapillon/?demo=1>
+
+Le workflow `.github/workflows/deploy.yml` installe, teste, compile et publie `dist/` à chaque intégration dans `main`. Il nécessite que GitHub Pages soit réglé sur **GitHub Actions** (Settings → Pages → Build and deployment → Source : GitHub Actions). Ce réglage ne peut pas être fait par le dépôt lui-même.
+
+## Limites connues
+
+- Safari iOS impose une interaction avant toute lecture : rien ne démarre automatiquement, et le premier son peut demander un second appui si le contexte audio a été suspendu par le système.
+- Les fichiers HTML de mystères personnels s’ouvrent mal depuis certaines messageries et depuis iOS ; il faut alors passer par Fichiers ou un navigateur.
+- Aucun lien public n’est généré pour les créations personnelles : il n’y a pas de backend, donc pas d’hébergement.
+- Les signatures graphiques de l’herbier sont calculées localement au premier affichage puis mises en cache ; la toute première ouverture d’un specimen peut demander un court décodage.
+
+## Crédits
+
+Voir [`CREDITS.md`](CREDITS.md). Sept enregistrements, tous sous CC0 1.0, provenant de Freesound, découpés et normalisés sans traitement décoratif.
