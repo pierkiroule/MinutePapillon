@@ -8,10 +8,10 @@ La minute du papillon sonore est un petit jeu quotidien de curiosité sonore et 
 
 Un même son, deux écoutes. La première pour deviner, la seconde pour s’émerveiller.
 
-Le logotype est un papillon à l’encre fine, ailes ouvertes, avec le titre posé dessus comme l’étiquette d’une planche naturaliste. Sept zones de ses ailes se colorent à l’aquarelle au fil des sons cueillis — jamais selon la réussite aux devinettes.
+Le logotype est **une double lemniscate** : deux infinis croisés, une lemniscate par paire d’ailes, dont le point de croisement tient lieu de corps. Les lobes hauts sont étirés, les lobes bas resserrés — deux ailes antérieures, deux ailes postérieures. Le titre est posé au-dessus, comme sur une planche naturaliste. Les quatre lobes, le corps, l’ocelle et le halo se colorent à l’aquarelle au fil des sons cueillis — jamais selon la réussite aux devinettes.
 
 <p align="center">
-  <img src="docs/captures/home.webp" width="200" alt="Accueil — le logotype papillon et le bouton Mon mystère du jour" />
+  <img src="docs/captures/home.webp" width="200" alt="Accueil — le logotype en double lemniscate et le bouton Mon mystère du jour" />
   <img src="docs/captures/guess.webp" width="200" alt="Deviner — extrait sonore, quatre propositions, trois essais" />
   <img src="docs/captures/contemplate.webp" width="200" alt="Contempler — la source révélée et la réécoute" />
   <img src="docs/captures/photo.webp" width="200" alt="Proposer une photo — préparation locale et envoi à la modération" />
@@ -96,7 +96,7 @@ src/
     share.ts        partage natif, copie, téléchargement
     photo.ts        redimensionnement, paquet de proposition, canal de modération
     storage.ts, idb.ts, dates.ts, mode.ts, assets.ts
-  components/     Logotype (papillon + titre), papillon audioréactif, boutons
+  components/     Logotype (double lemniscate + titre), papillon audioréactif, boutons
   screens/        accueil, deviner, contempler, garder, prolonger, herbier, création, photo, bilan
   styles/app.css  direction artistique
 public/
