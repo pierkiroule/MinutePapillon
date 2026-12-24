@@ -50,7 +50,7 @@ Dans `src/content/season-one.ts` (ou un nouveau fichier de saison), ajouter un o
 ```ts
 {
   id: 'mon-mystere',
-  seasonId: 'les-petits-merveilleux',
+  seasonId: 'les-petits-riens',
   order: 8,
   title: 'Le titre poétique',
   sourceName: 'Ce que c’était vraiment',

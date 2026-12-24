@@ -19,7 +19,7 @@ export function KeepStep({ mystery, onKeep }: KeepStepProps) {
           <p className="eyebrow">Ton herbier sonore</p>
           <h1 className="tagline">Quel mot emportes-tu avec toi&nbsp;?</h1>
           <p className="lead">
-            Un seul mot suffit. Il restera attaché à ce petit merveilleux, dans ton herbier.
+            Un seul mot suffit. Il restera attaché à ce petit rien, dans ton herbier.
           </p>
         </div>
 

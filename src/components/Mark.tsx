@@ -2,16 +2,16 @@ import { useId } from 'react';
 import type { WingColoring } from '../lib/progress';
 
 const FACE =
-  'M120 64C144 64 160 82 160 108C160 132 144 156 124 167C122 168.5 118 168.5 116 167C96 156 80 132 80 108C80 82 96 64 120 64Z';
+  'M120 58C136 58 148 73 148 94C148 113 140 137 126 150C123.4 152.4 116.6 152.4 114 150C100 137 92 113 92 94C92 73 104 58 120 58Z';
 
 const WING_LEFT_UP =
-  'M79 98C73 72 60 48 42 36C32 29 18 31 15 42C12 53 17 69 29 84C41 100 61 112 74 112C79 111 81 105 79 98Z';
+  'M93 97C88 78 78 52 64 36C56 27 44 25 38 33C30 43 25 62 27 78C29 92 44 105 66 108.5C79 110.5 89 108 93 103C95 100.5 94.5 99 93 97Z';
 const WING_LEFT_DOWN =
-  'M79 118C70 130 56 146 41 154C26 162 13 154 15 139C17 124 33 112 54 110C66 109 74 112 79 118Z';
+  'M93.5 112C87 124 74 147 58 158.5C48 165.5 36 163 35 151.5C34 138 46 122.5 68 114.5C79 110.6 89 109 93.5 112Z';
 const WING_RIGHT_UP =
-  'M161 98C167 72 180 48 198 36C208 29 222 31 225 42C228 53 223 69 211 84C199 100 179 112 166 112C161 111 159 105 161 98Z';
+  'M147 97C152 78 162 52 176 36C184 27 196 25 202 33C210 43 215 62 213 78C211 92 196 105 174 108.5C161 110.5 151 108 147 103C145 100.5 145.5 99 147 97Z';
 const WING_RIGHT_DOWN =
-  'M161 118C170 130 184 146 199 154C214 162 227 154 225 139C223 124 207 112 186 110C174 109 166 112 161 118Z';
+  'M146.5 112C153 124 166 147 182 158.5C192 165.5 204 163 205 151.5C206 138 194 122.5 172 114.5C161 110.6 151 109 146.5 112Z';
 
 const ZONE_FILL: Record<string, string> = {
   'aile-gauche-haute': WING_LEFT_UP,
@@ -27,7 +27,7 @@ interface MarkProps {
 }
 
 /**
- * Le visage de Minute papillon : un portrait à l'encre, paupières closes,
+ * Le visage de Minute Papillon : un portrait à l'encre, paupières closes,
  * et deux ailes qui lui tiennent lieu d'oreilles. Les nuances s'y déposent
  * comme une aquarelle, une par mystère cueilli.
  */
@@ -40,7 +40,7 @@ export function Mark({ coloring = [], className, label }: MarkProps) {
       className={className ? `mark ${className}` : 'mark'}
       viewBox="0 0 240 240"
       role="img"
-      aria-label={label ?? 'Visage de Minute papillon, ailes en oreilles'}
+      aria-label={label ?? 'Visage de Minute Papillon, ailes en oreilles'}
     >
       <defs>
         <filter id={`aquarelle-${uid}`} x="-30%" y="-30%" width="160%" height="160%">
@@ -48,46 +48,54 @@ export function Mark({ coloring = [], className, label }: MarkProps) {
           <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="3" seed="7" result="grain" />
           <feDisplacementMap in="flou" in2="grain" scale="7" xChannelSelector="R" yChannelSelector="G" />
         </filter>
+        <clipPath id={`face-${uid}`}>
+          <path d={FACE} />
+        </clipPath>
       </defs>
 
-      <g filter={`url(#aquarelle-${uid})`} opacity="0.55" aria-hidden="true">
-        {first('halo') ? <circle cx="120" cy="116" r="88" fill={first('halo')} opacity="0.5" /> : null}
+      <g filter={`url(#aquarelle-${uid})`} opacity="0.5" aria-hidden="true">
+        {first('halo') ? <circle cx="120" cy="112" r="86" fill={first('halo')} opacity="0.45" /> : null}
         {Object.entries(ZONE_FILL).map(([zone, path]) =>
           first(zone) ? <path key={zone} d={path} fill={first(zone)} /> : null,
         )}
         {first('corps') ? (
-          <>
-            <ellipse cx="103" cy="124" rx="9" ry="6.5" fill={first('corps')} />
-            <ellipse cx="137" cy="124" rx="9" ry="6.5" fill={first('corps')} />
-          </>
+          <rect
+            clipPath={`url(#face-${uid})`}
+            x="92"
+            y="58"
+            width="56"
+            height="94"
+            fill={first('corps')}
+            opacity="0.55"
+          />
         ) : null}
       </g>
 
       <g className="mark__wing mark__wing--left" aria-hidden="true">
-        <path d={WING_LEFT_UP} fill="rgba(255,253,247,0.5)" stroke="#303D37" strokeWidth="1.1" />
-        <path d={WING_LEFT_DOWN} fill="rgba(255,253,247,0.5)" stroke="#303D37" strokeWidth="1.1" />
-        <g fill="none" stroke="#303D37" strokeWidth="0.75" opacity="0.5" strokeLinecap="round">
-          <path d="M79 98C71 74 59 52 43 41" />
-          <path d="M79 98C69 90 53 84 36 85" />
-          <path d="M79 98C77 104 64 110 48 112" />
-          <path d="M79 118C70 128 57 140 42 148" />
-          <path d="M79 118C73 122 61 124 48 124" />
-          <path d="M17 46C20 62 27 78 38 90C48 101 62 110 73 111" opacity="0.35" />
-          <path d="M21 137C26 125 39 115 55 112" opacity="0.35" />
+        <path d={WING_LEFT_UP} fill="rgba(255,253,247,0.42)" stroke="#303D37" strokeWidth="0.9" />
+        <path d={WING_LEFT_DOWN} fill="rgba(255,253,247,0.42)" stroke="#303D37" strokeWidth="0.9" />
+        <g fill="none" stroke="#303D37" strokeWidth="0.55" opacity="0.45" strokeLinecap="round">
+          <path d="M91 99C75 90 55 68 45 43" />
+          <path d="M91 99C84 86 74 74 61 65" />
+          <path d="M91 99C78 99 54 95 34 81" />
+          <path d="M92 114C82 126 62 146 47 154" />
+          <path d="M92 114C80 123 64 138 52 148" />
+          <path d="M38 35C36 55 40 78 52 92C63 105 78 108 90 105" opacity="0.3" />
+          <path d="M37 149C40 136 52 124 68 117" opacity="0.3" />
         </g>
       </g>
 
       <g className="mark__wing mark__wing--right" aria-hidden="true">
-        <path d={WING_RIGHT_UP} fill="rgba(255,253,247,0.5)" stroke="#303D37" strokeWidth="1.1" />
-        <path d={WING_RIGHT_DOWN} fill="rgba(255,253,247,0.5)" stroke="#303D37" strokeWidth="1.1" />
-        <g fill="none" stroke="#303D37" strokeWidth="0.75" opacity="0.5" strokeLinecap="round">
-          <path d="M161 98C169 74 181 52 197 41" />
-          <path d="M161 98C171 90 187 84 204 85" />
-          <path d="M161 98C163 104 176 110 192 112" />
-          <path d="M161 118C170 128 183 140 198 148" />
-          <path d="M161 118C167 122 179 124 192 124" />
-          <path d="M223 46C220 62 213 78 202 90C192 101 178 110 167 111" opacity="0.35" />
-          <path d="M219 137C214 125 201 115 185 112" opacity="0.35" />
+        <path d={WING_RIGHT_UP} fill="rgba(255,253,247,0.42)" stroke="#303D37" strokeWidth="0.9" />
+        <path d={WING_RIGHT_DOWN} fill="rgba(255,253,247,0.42)" stroke="#303D37" strokeWidth="0.9" />
+        <g fill="none" stroke="#303D37" strokeWidth="0.55" opacity="0.45" strokeLinecap="round">
+          <path d="M149 99C165 90 185 68 195 43" />
+          <path d="M149 99C156 86 166 74 179 65" />
+          <path d="M149 99C162 99 186 95 206 81" />
+          <path d="M148 114C158 126 178 146 193 154" />
+          <path d="M148 114C160 123 176 138 188 148" />
+          <path d="M202 35C204 55 200 78 188 92C177 105 162 108 150 105" opacity="0.3" />
+          <path d="M203 149C200 136 188 124 172 117" opacity="0.3" />
         </g>
       </g>
 
@@ -95,34 +103,40 @@ export function Mark({ coloring = [], className, label }: MarkProps) {
         aria-hidden="true"
         fill="none"
         stroke={first('antennes') ?? '#303D37'}
-        strokeWidth="1.05"
+        strokeWidth="0.8"
         strokeLinecap="round"
-        opacity="0.85"
+        opacity="0.8"
       >
-        <path d="M11 42C7 30 12 19 22 14" />
-        <path d="M229 42C233 30 228 19 218 14" />
-        <circle cx="23.5" cy="12.5" r="1.7" fill={first('antennes') ?? '#303D37'} stroke="none" />
-        <circle cx="216.5" cy="12.5" r="1.7" fill={first('antennes') ?? '#303D37'} stroke="none" />
+        <path d="M37 33C31 23 35 13 45 9" />
+        <path d="M203 33C209 23 205 13 195 9" />
+        <circle cx="46.5" cy="8" r="1.3" fill={first('antennes') ?? '#303D37'} stroke="none" />
+        <circle cx="193.5" cy="8" r="1.3" fill={first('antennes') ?? '#303D37'} stroke="none" />
       </g>
 
       <g fill="none" stroke="#303D37" strokeLinecap="round" strokeLinejoin="round">
-        <path d={FACE} fill="rgba(255,253,247,0.6)" strokeWidth="1.3" />
-        <path d="M112 164C111 172 110 179 109 186M128 164C129 172 130 179 131 186" strokeWidth="1.05" opacity="0.45" />
-
-        <path d="M98 97C102 93 110 93 114 96M126 96C130 93 138 93 142 97" strokeWidth="0.9" opacity="0.4" />
-        <path d="M100 110C104 105 111 105 115 109M125 109C129 105 136 105 140 110" strokeWidth="1.25" />
+        <path d={FACE} fill="rgba(255,253,247,0.62)" strokeWidth="1" />
         <path
-          d="M101 113L99 116M105.5 114L104 117.5M139 113L141 116M134.5 114L136 117.5"
-          strokeWidth="0.7"
-          opacity="0.5"
+          d="M114 148.4C113.6 156 113.2 162 112.6 168M126 148.4C126.4 156 126.8 162 127.4 168"
+          strokeWidth="0.9"
+          opacity="0.35"
         />
-        <path d="M120 115C117 123 116 127 120 129" strokeWidth="1.05" opacity="0.7" />
-        <path d="M113 142C117 145.5 123 145.5 126 142" strokeWidth="1.15" />
-      </g>
 
-      <g aria-hidden="true" fill="#303D37" opacity="0.55">
-        <circle cx="172" cy="192" r="1.5" />
-        <circle cx="180" cy="200" r="2.4" fill="none" stroke="#303D37" strokeWidth="0.9" />
+        <path d="M98 80C104 68 110 64 120 64C130 64 136 68 142 80" strokeWidth="0.7" opacity="0.42" />
+        <path d="M99 84C96 96 97.5 108 95 120M141 84C144 96 142.5 108 145 120" strokeWidth="0.6" opacity="0.32" />
+
+        <path
+          d="M100 93.4C104 90.6 110.6 90.8 114 93M126 93C129.4 90.8 136 90.6 140 93.4"
+          strokeWidth="0.7"
+          opacity="0.38"
+        />
+        <path d="M101 104C104.5 99.8 111 99 115 101.6M139 104C135.5 99.8 129 99 125 101.6" strokeWidth="0.95" />
+        <path
+          d="M102.6 100.4L100.6 97.4M137.4 100.4L139.4 97.4M100.6 105.6L97.6 107.4M139.4 105.6L142.4 107.4"
+          strokeWidth="0.55"
+          opacity="0.4"
+        />
+        <path d="M120.4 107C119 115 118 119.4 120.6 121.6" strokeWidth="0.8" opacity="0.55" />
+        <path d="M113.2 131.8C116.8 134.8 123.2 134.8 126.8 131.8" strokeWidth="0.9" opacity="0.8" />
       </g>
     </svg>
   );

@@ -42,7 +42,7 @@ export function ProlongStep({
       <div className="stack stack--loose">
         <div className="stack">
           <p className="eyebrow">Prolonger</p>
-          <h1 className="tagline">Le merveilleux continue dehors.</h1>
+          <h1 className="tagline">Les petits riens continuent dehors.</h1>
         </div>
 
         <section className="card">

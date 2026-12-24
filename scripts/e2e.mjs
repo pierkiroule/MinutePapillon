@@ -111,7 +111,7 @@ async function playMystery(page, { answerCorrectly = true } = {}) {
   await page.locator('.word-chip').first().click();
   await page.getByRole('button', { name: 'Déposer dans mon herbier' }).click();
   await page.waitForSelector('.card');
-  check('étape prolonger atteinte', (await page.getByText('Le merveilleux continue dehors.').count()) >= 1);
+  check('étape prolonger atteinte', (await page.getByText('Les petits riens continuent dehors.').count()) >= 1);
   await page.getByRole('button', { name: 'Partager ce mystère' }).click();
   await page.waitForTimeout(500);
   const manual = page.locator('input[aria-label="Lien du mystère à copier"]');
@@ -136,7 +136,7 @@ async function run(viewport, tag) {
     () => document.documentElement.scrollWidth - document.documentElement.clientWidth,
   );
   check('aucun débordement horizontal', overflow <= 1);
-  check('signature présente', (await page.locator('.signature').innerText()).includes('merveilleux du quotidien'));
+  check('signature présente', (await page.locator('.signature').innerText()).includes('ptits riens du quotidien'));
   check('visage aux ailes-oreilles affiché', (await page.locator('.mark').count()) === 1);
   await shot(page, `${tag}-home`);
 
@@ -313,7 +313,7 @@ console.log('\n=== bilan ===');
   await page.getByRole('button', { name: 'Exporter mon bilan (JSON)' }).click();
   const download = await downloadPromise;
   const json = JSON.parse(readFileSync(await download.path(), 'utf8'));
-  check('bilan exporté', json.application === 'Minute papillon');
+  check('bilan exporté', json.application === 'Minute Papillon');
   check('bilan sans identité', !/@/.test(JSON.stringify(json)) && !('word' in (json.mysteries ?? {})));
   await shot(page, 'feedback');
   await context.close();

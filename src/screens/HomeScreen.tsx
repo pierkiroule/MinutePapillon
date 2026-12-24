@@ -44,16 +44,16 @@ export function HomeScreen({
       <div className="mark-stage">
         <Mark
           coloring={coloring}
-          label="Visage de Minute papillon : ses ailes-oreilles se colorent au fil des mystères cueillis"
+          label="Visage de Minute Papillon : ses ailes-oreilles se colorent au fil des mystères cueillis"
         />
       </div>
 
       <div className="stack stack--loose">
         <header className="center stack" style={{ gap: '0.35rem' }}>
           <h1 className="brand">
-            Minute papillon <span className="brand__glyph">•°</span>
+            Minute Papillon<span className="brand__glyph">•°</span>
           </h1>
-          <p className="signature">En quête du merveilleux du quotidien.</p>
+          <p className="signature">Posons-nous sur ces ptits riens du quotidien !</p>
         </header>
 
         <p className="tagline center">
@@ -111,7 +111,7 @@ export function HomeScreen({
 
           <button type="button" className="btn btn--quiet btn--wide" onClick={onOpenHerbarium}>
             Mon herbier sonore
-            {discoveredCount > 0 ? ` · ${discoveredCount} merveilleux` : ''}
+            {discoveredCount > 0 ? ` · ${discoveredCount} petits riens` : ''}
           </button>
           <button type="button" className="btn btn--quiet btn--wide" onClick={onOpenCreate}>
             Mystifier un proche

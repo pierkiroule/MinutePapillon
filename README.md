@@ -1,15 +1,17 @@
-# Minute papillon •°
+# Minute Papillon•°
 
-**En quête du merveilleux du quotidien.**
+**Posons-nous sur ces ptits riens du quotidien !**
 
 > Une minute pour jouer. Toute une journée pour s’émerveiller.
 
-Minute papillon est un petit jeu quotidien de curiosité sonore et poétique. Chaque jour, un son mystérieux venu du quotidien : on l’écoute, on tente de le reconnaître, on découvre ce qu’il était vraiment — puis on le réécoute autrement.
+Minute Papillon est un petit jeu quotidien de curiosité sonore et poétique. Chaque jour, un son mystérieux venu du quotidien : on l’écoute, on tente de le reconnaître, on découvre ce qu’il était vraiment — puis on le réécoute autrement.
 
 Un même son, deux écoutes. La première pour deviner, la seconde pour s’émerveiller.
 
+La marque s’écrit **Minute Papillon•°** — P majuscule, le symbole collé au mot. Le visage de l’accueil est un portrait à l’encre, paupières closes : ses deux ailes lui tiennent lieu d’oreilles, et se colorent à l’aquarelle au fil des sons cueillis.
+
 <p align="center">
-  <img src="docs/captures/home.webp" width="200" alt="Accueil — le visage aux ailes-oreilles et le bouton Mon mystère du jour" />
+  <img src="docs/captures/home.webp" width="200" alt="Accueil — le portrait à l’encre aux ailes-oreilles et le bouton Mon mystère du jour" />
   <img src="docs/captures/guess.webp" width="200" alt="Deviner — extrait sonore, quatre propositions, trois essais" />
   <img src="docs/captures/contemplate.webp" width="200" alt="Contempler — la source révélée et la réécoute" />
   <img src="docs/captures/herbarium.webp" width="200" alt="L’herbier sonore — spécimen avec sa signature acoustique" />
@@ -23,7 +25,7 @@ Ce n’est ni un outil thérapeutique, ni un programme de développement personn
 
 ## Le parcours
 
-1. **Le rendez-vous** — l’accueil, le visage de Minute papillon (un portrait à l’encre dont les ailes tiennent lieu d’oreilles), un bouton : « Mon mystère du jour ».
+1. **Le rendez-vous** — l’accueil, le visage de Minute Papillon (un portrait à l’encre dont les ailes tiennent lieu d’oreilles), un bouton : « Mon mystère du jour ».
 2. **Deviner** — un extrait de 3 à 8 secondes, quatre propositions plausibles, trois essais, des formulations douces.
 3. **Contempler** — la source est révélée, avec son titre poétique et une phrase ; une réécoute de 15 à 30 secondes du même enregistrement est proposée, jamais imposée. Sous le son, « le monde sonore » : six fragments sensoriels qui font entendre le grain, la matière, le mouvement — et s’ouvrent un à un pendant l’écoute.
 4. **Garder** — un mot emporté, ou aucun ; le mystère rejoint l’herbier et une nuance se diffuse dans les ailes du papillon.

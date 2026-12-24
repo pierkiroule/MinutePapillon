@@ -120,7 +120,7 @@ export function App() {
         }),
       );
       setExperiment((value) => noteDiscoveryDay(value, mystery.id, today));
-      setToast('Ce petit merveilleux rejoint ton herbier.');
+      setToast('Ce petit rien rejoint ton herbier.');
     },
     [],
   );
@@ -129,7 +129,7 @@ export function App() {
     async (mystery: Mystery) => {
       const url = buildShareUrl(window.location.href, mystery.id);
       const outcome = await shareOrCopy({
-        title: 'Minute papillon •°',
+        title: 'Minute Papillon•°',
         text: 'Un petit mystère sonore t’attend. Écoute, devine, puis découvre.',
         url,
       });
@@ -224,9 +224,9 @@ export function App() {
         <div className="screen">
           <div className="stack stack--loose">
             <p className="eyebrow">Mystère partagé</p>
-            <h1 className="tagline">Le merveilleux continue dehors.</h1>
+            <h1 className="tagline">Les petits riens continuent dehors.</h1>
             <p className="lead">
-              Ce mystère était un détour. Ta propre série de petits merveilleux t’attend, sans rien
+              Ce mystère était un détour. Ta propre série de petits riens t’attend, sans rien
               bousculer.
             </p>
             <div className="actions">

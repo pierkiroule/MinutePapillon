@@ -117,7 +117,7 @@ export function setAnswer(
 /** Bilan volontairement exportable : sans identité, sans mots personnels. */
 export function exportExperiment(state: ExperimentState, nowIso: string): string {
   const payload = {
-    application: 'Minute papillon',
+    application: 'Minute Papillon',
     nature: 'bilan local d’expérimentation, sans identifiant personnel',
     exportedAt: nowIso,
     firstVisit: state.firstVisit,

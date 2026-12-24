@@ -3,15 +3,15 @@ import type { Season } from './types';
 const FREESOUND = 'https://creativecommons.org/publicdomain/zero/1.0/';
 
 export const seasonOne: Season = {
-  id: 'les-petits-merveilleux',
-  title: 'Les petits merveilleux',
+  id: 'les-petits-riens',
+  title: 'Les petits riens',
   subtitle: 'Première saison',
   closingSentence:
-    'Les sept petits merveilleux sont maintenant dans ton herbier. Le monde dehors en garde mille autres.',
+    'Les sept petits riens sont maintenant dans ton herbier. Le monde dehors en garde mille autres.',
   mysteries: [
     {
       id: 'pluie-miniature',
-      seasonId: 'les-petits-merveilleux',
+      seasonId: 'les-petits-riens',
       order: 1,
       title: 'La pluie miniature',
       sourceName: 'Gouttes de pluie sur des feuilles',
@@ -54,7 +54,7 @@ export const seasonOne: Season = {
     },
     {
       id: 'musique-du-froid',
-      seasonId: 'les-petits-merveilleux',
+      seasonId: 'les-petits-riens',
       order: 2,
       title: 'La musique du froid',
       sourceName: 'Pas dans la neige',
@@ -97,7 +97,7 @@ export const seasonOne: Season = {
     },
     {
       id: 'souffle-des-ailes',
-      seasonId: 'les-petits-merveilleux',
+      seasonId: 'les-petits-riens',
       order: 3,
       title: 'Le souffle des ailes',
       sourceName: 'Battements d’ailes d’un oiseau',
@@ -140,7 +140,7 @@ export const seasonOne: Season = {
     },
     {
       id: 'moteur-de-la-tendresse',
-      seasonId: 'les-petits-merveilleux',
+      seasonId: 'les-petits-riens',
       order: 4,
       title: 'Le moteur de la tendresse',
       sourceName: 'Ronronnement d’un chat',
@@ -183,7 +183,7 @@ export const seasonOne: Season = {
     },
     {
       id: 'musique-du-matin',
-      seasonId: 'les-petits-merveilleux',
+      seasonId: 'les-petits-riens',
       order: 5,
       title: 'La musique du matin',
       sourceName: 'Cuillère remuant doucement dans une tasse',
@@ -227,7 +227,7 @@ export const seasonOne: Season = {
     },
     {
       id: 'murmures-du-feu',
-      seasonId: 'les-petits-merveilleux',
+      seasonId: 'les-petits-riens',
       order: 6,
       title: 'Les murmures du feu',
       sourceName: 'Crépitement du bois',
@@ -272,7 +272,7 @@ export const seasonOne: Season = {
     },
     {
       id: 'danse-invisible',
-      seasonId: 'les-petits-merveilleux',
+      seasonId: 'les-petits-riens',
       order: 7,
       title: 'La danse invisible',
       sourceName: 'Un drapeau qui claque au vent',

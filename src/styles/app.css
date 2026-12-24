@@ -118,6 +118,7 @@ body {
   white-space: nowrap;
   font-style: italic;
   color: var(--ink-soft);
+  margin-left: 0.04em;
 }
 
 .signature {
