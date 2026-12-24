@@ -105,14 +105,20 @@ Règles éditoriales vérifiées par `src/content/validate.ts` :
 
 ### Écrire le monde sonore
 
-C'est le cœur contemplatif du mystère : six fragments qui décrivent ce que l'on entend quand on prend le temps, comme une planche de naturaliste sonore. Quelques règles d'écriture, tenues par les tests et par la relecture :
+C'est le cœur contemplatif du mystère : six observations très détaillées de ce que l'on entend quand on prend le temps. Le registre est celui d'un carnet d'écoute, pas d'un poème : aucune image, aucune comparaison, aucune personnification. La contemplation vient de la précision et de la lenteur, jamais d'un ornement.
 
-- décrire des sensations (grain, matière, mouvement, chaleur, espace), jamais des causes ni des mécanismes ;
-- une image par fragment, courte, concrète, lisible sur un téléphone ;
-- varier les sens : le son, mais aussi la lumière, la poussière, le froid, l'odeur ;
-- ne pas répéter le nom exact de la source, ni la phrase poétique ;
-- ne jamais expliquer pourquoi le son est ainsi : la compréhension vient de l'écoute, pas du texte ;
-- finir sur une image qui s'éloigne, qui laisse le silence revenir.
+Règles d'écriture, tenues par la relecture :
+
+- décrire ce qui s'entend et se compte : nombre d'événements par seconde, durée des attaques et des extinctions, registre occupé, écarts de niveau, silences, proximité de la source ;
+- une observation par fragment, phrase calme et complète, lisible sur un téléphone ;
+- s'appuyer sur l'enregistrement réel : mesurer avant d'écrire, ne jamais inventer un chiffre ;
+- ne pas nommer exactement la source, ni répéter la phrase poétique ;
+- ne pas expliquer pourquoi le son est ainsi : la compréhension vient de l'écoute, pas du texte ;
+- finir sur une observation qui laisse le son s'éteindre.
+
+La couche poétique du mystère vit uniquement dans `poeticSentence`, et les invitations dans `realWorldInvitation`. Le monde sonore, lui, reste factuel.
+
+Exemple, pour un son continu et clair : « Les impacts tombent en continu, cinq à six par seconde, sans qu'aucun ne se détache vraiment. »
 
 Les fragments s'affichent un à un pendant la réécoute contemplative (toutes les 1,6 s), et d'un seul bloc si `prefers-reduced-motion` est actif.
 
