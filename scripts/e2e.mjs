@@ -18,7 +18,13 @@ mkdirSync(SHOTS, { recursive: true });
 
 const browser = await chromium.launch({
   executablePath: process.env.CHROMIUM_PATH ?? '/usr/bin/chromium',
-  args: ['--no-sandbox', '--autoplay-policy=no-user-gesture-required', '--mute-audio'],
+  args: [
+    '--no-sandbox',
+    '--autoplay-policy=no-user-gesture-required',
+    '--mute-audio',
+    '--use-fake-device-for-media-stream',
+    '--use-fake-ui-for-media-stream',
+  ],
 });
 
 const failures = [];
@@ -271,6 +277,23 @@ console.log('\n=== création personnelle ===');
 }
 
 // Bilan d'expérimentation : export JSON sans données personnelles.
+console.log('\n=== enregistrement au microphone ===');
+{
+  const { context, page } = await newPage({ width: 390, height: 844 }, BASE);
+  await page.getByRole('button', { name: 'Mystifier un proche' }).click();
+  await page.getByRole('button', { name: 'Enregistrer avec le microphone' }).click();
+  await page.getByRole('button', { name: 'Enregistrer un son' }).click();
+  await page.waitForTimeout(1300);
+  const indicator = await page.locator('.recorder [aria-live="polite"]').innerText();
+  check('indicateur d’enregistrement visible', /Enregistrement/.test(indicator));
+  check('durée maximale annoncée', /30 s/.test(indicator));
+  await page.waitForTimeout(1200);
+  await page.getByRole('button', { name: 'Arrêter et garder' }).click();
+  await page.waitForSelector('#trim-start', { timeout: 20000 });
+  check('enregistrement découpable', true);
+  await context.close();
+}
+
 console.log('\n=== bilan ===');
 {
   const { context, page } = await newPage({ width: 390, height: 844 }, BASE);

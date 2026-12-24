@@ -58,6 +58,12 @@ node scripts/e2e.mjs http://localhost:4173/MinutePapillon/
 
 Le script utilise le Chromium du système via `playwright-core` (`CHROMIUM_PATH` pour changer de binaire). Les captures sont écrites dans `.e2e-shots/`.
 
+Il couvre : lecture réelle et arrêt, quatre propositions, trois essais sans
+pénalité, révélation, dérive douce, herbier, mode démonstration, mystère
+partagé, navigation clavier, import et découpage, enregistrement au
+microphone (périphérique simulé), export HTML autonome rouvert en `file://`,
+export du bilan et rechargement hors connexion.
+
 ## Modes d’URL
 
 | URL | Effet |

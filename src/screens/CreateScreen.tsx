@@ -41,7 +41,7 @@ function pickMimeType(): string | undefined {
 
 function Recorder({ onRecorded, onCancel }: { onRecorded: (blob: Blob) => void; onCancel: () => void }) {
   const [recording, setRecording] = useState(false);
-  const [seconds, setSeconds] = useState(0);
+  const [elapsed, setElapsed] = useState(0);
   const [error, setError] = useState<string | null>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const recorderRef = useRef<MediaRecorder | null>(null);
@@ -126,9 +126,9 @@ function Recorder({ onRecorded, onCancel }: { onRecorded: (blob: Blob) => void; 
       }
       recorder.start();
       setRecording(true);
-      setSeconds(0);
+      setElapsed(0);
       timerRef.current = window.setInterval(() => {
-        setSeconds((value) => {
+        setElapsed((value) => {
           if (value + 1 >= MAX_RECORDING_SECONDS) {
             recorder.state === 'recording' && recorder.stop();
             return MAX_RECORDING_SECONDS;
@@ -158,7 +158,7 @@ function Recorder({ onRecorded, onCancel }: { onRecorded: (blob: Blob) => void; 
         {recording ? (
           <>
             <span className="recording-dot" aria-hidden="true" />
-            Enregistrement · {seconds} s / {MAX_RECORDING_SECONDS} s
+            Enregistrement · {elapsed} s / {MAX_RECORDING_SECONDS} s
           </>
         ) : (
           'Prêt à écouter le monde.'
@@ -217,6 +217,8 @@ export function CreateScreen({
       if (source) URL.revokeObjectURL(source.url);
     };
   }, [source]);
+
+  useEffect(() => () => previewRef.current?.pause(), []);
 
   const acceptBlob = async (blob: Blob, origin: 'recorded' | 'imported') => {
     setError(null);
