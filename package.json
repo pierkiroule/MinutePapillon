@@ -12,7 +12,9 @@
     "test:watch": "vitest",
     "typecheck": "tsc -b --noEmit false --emitDeclarationOnly false",
     "audio": "node scripts/process-audio.mjs",
-    "e2e": "node scripts/e2e.mjs"
+    "e2e": "node scripts/e2e.mjs",
+    "icons": "node scripts/icons.mjs",
+    "captures": "node scripts/captures.mjs"
   },
   "dependencies": {
     "react": "^18.3.1",

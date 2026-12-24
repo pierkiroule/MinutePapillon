@@ -29,6 +29,21 @@ function validateMystery(
   if (!mystery.sourceName?.trim()) fail('nom de la source manquant');
   if (!mystery.poeticSentence?.trim()) fail('phrase poétique manquante');
   if (!mystery.realWorldInvitation?.trim()) fail('invitation manquante');
+
+  const world = mystery.sonicWorld ?? [];
+  if (world.length < 4 || world.length > 8) {
+    fail(`monde sonore : 4 à 8 fragments attendus, reçu ${world.length}`);
+  }
+  if (world.some((line) => !line?.trim())) fail('fragment de monde sonore vide');
+  if (world.some((line) => line.length < 18 || line.length > 165)) {
+    fail('fragment de monde sonore hors bornes (18 à 165 caractères)');
+  }
+  if (new Set(world.map((line) => line.trim().toLowerCase())).size !== world.length) {
+    fail('fragments de monde sonore dupliqués');
+  }
+  if (world.some((line) => line.trim() === mystery.poeticSentence.trim())) {
+    fail('le monde sonore répète la phrase poétique');
+  }
   if (!mystery.audioSrc?.trim() || /^https?:/.test(mystery.audioSrc)) {
     fail('audioSrc doit être un chemin local');
   }

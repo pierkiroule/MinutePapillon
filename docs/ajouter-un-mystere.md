@@ -67,6 +67,14 @@ Dans `src/content/season-one.ts` (ou un nouveau fichier de saison), ajouter un o
   ],
   correctOptionId: 'bonne',
   poeticSentence: 'Une phrase courte, concrète, non explicative.',
+  sonicWorld: [
+    'Un premier détail, très concret, que l’on entend en tendant l’oreille.',
+    'Un deuxième, plus ténu, presque en arrière-plan.',
+    'Une comparaison sensorielle, sans expliquer le son.',
+    'Un mouvement : ce que fait le son dans l’espace.',
+    'Un détail de matière, de grain, de texture.',
+    'Une image finale qui laisse la place au silence.',
+  ],
   resonanceWords: ['mot', 'mot', 'mot', 'mot'],
   realWorldInvitation: 'Aujourd’hui, prête attention à…',
   butterflyColor: '#8FA78D',
@@ -92,7 +100,21 @@ Règles éditoriales vérifiées par `src/content/validate.ts` :
 - identifiants uniques, `order` unique et croissant ;
 - une zone de papillon par mystère, sans doublon dans la saison ;
 - crédits complets (auteur, licence, URL) ;
-- catégorie existante.
+- catégorie existante ;
+- `sonicWorld` : 4 à 8 fragments (six recommandés), chacun entre 18 et 165 caractères, tous différents, aucun identique à `poeticSentence`.
+
+### Écrire le monde sonore
+
+C'est le cœur contemplatif du mystère : six fragments qui décrivent ce que l'on entend quand on prend le temps, comme une planche de naturaliste sonore. Quelques règles d'écriture, tenues par les tests et par la relecture :
+
+- décrire des sensations (grain, matière, mouvement, chaleur, espace), jamais des causes ni des mécanismes ;
+- une image par fragment, courte, concrète, lisible sur un téléphone ;
+- varier les sens : le son, mais aussi la lumière, la poussière, le froid, l'odeur ;
+- ne pas répéter le nom exact de la source, ni la phrase poétique ;
+- ne jamais expliquer pourquoi le son est ainsi : la compréhension vient de l'écoute, pas du texte ;
+- finir sur une image qui s'éloigne, qui laisse le silence revenir.
+
+Les fragments s'affichent un à un pendant la réécoute contemplative (toutes les 1,6 s), et d'un seul bloc si `prefers-reduced-motion` est actif.
 
 Les sept zones disponibles : `aile-gauche-haute`, `aile-gauche-basse`, `aile-droite-haute`, `aile-droite-basse`, `corps`, `antennes`, `halo`. Une saison de sept mystères peut donc colorer le papillon entier ; une saison suivante peut réutiliser les zones, dans un autre ordre.
 

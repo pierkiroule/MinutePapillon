@@ -60,6 +60,19 @@ describe('catalogue éditorial', () => {
     }
   });
 
+  it('ouvre un monde sonore de six fragments sensoriels par mystère', () => {
+    for (const mystery of seasonOne.mysteries) {
+      expect(mystery.sonicWorld.length).toBeGreaterThanOrEqual(4);
+      expect(mystery.sonicWorld.length).toBeLessThanOrEqual(8);
+      expect(new Set(mystery.sonicWorld).size).toBe(mystery.sonicWorld.length);
+      for (const line of mystery.sonicWorld) {
+        expect(line.trim().length).toBeGreaterThan(17);
+        expect(line).not.toBe(mystery.poeticSentence);
+        expect(line).not.toContain(mystery.sourceName);
+      }
+    }
+  });
+
   it('retrouve un mystère par identifiant', () => {
     expect(findMystery('musique-du-matin')?.sourceName).toContain('Cuillère');
     expect(findMystery('inexistant')).toBeUndefined();
@@ -91,6 +104,28 @@ describe('validation des contenus', () => {
     const broken = clone();
     broken.mysteries[1].butterflyZone = broken.mysteries[0].butterflyZone;
     expect(validateSeasons([broken]).some((issue) => issue.message.includes('zone de papillon'))).toBe(true);
+  });
+
+  it('refuse un monde sonore absent', () => {
+    const broken = clone();
+    delete (broken.mysteries[0] as { sonicWorld?: string[] }).sonicWorld;
+    expect(validateSeasons([broken]).some((issue) => issue.message.includes('monde sonore'))).toBe(true);
+  });
+
+  it('refuse un monde sonore trop court ou répétitif', () => {
+    const tooShort = clone();
+    tooShort.mysteries[0].sonicWorld = tooShort.mysteries[0].sonicWorld.slice(0, 2);
+    expect(validateSeasons([tooShort]).some((issue) => issue.message.includes('monde sonore'))).toBe(true);
+
+    const repeated = clone();
+    repeated.mysteries[0].sonicWorld[1] = repeated.mysteries[0].sonicWorld[0];
+    expect(validateSeasons([repeated]).some((issue) => issue.message.includes('dupliqués'))).toBe(true);
+  });
+
+  it('refuse un fragment de monde sonore trop bavard', () => {
+    const broken = clone();
+    broken.mysteries[0].sonicWorld[0] = 'a'.repeat(180);
+    expect(validateSeasons([broken]).some((issue) => issue.message.includes('hors bornes'))).toBe(true);
   });
 
   it('refuse un identifiant dupliqué', () => {

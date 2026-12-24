@@ -65,6 +65,11 @@ export interface Mystery {
   options: MysteryOption[];
   correctOptionId: string;
   poeticSentence: string;
+  /**
+   * Le monde sonore : six fragments sensoriels qui décrivent ce que l'on
+   * entend quand on prend le temps. Aucune explication, seulement des images.
+   */
+  sonicWorld: string[];
   resonanceWords: string[];
   realWorldInvitation: string;
   butterflyColor: string;
