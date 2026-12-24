@@ -1,0 +1,143 @@
+import { Butterfly } from '../components/Butterfly';
+import type { Discovery, DayStatus, WingColoring } from '../lib/progress';
+import type { Mystery, Season } from '../content/types';
+import type { Mode } from '../lib/mode';
+
+interface HomeScreenProps {
+  season: Season;
+  mode: Mode;
+  status: DayStatus;
+  coloring: WingColoring[];
+  discoveredCount: number;
+  introSeen: boolean;
+  lastDiscovery: { mystery: Mystery; discovery: Discovery } | null;
+  onStart: () => void;
+  onOpenHerbarium: () => void;
+  onOpenCreate: () => void;
+  onOpenFeedback: () => void;
+  onReplayLast: () => void;
+  onRestartDemo: () => void;
+  onLeaveDemo: () => void;
+}
+
+export function HomeScreen({
+  season,
+  mode,
+  status,
+  coloring,
+  discoveredCount,
+  introSeen,
+  lastDiscovery,
+  onStart,
+  onOpenHerbarium,
+  onOpenCreate,
+  onOpenFeedback,
+  onReplayLast,
+  onRestartDemo,
+  onLeaveDemo,
+}: HomeScreenProps) {
+  const isDemo = mode.kind === 'demo';
+  const total = season.mysteries.length;
+
+  return (
+    <div className="screen">
+      <div className="butterfly-stage">
+        <Butterfly coloring={coloring} label="Papillon de ton herbier sonore" />
+      </div>
+
+      <div className="stack stack--loose">
+        <header className="center stack" style={{ gap: '0.35rem' }}>
+          <h1 className="brand">
+            Minute papillon <span className="brand__glyph">•°</span>
+          </h1>
+          <p className="signature">En quête du merveilleux du quotidien.</p>
+        </header>
+
+        <p className="tagline center">
+          Une minute pour jouer.
+          <br />
+          Toute une journée pour s’émerveiller.
+        </p>
+
+        {!introSeen ? (
+          <p className="lead center">
+            Chaque jour, un petit mystère à écouter, à deviner et à savourer.
+          </p>
+        ) : null}
+
+        {isDemo ? (
+          <div className="center">
+            <span className="badge">Mode démonstration</span>
+          </div>
+        ) : null}
+
+        <div className="actions">
+          {status.kind === 'available' ? (
+            <button type="button" className="btn btn--primary btn--wide" onClick={onStart}>
+              {isDemo
+                ? `Mystère ${status.mystery.order} sur ${total}`
+                : discoveredCount === 0
+                  ? 'Mon mystère du jour'
+                  : 'Mon nouveau mystère du jour'}
+            </button>
+          ) : null}
+
+          {status.kind === 'tomorrow' ? (
+            <>
+              <p className="lead center">
+                Ton prochain mystère arrive demain. Rien ne presse, rien ne se perd.
+              </p>
+              {lastDiscovery ? (
+                <button type="button" className="btn btn--wide" onClick={onReplayLast}>
+                  Réécouter « {lastDiscovery.mystery.title} »
+                </button>
+              ) : null}
+            </>
+          ) : null}
+
+          {status.kind === 'season-complete' ? (
+            <>
+              <p className="poem center">{season.closingSentence}</p>
+              {lastDiscovery ? (
+                <button type="button" className="btn btn--wide" onClick={onReplayLast}>
+                  Réécouter « {lastDiscovery.mystery.title} »
+                </button>
+              ) : null}
+            </>
+          ) : null}
+
+          <button type="button" className="btn btn--quiet btn--wide" onClick={onOpenHerbarium}>
+            Mon herbier sonore
+            {discoveredCount > 0 ? ` · ${discoveredCount} merveilleux` : ''}
+          </button>
+          <button type="button" className="btn btn--quiet btn--wide" onClick={onOpenCreate}>
+            Mystifier un proche
+          </button>
+        </div>
+
+        {isDemo ? (
+          <div className="actions actions--row">
+            <button type="button" className="linkish" onClick={onRestartDemo}>
+              Recommencer la démonstration
+            </button>
+            <button type="button" className="linkish" onClick={onLeaveDemo}>
+              Revenir au jeu quotidien
+            </button>
+          </div>
+        ) : null}
+
+        <footer className="footer">
+          <div className="progress-dots" aria-hidden="true">
+            {season.mysteries.map((mystery) => (
+              <span key={mystery.id} data-done={coloring.some((tint) => tint.mysteryId === mystery.id)} />
+            ))}
+          </div>
+          <button type="button" className="linkish" onClick={onOpenFeedback}>
+            Retour d’expérience
+          </button>
+          <p className="tiny">Aucun compte, aucun traqueur, tout reste sur cet appareil.</p>
+        </footer>
+      </div>
+    </div>
+  );
+}
