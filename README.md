@@ -28,7 +28,7 @@ Ce n’est ni un outil thérapeutique, ni un programme de développement personn
 
 1. **Le rendez-vous** — l’accueil, le logotype papillon, un bouton : « Mon mystère du jour ».
 2. **Deviner** — un extrait de 3 à 8 secondes, quatre propositions plausibles, trois essais, des formulations douces.
-3. **Contempler** — la source est révélée, avec son titre poétique et une phrase ; une réécoute de 15 à 30 secondes du même enregistrement est proposée, jamais imposée. Sous le son, « le monde sonore » : six fragments sensoriels qui font entendre le grain, la matière, le mouvement — et s’ouvrent un à un pendant l’écoute.
+3. **Contempler** — la source est révélée, avec son titre poétique et une phrase ; une réécoute de 15 à 30 secondes du même enregistrement est proposée, jamais imposée. Sous le son, « le monde sonore » : six observations très détaillées du signal — densité des événements, attaques, registre, silences — qui s’ouvrent un à un pendant l’écoute.
 4. **Garder** — un mot emporté, ou aucun ; le mystère rejoint l’herbier et une nuance se diffuse dans les ailes du papillon.
 5. **Prolonger** — une invitation à écouter le monde réel, et la possibilité de mystifier un proche.
 
