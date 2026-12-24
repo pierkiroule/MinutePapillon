@@ -38,6 +38,9 @@ jobs:
 
       - name: Configurer Pages
         uses: actions/configure-pages@v5
+        with:
+          # Active Pages tout seul si le réglage n'a pas encore été fait à la main.
+          enablement: true
 
       - name: Préparer l’artefact
         uses: actions/upload-pages-artifact@v3
