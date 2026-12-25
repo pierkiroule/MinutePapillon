@@ -1,0 +1,2635 @@
+{
+  "season": {
+    "id": "resonances",
+    "title": "Les résonances du quotidien",
+    "subtitle": "Deuxième saison",
+    "closingSentence": "Les vingt-cinq résonances sont là. Le monde dehors en garde mille autres, plus discrètes encore.",
+    "mysteries": [
+      {
+        "id": "tic-tac-horloge",
+        "seasonId": "resonances",
+        "order": 1,
+        "title": "Le temps suspendu",
+        "sourceName": "Tic-tac d'une horloge",
+        "audioSrc": "audio/resonances/tic-tac-horloge.mp3",
+        "mysteryStart": 0,
+        "mysteryEnd": 6,
+        "contemplationStart": 0,
+        "contemplationEnd": 12,
+        "options": [
+          {
+            "id": "tic-tac-horloge-3",
+            "label": "Bielle de machine à coudre"
+          },
+          {
+            "id": "tic-tac-horloge-4",
+            "label": "Métronome"
+          },
+          {
+            "id": "tic-tac-horloge-1",
+            "label": "Tic-tac d'une horloge"
+          },
+          {
+            "id": "tic-tac-horloge-2",
+            "label": "Goutte d'eau dans un évier"
+          }
+        ],
+        "correctOptionId": "tic-tac-horloge-1",
+        "poeticSentence": "Le temps ne passe pas : il bat, tout près.",
+        "sonicWorld": [
+          "Le son avance par événements séparés, environ 1.3 par seconde.",
+          "Entre deux événements, le niveau descend de 20 décibels : les silences sont réels.",
+          "Chaque attaque est nette, et sa fin plus courte encore que son début.",
+          "L'essentiel de l'énergie se situe dans le grave.",
+          "La fin ne s'annonce pas : le son s'arrête au milieu de lui-même."
+        ],
+        "resonanceWords": [
+          "temps",
+          "patience",
+          "présence",
+          "silence"
+        ],
+        "realWorldInvitation": "Aujourd'hui, laisse une horloge te rappeler l'heure sans la regarder.",
+        "butterflyColor": "#D4A45F",
+        "butterflyZone": "aile-gauche-haute",
+        "category": "gestes-ordinaires",
+        "listeningHint": null,
+        "existentialTheme": "Le temps",
+        "resonanceQuestion": "À quoi aimerais-tu offrir davantage de temps ?",
+        "association": "composition-editoriale",
+        "validationStatus": "valide",
+        "verifiedAt": "2026-12-24",
+        "credits": {
+          "title": "Tick2.ogg",
+          "author": "Marble Toast",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Tick2.ogg",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        },
+        "photo": {
+          "src": "photos/resonances/tic-tac-horloge.webp",
+          "alt": "Une horloge ancienne, cadran clair et aiguilles fines",
+          "credits": {
+            "author": "Creator:Schöner",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Pendulum_clock_MET_36167.jpg"
+          }
+        },
+        "_media": {
+          "audio": {
+            "file": "File:Tick2.ogg",
+            "author": "Marble Toast",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Tick2.ogg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Tick2.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "application/ogg",
+            "verifiedAt": "2026-12-24",
+            "bytes": 193140,
+            "duration": 12,
+            "lufs": -19.6,
+            "truePeak": 0.7,
+            "start": 24.36
+          },
+          "photo": {
+            "file": "File:Pendulum clock MET 36167.jpg",
+            "author": "Creator:Schöner",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Pendulum_clock_MET_36167.jpg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Pendulum_clock_MET_36167.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "image/jpeg",
+            "verifiedAt": "2026-12-24",
+            "bytes": 59140,
+            "quality": 82
+          }
+        }
+      },
+      {
+        "id": "porte-qui-s-ouvre",
+        "seasonId": "resonances",
+        "order": 2,
+        "title": "Le seuil",
+        "sourceName": "Une porte qui s'ouvre",
+        "audioSrc": "audio/resonances/porte-qui-s-ouvre.mp3",
+        "mysteryStart": 0,
+        "mysteryEnd": 6,
+        "contemplationStart": 0,
+        "contemplationEnd": 12,
+        "options": [
+          {
+            "id": "porte-qui-s-ouvre-1",
+            "label": "Une porte qui s'ouvre"
+          },
+          {
+            "id": "porte-qui-s-ouvre-2",
+            "label": "Un tiroir en bois"
+          },
+          {
+            "id": "porte-qui-s-ouvre-3",
+            "label": "Une poutre qui travaille"
+          },
+          {
+            "id": "porte-qui-s-ouvre-4",
+            "label": "Un grillon"
+          }
+        ],
+        "correctOptionId": "porte-qui-s-ouvre-1",
+        "poeticSentence": "Une porte qui s'ouvre ne demande rien d'autre que d'avancer.",
+        "sonicWorld": [
+          "Le son tient en un seul bloc, sans rupture, du début à la fin.",
+          "Son niveau se déplace lentement, de 32 décibels au plus entre les creux et les pleins.",
+          "Aucun événement ne se détache vraiment : tout se fond dans la même matière.",
+          "L'énergie occupe surtout le médium, sans hauteur identifiable.",
+          "Rien ne se répète à l'identique : chaque seconde reprend la précédente sans la copier."
+        ],
+        "resonanceWords": [
+          "ouverture",
+          "seuil",
+          "accueil",
+          "présence"
+        ],
+        "realWorldInvitation": "Aujourd'hui, remarque le bruit d'une porte que tu franchis.",
+        "butterflyColor": "#8FA78D",
+        "butterflyZone": "aile-droite-haute",
+        "category": "gestes-ordinaires",
+        "listeningHint": null,
+        "existentialTheme": "L'ouverture",
+        "resonanceQuestion": "Qu'aimerais-tu laisser entrer dans ta vie ?",
+        "association": "composition-editoriale",
+        "validationStatus": "valide",
+        "verifiedAt": "2026-12-24",
+        "credits": {
+          "title": "Rusty metal door clasp 02.ogg",
+          "author": "stephan",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Rusty_metal_door_clasp_02.ogg",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Rusty_metal_door_clasp_02.ogg"
+        },
+        "photo": {
+          "src": "photos/resonances/porte-qui-s-ouvre.webp",
+          "alt": "Une porte en bois entrouverte sur une pièce claire",
+          "credits": {
+            "author": "Jebulon",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Wooden_door_lion_heads_Vienna_variant.jpg"
+          }
+        },
+        "_media": {
+          "audio": {
+            "file": "File:Rusty metal door clasp 02.ogg",
+            "author": "stephan",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Rusty_metal_door_clasp_02.ogg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Rusty_metal_door_clasp_02.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "application/ogg",
+            "verifiedAt": "2026-12-24",
+            "bytes": 193140,
+            "duration": 12,
+            "lufs": -18.5,
+            "truePeak": -1.3,
+            "start": 12.08
+          },
+          "photo": {
+            "file": "File:Wooden door lion heads Vienna variant.jpg",
+            "author": "Jebulon",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Wooden_door_lion_heads_Vienna_variant.jpg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Wooden_door_lion_heads_Vienna_variant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "image/jpeg",
+            "verifiedAt": "2026-12-24",
+            "bytes": 102660,
+            "quality": 82
+          }
+        }
+      },
+      {
+        "id": "pluie-sur-une-vitre",
+        "seasonId": "resonances",
+        "order": 3,
+        "title": "Le refuge",
+        "sourceName": "Pluie sur une vitre",
+        "audioSrc": "audio/resonances/pluie-sur-une-vitre.mp3",
+        "mysteryStart": 0,
+        "mysteryEnd": 6,
+        "contemplationStart": 0,
+        "contemplationEnd": 12,
+        "options": [
+          {
+            "id": "pluie-sur-une-vitre-3",
+            "label": "Du sable dans un sablier"
+          },
+          {
+            "id": "pluie-sur-une-vitre-4",
+            "label": "Du papier de soie"
+          },
+          {
+            "id": "pluie-sur-une-vitre-1",
+            "label": "Pluie sur une vitre"
+          },
+          {
+            "id": "pluie-sur-une-vitre-2",
+            "label": "Une friture"
+          }
+        ],
+        "correctOptionId": "pluie-sur-une-vitre-1",
+        "poeticSentence": "La pluie sur la vitre rend la pièce plus grande.",
+        "sonicWorld": [
+          "Le son tient en un seul bloc, sans rupture, du début à la fin.",
+          "Son niveau se déplace lentement, de 8 décibels au plus entre les creux et les pleins.",
+          "Aucun événement ne se détache vraiment : tout se fond dans la même matière.",
+          "L'énergie occupe surtout le grave, sans hauteur identifiable.",
+          "La fin ne s'annonce pas : le son s'arrête au milieu de lui-même."
+        ],
+        "resonanceWords": [
+          "refuge",
+          "chaleur",
+          "abri",
+          "présence"
+        ],
+        "realWorldInvitation": "Écoute la pluie derrière une fenêtre, sans l'ouvrir.",
+        "butterflyColor": "#9BB8C5",
+        "butterflyZone": "aile-gauche-basse",
+        "category": "petites-meteorologies",
+        "listeningHint": null,
+        "existentialTheme": "Le refuge",
+        "resonanceQuestion": "Où trouves-tu refuge ?",
+        "association": "composition-editoriale",
+        "validationStatus": "valide",
+        "verifiedAt": "2026-12-25",
+        "credits": {
+          "title": "Rain against the window.ogg",
+          "author": "cori",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Rain_against_the_window.ogg",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Rain_against_the_window.ogg"
+        },
+        "photo": {
+          "src": "photos/resonances/pluie-sur-une-vitre.webp",
+          "alt": "Des gouttes de pluie sur une vitre, en flou doux",
+          "credits": {
+            "author": "Charos Pix",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Summer_rain_on_window_pane._-_Flickr_-_Charos_Pix.jpg"
+          }
+        },
+        "_media": {
+          "audio": {
+            "file": "File:Rain against the window.ogg",
+            "author": "cori",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Rain_against_the_window.ogg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Rain_against_the_window.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "application/ogg",
+            "verifiedAt": "2026-12-25",
+            "bytes": 193140,
+            "duration": 12,
+            "lufs": -18.4,
+            "truePeak": -2.4,
+            "start": 16.7
+          },
+          "photo": {
+            "file": "File:Summer rain on window pane. - Flickr - Charos Pix.jpg",
+            "author": "Charos Pix",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Summer_rain_on_window_pane._-_Flickr_-_Charos_Pix.jpg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Summer_rain_on_window_pane._-_Flickr_-_Charos_Pix.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "image/jpeg",
+            "verifiedAt": "2026-12-25",
+            "bytes": 97886,
+            "quality": 72
+          }
+        }
+      },
+      {
+        "id": "feu-crepitant",
+        "seasonId": "resonances",
+        "order": 4,
+        "title": "L'élan",
+        "sourceName": "Un feu qui crépite",
+        "audioSrc": "audio/resonances/feu-crepitant.mp3",
+        "mysteryStart": 0,
+        "mysteryEnd": 6,
+        "contemplationStart": 0,
+        "contemplationEnd": 12,
+        "options": [
+          {
+            "id": "feu-crepitant-4",
+            "label": "Des chips croquées"
+          },
+          {
+            "id": "feu-crepitant-1",
+            "label": "Un feu qui crépite"
+          },
+          {
+            "id": "feu-crepitant-2",
+            "label": "Un rideau froissé"
+          },
+          {
+            "id": "feu-crepitant-3",
+            "label": "De la grêle sur un toit"
+          }
+        ],
+        "correctOptionId": "feu-crepitant-1",
+        "poeticSentence": "Le feu ne monte jamais deux fois de la même façon.",
+        "sonicWorld": [
+          "Le son avance par événements séparés, environ 2.9 par seconde.",
+          "Entre deux événements, le niveau descend de 12 décibels : les silences sont réels.",
+          "Chaque attaque est nette, et sa fin plus courte encore que son début.",
+          "L'essentiel de l'énergie se situe dans le grave.",
+          "On entend la pièce autour du son, plus sourde que lui."
+        ],
+        "resonanceWords": [
+          "élan",
+          "chaleur",
+          "lumière",
+          "présence"
+        ],
+        "realWorldInvitation": "Aujourd'hui, regarde une flamme jusqu'à ce qu'elle ralentisse ton souffle.",
+        "butterflyColor": "#BF8978",
+        "butterflyZone": "aile-droite-basse",
+        "category": "musiques-de-la-maison",
+        "listeningHint": null,
+        "existentialTheme": "L'élan",
+        "resonanceQuestion": "Qu'est-ce qui entretient ta flamme ?",
+        "association": "composition-editoriale",
+        "validationStatus": "valide",
+        "verifiedAt": "2026-12-24",
+        "credits": {
+          "title": "Fire Crackle.wav",
+          "author": "Dma62",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Fire_Crackle.wav",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        },
+        "photo": {
+          "src": "photos/resonances/feu-crepitant.webp",
+          "alt": "Des flammes de bois dans une cheminée, lumière orangée",
+          "credits": {
+            "author": "James Stuart",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Design_for_a_Fireplace_with_Frontal_and_Profile_Views_MET_62.635.202.jpg"
+          }
+        },
+        "_media": {
+          "audio": {
+            "file": "File:Fire Crackle.wav",
+            "author": "Dma62",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Fire_Crackle.wav",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Fire_Crackle.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "audio/wav",
+            "verifiedAt": "2026-12-24",
+            "bytes": 193140,
+            "duration": 12,
+            "lufs": -18.8,
+            "truePeak": -1.3,
+            "start": 18.56
+          },
+          "photo": {
+            "file": "File:Design for a Fireplace with Frontal and Profile Views MET 62.635.202.jpg",
+            "author": "James Stuart",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Design_for_a_Fireplace_with_Frontal_and_Profile_Views_MET_62.635.202.jpg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Design_for_a_Fireplace_with_Frontal_and_Profile_Views_MET_62.635.202.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "image/jpeg",
+            "verifiedAt": "2026-12-24",
+            "bytes": 53770,
+            "quality": 82
+          }
+        }
+      },
+      {
+        "id": "ronronnement",
+        "seasonId": "resonances",
+        "order": 5,
+        "title": "La douceur",
+        "sourceName": "Le ronronnement d'un chat",
+        "audioSrc": "audio/resonances/ronronnement.mp3",
+        "mysteryStart": 0,
+        "mysteryEnd": 6,
+        "contemplationStart": 0,
+        "contemplationEnd": 12,
+        "options": [
+          {
+            "id": "ronronnement-2",
+            "label": "Un réfrigérateur"
+          },
+          {
+            "id": "ronronnement-3",
+            "label": "Un moteur de bateau"
+          },
+          {
+            "id": "ronronnement-4",
+            "label": "Un ventilateur"
+          },
+          {
+            "id": "ronronnement-1",
+            "label": "Le ronronnement d'un chat"
+          }
+        ],
+        "correctOptionId": "ronronnement-1",
+        "poeticSentence": "Il y a des moteurs qui ne servent qu'à rassurer.",
+        "sonicWorld": [
+          "Les événements se suivent sans interruption, environ 4.2 par seconde.",
+          "Chaque attaque est brève : le son se referme aussitôt qu'il a commencé.",
+          "L'énergie se tient dans le grave, sans jamais se poser sur une hauteur stable.",
+          "Le niveau ne varie que de 20 décibels entre les passages forts et les passages faibles.",
+          "Aucune périodicité nette : on ne peut pas anticiper ce qui vient."
+        ],
+        "resonanceWords": [
+          "douceur",
+          "repos",
+          "confiance",
+          "présence"
+        ],
+        "realWorldInvitation": "Aujourd'hui, accorde-toi une minute sans rien produire.",
+        "butterflyColor": "#D4A45F",
+        "butterflyZone": "corps",
+        "category": "murmures-du-vivant",
+        "listeningHint": null,
+        "existentialTheme": "La douceur",
+        "resonanceQuestion": "Quand t'autorises-tu à ne rien faire ?",
+        "association": "composition-editoriale",
+        "validationStatus": "valide",
+        "verifiedAt": "2026-12-25",
+        "credits": {
+          "title": "Schnurren einer Hauskatze (schnell).ogg",
+          "author": "User:Mattes",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Schnurren_einer_Hauskatze_(schnell).ogg",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Schnurren_einer_Hauskatze_(schnell).ogg"
+        },
+        "photo": {
+          "src": "photos/resonances/ronronnement.webp",
+          "alt": "Un chat endormi, roulé sur lui-même",
+          "credits": {
+            "author": "TheOmniCommie",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Orange_tabby_persian_cat_sleeping_on_a_couch.png"
+          }
+        },
+        "_media": {
+          "audio": {
+            "file": "File:Schnurren einer Hauskatze (schnell).ogg",
+            "author": "User:Mattes",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Schnurren_einer_Hauskatze_(schnell).ogg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Schnurren_einer_Hauskatze_%28schnell%29.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "application/ogg",
+            "verifiedAt": "2026-12-25",
+            "bytes": 193140,
+            "duration": 12,
+            "lufs": -18.8,
+            "truePeak": -1.4,
+            "start": 4.7
+          },
+          "photo": {
+            "file": "File:Orange tabby persian cat sleeping on a couch.png",
+            "author": "TheOmniCommie",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Orange_tabby_persian_cat_sleeping_on_a_couch.png",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Orange_tabby_persian_cat_sleeping_on_a_couch.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "image/png",
+            "verifiedAt": "2026-12-25",
+            "bytes": 90028,
+            "quality": 72
+          }
+        }
+      },
+      {
+        "id": "carillon-eolien",
+        "seasonId": "resonances",
+        "order": 6,
+        "title": "L'invisible",
+        "sourceName": "Un carillon éolien",
+        "audioSrc": "audio/resonances/carillon-eolien.mp3",
+        "mysteryStart": 0,
+        "mysteryEnd": 6,
+        "contemplationStart": 0,
+        "contemplationEnd": 12,
+        "options": [
+          {
+            "id": "carillon-eolien-2",
+            "label": "Des clochettes d'autel"
+          },
+          {
+            "id": "carillon-eolien-3",
+            "label": "Des clefs dans une serrure"
+          },
+          {
+            "id": "carillon-eolien-4",
+            "label": "Un hochet"
+          },
+          {
+            "id": "carillon-eolien-1",
+            "label": "Un carillon éolien"
+          }
+        ],
+        "correctOptionId": "carillon-eolien-1",
+        "poeticSentence": "On entend le vent seulement quand il touche quelque chose.",
+        "sonicWorld": [
+          "Le son tient en un seul bloc, sans rupture, du début à la fin.",
+          "Son niveau se déplace lentement, de 7 décibels au plus entre les creux et les pleins.",
+          "Aucun événement ne se détache vraiment : tout se fond dans la même matière.",
+          "L'énergie occupe surtout le médium, sans hauteur identifiable.",
+          "Aucune périodicité nette : on ne peut pas anticiper ce qui vient."
+        ],
+        "resonanceWords": [
+          "invisible",
+          "souffle",
+          "hasard",
+          "présence"
+        ],
+        "realWorldInvitation": "Aujourd'hui, écoute ce que le vent déplace.",
+        "butterflyColor": "#9BB8C5",
+        "butterflyZone": "antennes",
+        "category": "sons-presque-invisibles",
+        "listeningHint": null,
+        "existentialTheme": "L'invisible",
+        "resonanceQuestion": "Qu'est-ce qui te met en mouvement sans que tu le voies ?",
+        "association": "composition-editoriale",
+        "validationStatus": "valide",
+        "verifiedAt": "2026-12-25",
+        "credits": {
+          "title": "Windglockenspiel.Koshi.ogg",
+          "author": "Membeth .",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Windglockenspiel.Koshi.ogg",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        },
+        "photo": {
+          "src": "photos/resonances/carillon-eolien.webp",
+          "alt": "Des carillons éoliens suspendus à une branche",
+          "credits": {
+            "author": "Suresh Kumar sureshsnaps",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Wind_chimes_spell_%22I_love_you%E2%80%9D_(Unsplash).jpg"
+          }
+        },
+        "_media": {
+          "audio": {
+            "file": "File:Windglockenspiel.Koshi.ogg",
+            "author": "Membeth .",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Windglockenspiel.Koshi.ogg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Windglockenspiel.Koshi.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "application/ogg",
+            "verifiedAt": "2026-12-25",
+            "bytes": 193140,
+            "duration": 12,
+            "lufs": -20.5,
+            "truePeak": -4.4,
+            "start": 0.46
+          },
+          "photo": {
+            "file": "File:Wind chimes spell \"I love you” (Unsplash).jpg",
+            "author": "Suresh Kumar sureshsnaps",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Wind_chimes_spell_%22I_love_you%E2%80%9D_(Unsplash).jpg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Wind_chimes_spell_%22I_love_you%E2%80%9D_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "image/jpeg",
+            "verifiedAt": "2026-12-25",
+            "bytes": 42400,
+            "quality": 86
+          }
+        }
+      },
+      {
+        "id": "pas-dans-le-gravier",
+        "seasonId": "resonances",
+        "order": 7,
+        "title": "Le chemin",
+        "sourceName": "Des pas dans le gravier",
+        "audioSrc": "audio/resonances/pas-dans-le-gravier.mp3",
+        "mysteryStart": 0,
+        "mysteryEnd": 6,
+        "contemplationStart": 0,
+        "contemplationEnd": 12,
+        "options": [
+          {
+            "id": "pas-dans-le-gravier-3",
+            "label": "Du sable sec"
+          },
+          {
+            "id": "pas-dans-le-gravier-4",
+            "label": "Du sucre écrasé"
+          },
+          {
+            "id": "pas-dans-le-gravier-1",
+            "label": "Des pas dans le gravier"
+          },
+          {
+            "id": "pas-dans-le-gravier-2",
+            "label": "Du riz qui croustille"
+          }
+        ],
+        "correctOptionId": "pas-dans-le-gravier-1",
+        "poeticSentence": "Chaque pas laisse une place derrière lui.",
+        "sonicWorld": [
+          "Les événements se suivent sans interruption, environ 4.1 par seconde.",
+          "Chaque attaque est brève : le son se referme aussitôt qu'il a commencé.",
+          "L'énergie se tient dans le grave, sans jamais se poser sur une hauteur stable.",
+          "Le niveau ne varie que de 18 décibels entre les passages forts et les passages faibles.",
+          "La fin ne s'annonce pas : le son s'arrête au milieu de lui-même."
+        ],
+        "resonanceWords": [
+          "chemin",
+          "avancée",
+          "ancrage",
+          "présence"
+        ],
+        "realWorldInvitation": "Aujourd'hui, entends tes pas comme s'ils dessinaient un chemin.",
+        "butterflyColor": "#8FA78D",
+        "butterflyZone": "halo",
+        "category": "matieres-qui-parlent",
+        "listeningHint": null,
+        "existentialTheme": "Le chemin",
+        "resonanceQuestion": "Quel petit pas aurait du sens aujourd'hui ?",
+        "association": "composition-editoriale",
+        "validationStatus": "valide",
+        "verifiedAt": "2026-12-24",
+        "credits": {
+          "title": "Assorted gravel rock and stones.ogg",
+          "author": "stephan",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Assorted_gravel_rock_and_stones.ogg",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Assorted_gravel_rock_and_stones.ogg"
+        },
+        "photo": {
+          "src": "photos/resonances/pas-dans-le-gravier.webp",
+          "alt": "Un chemin de gravier clair entre des herbes",
+          "credits": {
+            "author": "Amal Kumar ( https://polyhaven.com/all?a=Amal%20Kumar / https://web.archive.org/web/20230902205408/https://polyhaven.com/all?a=Amal%20Kumar ) via Poly Haven",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Gravel_road_-_Preview_(Amal_Kumar_via_Poly_Haven).webp"
+          }
+        },
+        "_media": {
+          "audio": {
+            "file": "File:Assorted gravel rock and stones.ogg",
+            "author": "stephan",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Assorted_gravel_rock_and_stones.ogg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Assorted_gravel_rock_and_stones.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "application/ogg",
+            "verifiedAt": "2026-12-24",
+            "bytes": 193140,
+            "duration": 12,
+            "lufs": -20.7,
+            "truePeak": -0.9,
+            "start": 16.32
+          },
+          "photo": {
+            "file": "File:Gravel road - Preview (Amal Kumar via Poly Haven).webp",
+            "author": "Amal Kumar ( https://polyhaven.com/all?a=Amal%20Kumar / https://web.archive.org/web/20230902205408/https://polyhaven.com/all?a=Amal%20Kumar ) via Poly Haven",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Gravel_road_-_Preview_(Amal_Kumar_via_Poly_Haven).webp",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Gravel_road_-_Preview_%28Amal_Kumar_via_Poly_Haven%29.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "image/webp",
+            "verifiedAt": "2026-12-24",
+            "bytes": 107296,
+            "quality": 82
+          }
+        }
+      },
+      {
+        "id": "vagues-sur-les-galets",
+        "seasonId": "resonances",
+        "order": 8,
+        "title": "L'apaisement",
+        "sourceName": "Les vagues sur des galets",
+        "audioSrc": "audio/resonances/vagues-sur-les-galets.mp3",
+        "mysteryStart": 0,
+        "mysteryEnd": 6,
+        "contemplationStart": 0,
+        "contemplationEnd": 12,
+        "options": [
+          {
+            "id": "vagues-sur-les-galets-1",
+            "label": "Les vagues sur des galets"
+          },
+          {
+            "id": "vagues-sur-les-galets-2",
+            "label": "Une machine à laver"
+          },
+          {
+            "id": "vagues-sur-les-galets-3",
+            "label": "De la boue remuée"
+          },
+          {
+            "id": "vagues-sur-les-galets-4",
+            "label": "Du gravier versé"
+          }
+        ],
+        "correctOptionId": "vagues-sur-les-galets-1",
+        "poeticSentence": "L'eau ne se fatigue pas de recommencer.",
+        "sonicWorld": [
+          "Les événements se suivent sans interruption, environ 5.8 par seconde.",
+          "Chaque attaque est brève : le son se referme aussitôt qu'il a commencé.",
+          "L'énergie se tient dans le grave, sans jamais se poser sur une hauteur stable.",
+          "Le niveau ne varie que de 16 décibels entre les passages forts et les passages faibles.",
+          "Rien ne se répète à l'identique : chaque seconde reprend la précédente sans la copier."
+        ],
+        "resonanceWords": [
+          "apaisement",
+          "patience",
+          "écume",
+          "présence"
+        ],
+        "realWorldInvitation": "Aujourd'hui, laisse un son se répéter jusqu'à ce qu'il devienne calme.",
+        "butterflyColor": "#9BB8C5",
+        "butterflyZone": "aile-gauche-haute",
+        "category": "petites-meteorologies",
+        "listeningHint": null,
+        "existentialTheme": "L'apaisement",
+        "resonanceQuestion": "Qu'est-ce qui pourrait s'adoucir avec le temps ?",
+        "association": "composition-editoriale",
+        "validationStatus": "valide",
+        "verifiedAt": "2026-12-25",
+        "credits": {
+          "title": "On a pebble beach.ogg",
+          "author": "earthcalling",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:On_a_pebble_beach.ogg",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:On_a_pebble_beach.ogg"
+        },
+        "photo": {
+          "src": "photos/resonances/vagues-sur-les-galets.webp",
+          "alt": "Des galets ronds au bord de l'eau, écume légère",
+          "credits": {
+            "author": "Creator:Henry Ravell",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Cypress,_Pebble_Beach,_California_MET_DP114608.jpg"
+          }
+        },
+        "_media": {
+          "audio": {
+            "file": "File:On a pebble beach.ogg",
+            "author": "earthcalling",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:On_a_pebble_beach.ogg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/On_a_pebble_beach.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "application/ogg",
+            "verifiedAt": "2026-12-25",
+            "bytes": 193140,
+            "duration": 12,
+            "lufs": -19.2,
+            "truePeak": -1.4,
+            "start": 15.48
+          },
+          "photo": {
+            "file": "File:Cypress, Pebble Beach, California MET DP114608.jpg",
+            "author": "Creator:Henry Ravell",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Cypress,_Pebble_Beach,_California_MET_DP114608.jpg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Cypress%2C_Pebble_Beach%2C_California_MET_DP114608.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "image/jpeg",
+            "verifiedAt": "2026-12-25",
+            "bytes": 99234,
+            "quality": 78
+          }
+        }
+      },
+      {
+        "id": "page-tournee",
+        "seasonId": "resonances",
+        "order": 9,
+        "title": "Le devenir",
+        "sourceName": "Une page tournée",
+        "audioSrc": "audio/resonances/page-tournee.mp3",
+        "mysteryStart": 0,
+        "mysteryEnd": 6,
+        "contemplationStart": 0,
+        "contemplationEnd": 12,
+        "options": [
+          {
+            "id": "page-tournee-1",
+            "label": "Une page tournée"
+          },
+          {
+            "id": "page-tournee-2",
+            "label": "Un billet froissé"
+          },
+          {
+            "id": "page-tournee-3",
+            "label": "Une aile d'oiseau"
+          },
+          {
+            "id": "page-tournee-4",
+            "label": "Un éventail"
+          }
+        ],
+        "correctOptionId": "page-tournee-1",
+        "poeticSentence": "Tourner une page ne déchire rien.",
+        "sonicWorld": [
+          "Les événements se suivent sans interruption, environ 6.7 par seconde.",
+          "Chaque attaque est brève : le son se referme aussitôt qu'il a commencé.",
+          "L'énergie se tient dans le grave, sans jamais se poser sur une hauteur stable.",
+          "Le niveau ne varie que de 33 décibels entre les passages forts et les passages faibles.",
+          "Rien ne se répète à l'identique : chaque seconde reprend la précédente sans la copier."
+        ],
+        "resonanceWords": [
+          "devenir",
+          "lecture",
+          "passage",
+          "présence"
+        ],
+        "realWorldInvitation": "Aujourd'hui, ouvre un livre au hasard et écoute le papier.",
+        "butterflyColor": "#D4A45F",
+        "butterflyZone": "aile-droite-haute",
+        "category": "gestes-ordinaires",
+        "listeningHint": null,
+        "existentialTheme": "Le devenir",
+        "resonanceQuestion": "Quelle histoire aimerais-tu encore écrire ?",
+        "association": "composition-editoriale",
+        "validationStatus": "valide",
+        "verifiedAt": "2026-12-25",
+        "credits": {
+          "title": "Old book.ogg",
+          "author": "cori",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Old_book.ogg",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Old_book.ogg"
+        },
+        "photo": {
+          "src": "photos/resonances/page-tournee.webp",
+          "alt": "Un livre ouvert, pages claires et tranche épaisse",
+          "credits": {
+            "author": "Gilles Rousselet / After Grégoire Huret / Pierre Mariette I",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Grammar-_a_young_woman_standing_in_a_decorated_interior_holding_an_open_book_in_her_left_hand_and_pointing_to_the_alphabet_inscribed_on_its_pages_with_her_right_hand,_from_the_series_%27The_liberal_arts%27_(Les_arts_liberaux)_MET_DP829050.jpg"
+          }
+        },
+        "_media": {
+          "audio": {
+            "file": "File:Old book.ogg",
+            "author": "cori",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Old_book.ogg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Old_book.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "application/ogg",
+            "verifiedAt": "2026-12-25",
+            "bytes": 193140,
+            "duration": 12,
+            "lufs": -18.1,
+            "truePeak": -1.4,
+            "start": 2.8
+          },
+          "photo": {
+            "file": "File:Grammar- a young woman standing in a decorated interior holding an open book in her left hand and pointing to the alphabet inscribed on its pages with her right hand, from the series 'The liberal arts' (Les arts liberaux) MET DP829050.jpg",
+            "author": "Gilles Rousselet / After Grégoire Huret / Pierre Mariette I",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Grammar-_a_young_woman_standing_in_a_decorated_interior_holding_an_open_book_in_her_left_hand_and_pointing_to_the_alphabet_inscribed_on_its_pages_with_her_right_hand,_from_the_series_%27The_liberal_arts%27_(Les_arts_liberaux)_MET_DP829050.jpg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Grammar-_a_young_woman_standing_in_a_decorated_interior_holding_an_open_book_in_her_left_hand_and_pointing_to_the_alphabet_inscribed_on_its_pages_with_her_right_hand%2C_from_the_series_%27The_liberal_arts%27_%28Les_arts_liberaux%29_MET_DP829050.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "image/jpeg",
+            "verifiedAt": "2026-12-25",
+            "bytes": 60750,
+            "quality": 72
+          }
+        }
+      },
+      {
+        "id": "fruit-croque",
+        "seasonId": "resonances",
+        "order": 10,
+        "title": "Le croquant",
+        "sourceName": "Un fruit qu'on croque",
+        "audioSrc": "audio/resonances/fruit-croque.mp3",
+        "mysteryStart": 0,
+        "mysteryEnd": 6,
+        "contemplationStart": 0,
+        "contemplationEnd": 12,
+        "options": [
+          {
+            "id": "fruit-croque-3",
+            "label": "Du pain grillé"
+          },
+          {
+            "id": "fruit-croque-4",
+            "label": "Des glaçons"
+          },
+          {
+            "id": "fruit-croque-1",
+            "label": "Un fruit qu'on croque"
+          },
+          {
+            "id": "fruit-croque-2",
+            "label": "Des céréales dans un bol"
+          }
+        ],
+        "correctOptionId": "fruit-croque-1",
+        "poeticSentence": "Le désir commence souvent par un bruit.",
+        "sonicWorld": [
+          "Les événements se suivent sans interruption, environ 6.2 par seconde.",
+          "Chaque attaque est brève : le son se referme aussitôt qu'il a commencé.",
+          "L'énergie se tient dans le grave, sans jamais se poser sur une hauteur stable.",
+          "Le niveau ne varie que de 14 décibels entre les passages forts et les passages faibles.",
+          "La fin ne s'annonce pas : le son s'arrête au milieu de lui-même."
+        ],
+        "resonanceWords": [
+          "désir",
+          "appétit",
+          "envie",
+          "présence"
+        ],
+        "realWorldInvitation": "Aujourd'hui, écoute ce que tu croques.",
+        "butterflyColor": "#BF8978",
+        "butterflyZone": "aile-gauche-basse",
+        "category": "musiques-de-la-maison",
+        "listeningHint": null,
+        "existentialTheme": "Le désir",
+        "resonanceQuestion": "De quoi as-tu envie, là, maintenant ?",
+        "association": "composition-editoriale",
+        "validationStatus": "valide",
+        "verifiedAt": "2026-12-24",
+        "credits": {
+          "title": "Crunching munching grinding.ogg",
+          "author": "stephan",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Crunching_munching_grinding.ogg",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Crunching_munching_grinding.ogg"
+        },
+        "photo": {
+          "src": "photos/resonances/fruit-croque.webp",
+          "alt": "Une pomme posée sur un bois clair",
+          "credits": {
+            "author": "Creator:Ludwig Pfleger",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Studies_of_the_trunk,_blossoms_and_fruit_of_a_wild_apple_tree_(Malus_sylvestris)_MET_DP222156.jpg"
+          }
+        },
+        "_media": {
+          "audio": {
+            "file": "File:Crunching munching grinding.ogg",
+            "author": "stephan",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Crunching_munching_grinding.ogg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Crunching_munching_grinding.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "application/ogg",
+            "verifiedAt": "2026-12-24",
+            "bytes": 193140,
+            "duration": 12,
+            "lufs": -19.7,
+            "truePeak": -1.1,
+            "start": 4.58
+          },
+          "photo": {
+            "file": "File:Studies of the trunk, blossoms and fruit of a wild apple tree (Malus sylvestris) MET DP222156.jpg",
+            "author": "Creator:Ludwig Pfleger",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Studies_of_the_trunk,_blossoms_and_fruit_of_a_wild_apple_tree_(Malus_sylvestris)_MET_DP222156.jpg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Studies_of_the_trunk%2C_blossoms_and_fruit_of_a_wild_apple_tree_%28Malus_sylvestris%29_MET_DP222156.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "image/jpeg",
+            "verifiedAt": "2026-12-24",
+            "bytes": 79900,
+            "quality": 82
+          }
+        }
+      },
+      {
+        "id": "bouilloire",
+        "seasonId": "resonances",
+        "order": 11,
+        "title": "La transformation",
+        "sourceName": "Une bouilloire qui chauffe",
+        "audioSrc": "audio/resonances/bouilloire.mp3",
+        "mysteryStart": 0,
+        "mysteryEnd": 6,
+        "contemplationStart": 0,
+        "contemplationEnd": 12,
+        "options": [
+          {
+            "id": "bouilloire-3",
+            "label": "Une casserole couverte"
+          },
+          {
+            "id": "bouilloire-4",
+            "label": "Une machine à café"
+          },
+          {
+            "id": "bouilloire-1",
+            "label": "Une bouilloire qui chauffe"
+          },
+          {
+            "id": "bouilloire-2",
+            "label": "Une bouilloire à sifflet"
+          }
+        ],
+        "correctOptionId": "bouilloire-1",
+        "poeticSentence": "L'eau annonce le bouillonnement bien avant de bouillir.",
+        "sonicWorld": [
+          "Le son avance par événements séparés, environ 2.4 par seconde.",
+          "Entre deux événements, le niveau descend de 3 décibels : les silences sont réels.",
+          "Chaque attaque est nette, et sa fin plus courte encore que son début.",
+          "L'essentiel de l'énergie se situe dans le médium.",
+          "La fin ne s'annonce pas : le son s'arrête au milieu de lui-même."
+        ],
+        "resonanceWords": [
+          "transformation",
+          "patience",
+          "chaleur",
+          "présence"
+        ],
+        "realWorldInvitation": "Aujourd'hui, écoute l'eau chauffer jusqu'au premier frémissement.",
+        "butterflyColor": "#D4A45F",
+        "butterflyZone": "aile-droite-basse",
+        "category": "musiques-de-la-maison",
+        "listeningHint": null,
+        "existentialTheme": "La transformation",
+        "resonanceQuestion": "Qu'est-ce qui mûrit silencieusement en toi ?",
+        "association": "composition-editoriale",
+        "validationStatus": "valide",
+        "verifiedAt": "2026-12-24",
+        "credits": {
+          "title": "Electric kettle and a gastherme.ogg",
+          "author": "thore",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Electric_kettle_and_a_gastherme.ogg",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Electric_kettle_and_a_gastherme.ogg"
+        },
+        "photo": {
+          "src": "photos/resonances/bouilloire.webp",
+          "alt": "Une bouilloire qui fume sur un feu",
+          "credits": {
+            "author": "Daderot",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Steaming_Kettle_-_Boston,_MA.jpg"
+          }
+        },
+        "_media": {
+          "audio": {
+            "file": "File:Electric kettle and a gastherme.ogg",
+            "author": "thore",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Electric_kettle_and_a_gastherme.ogg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Electric_kettle_and_a_gastherme.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "application/ogg",
+            "verifiedAt": "2026-12-24",
+            "bytes": 192722,
+            "duration": 12,
+            "lufs": -18.4,
+            "truePeak": -7.5,
+            "start": 69.68
+          },
+          "photo": {
+            "file": "File:Steaming Kettle - Boston, MA.jpg",
+            "author": "Daderot",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Steaming_Kettle_-_Boston,_MA.jpg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Steaming_Kettle_-_Boston%2C_MA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "image/jpeg",
+            "verifiedAt": "2026-12-24",
+            "bytes": 101008,
+            "quality": 82
+          }
+        }
+      },
+      {
+        "id": "balancoire",
+        "seasonId": "resonances",
+        "order": 12,
+        "title": "L'équilibre",
+        "sourceName": "Une balançoire",
+        "audioSrc": "audio/resonances/balancoire.mp3",
+        "mysteryStart": 0,
+        "mysteryEnd": 6,
+        "contemplationStart": 0,
+        "contemplationEnd": 12,
+        "options": [
+          {
+            "id": "balancoire-1",
+            "label": "Une balançoire"
+          },
+          {
+            "id": "balancoire-2",
+            "label": "Une porte qui grince"
+          },
+          {
+            "id": "balancoire-3",
+            "label": "Un berceau"
+          },
+          {
+            "id": "balancoire-4",
+            "label": "Une poulie"
+          }
+        ],
+        "correctOptionId": "balancoire-1",
+        "poeticSentence": "L'équilibre n'est jamais immobile.",
+        "sonicWorld": [
+          "Le son tient en un seul bloc, sans rupture, du début à la fin.",
+          "Son niveau se déplace lentement, de 4 décibels au plus entre les creux et les pleins.",
+          "Aucun événement ne se détache vraiment : tout se fond dans la même matière.",
+          "L'énergie occupe surtout le grave, sans hauteur identifiable.",
+          "Rien ne se répète à l'identique : chaque seconde reprend la précédente sans la copier."
+        ],
+        "resonanceWords": [
+          "équilibre",
+          "mouvement",
+          "va-et-vient",
+          "présence"
+        ],
+        "realWorldInvitation": "Aujourd'hui, remarque ce qui va et vient dans ta journée.",
+        "butterflyColor": "#8FA78D",
+        "butterflyZone": "corps",
+        "category": "gestes-ordinaires",
+        "listeningHint": null,
+        "existentialTheme": "L'équilibre",
+        "resonanceQuestion": "Entre quoi et quoi oscilles-tu ?",
+        "association": "composition-editoriale",
+        "validationStatus": "valide",
+        "verifiedAt": "2026-12-25",
+        "credits": {
+          "title": "209901 foongaz city-playground-boxhagenerplatz-berlin.wav",
+          "author": "foongaz",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:209901_foongaz_city-playground-boxhagenerplatz-berlin.wav",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        },
+        "photo": {
+          "src": "photos/resonances/balancoire.webp",
+          "alt": "Une balançoire de parc, chaînes et siège de bois",
+          "credits": {
+            "author": "Eddau",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Swing,_The_Australian_Solder_Park_Beersheba_IMG_0742.JPG"
+          }
+        },
+        "_media": {
+          "audio": {
+            "file": "File:209901 foongaz city-playground-boxhagenerplatz-berlin.wav",
+            "author": "foongaz",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:209901_foongaz_city-playground-boxhagenerplatz-berlin.wav",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/209901_foongaz_city-playground-boxhagenerplatz-berlin.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "audio/wav",
+            "verifiedAt": "2026-12-25",
+            "bytes": 193140,
+            "duration": 12,
+            "lufs": -18.4,
+            "truePeak": -2.4,
+            "start": 72.98
+          },
+          "photo": {
+            "file": "File:Swing, The Australian Solder Park Beersheba IMG 0742.JPG",
+            "author": "Eddau",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Swing,_The_Australian_Solder_Park_Beersheba_IMG_0742.JPG",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Swing%2C_The_Australian_Solder_Park_Beersheba_IMG_0742.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "image/jpeg",
+            "verifiedAt": "2026-12-25",
+            "bytes": 80424,
+            "quality": 78
+          }
+        }
+      },
+      {
+        "id": "cloche",
+        "seasonId": "resonances",
+        "order": 13,
+        "title": "La trace",
+        "sourceName": "Une cloche",
+        "audioSrc": "audio/resonances/cloche.mp3",
+        "mysteryStart": 0,
+        "mysteryEnd": 6,
+        "contemplationStart": 0,
+        "contemplationEnd": 12,
+        "options": [
+          {
+            "id": "cloche-3",
+            "label": "Un verre frotté"
+          },
+          {
+            "id": "cloche-4",
+            "label": "Un tuyau frappé"
+          },
+          {
+            "id": "cloche-1",
+            "label": "Une cloche"
+          },
+          {
+            "id": "cloche-2",
+            "label": "Une cymbale"
+          }
+        ],
+        "correctOptionId": "cloche-1",
+        "poeticSentence": "Une cloche continue longtemps après qu'on l'a oubliée.",
+        "sonicWorld": [
+          "Le son avance par événements séparés, environ 1.3 par seconde.",
+          "Entre deux événements, le niveau descend de 13 décibels : les silences sont réels.",
+          "Chaque attaque est nette, et sa fin plus courte encore que son début.",
+          "L'essentiel de l'énergie se situe dans le médium.",
+          "La fin ne s'annonce pas : le son s'arrête au milieu de lui-même."
+        ],
+        "resonanceWords": [
+          "trace",
+          "mémoire",
+          "écho",
+          "présence"
+        ],
+        "realWorldInvitation": "Aujourd'hui, écoute ce qui reste après un son.",
+        "butterflyColor": "#BF8978",
+        "butterflyZone": "antennes",
+        "category": "resonances-urbaines",
+        "listeningHint": null,
+        "existentialTheme": "La trace",
+        "resonanceQuestion": "Qu'aimerais-tu laisser résonner ?",
+        "association": "composition-editoriale",
+        "validationStatus": "valide",
+        "verifiedAt": "2026-12-24",
+        "credits": {
+          "title": "Cloche de l'Eglise de Sainte-Marie-des-Batignolles.ogg",
+          "author": "milo",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Cloche_de_l%27Eglise_de_Sainte-Marie-des-Batignolles.ogg",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        },
+        "photo": {
+          "src": "photos/resonances/cloche.webp",
+          "alt": "Une cloche d'église dans son clocher",
+          "credits": {
+            "author": "TGC1611",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Historic_church_bell_at_Gethsemane_Church_in_Pekin,_Illinois.jpg"
+          }
+        },
+        "_media": {
+          "audio": {
+            "file": "File:Cloche de l'Eglise de Sainte-Marie-des-Batignolles.ogg",
+            "author": "milo",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Cloche_de_l%27Eglise_de_Sainte-Marie-des-Batignolles.ogg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Cloche_de_l%27Eglise_de_Sainte-Marie-des-Batignolles.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "application/ogg",
+            "verifiedAt": "2026-12-24",
+            "bytes": 193140,
+            "duration": 12,
+            "lufs": -18.4,
+            "truePeak": -3.3,
+            "start": 56.9
+          },
+          "photo": {
+            "file": "File:Historic church bell at Gethsemane Church in Pekin, Illinois.jpg",
+            "author": "TGC1611",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Historic_church_bell_at_Gethsemane_Church_in_Pekin,_Illinois.jpg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Historic_church_bell_at_Gethsemane_Church_in_Pekin%2C_Illinois.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "image/jpeg",
+            "verifiedAt": "2026-12-24",
+            "bytes": 63092,
+            "quality": 82
+          }
+        }
+      },
+      {
+        "id": "feuilles-dans-le-vent",
+        "seasonId": "resonances",
+        "order": 14,
+        "title": "La souplesse",
+        "sourceName": "Des feuilles dans le vent",
+        "audioSrc": "audio/resonances/feuilles-dans-le-vent.mp3",
+        "mysteryStart": 0,
+        "mysteryEnd": 6,
+        "contemplationStart": 0,
+        "contemplationEnd": 12,
+        "options": [
+          {
+            "id": "feuilles-dans-le-vent-1",
+            "label": "Des feuilles dans le vent"
+          },
+          {
+            "id": "feuilles-dans-le-vent-2",
+            "label": "Du linge secoué"
+          },
+          {
+            "id": "feuilles-dans-le-vent-3",
+            "label": "Un rideau"
+          },
+          {
+            "id": "feuilles-dans-le-vent-4",
+            "label": "Un sac plastique"
+          }
+        ],
+        "correctOptionId": "feuilles-dans-le-vent-1",
+        "poeticSentence": "Les feuilles tiennent parce qu'elles cèdent.",
+        "sonicWorld": [
+          "Le son avance par événements séparés, environ 3.3 par seconde.",
+          "Entre deux événements, le niveau descend de 19 décibels : les silences sont réels.",
+          "Chaque attaque est nette, et sa fin plus courte encore que son début.",
+          "L'essentiel de l'énergie se situe dans le médium.",
+          "Rien ne se répète à l'identique : chaque seconde reprend la précédente sans la copier."
+        ],
+        "resonanceWords": [
+          "souplesse",
+          "vent",
+          "cession",
+          "présence"
+        ],
+        "realWorldInvitation": "Aujourd'hui, écoute un arbre comme s'il respirait.",
+        "butterflyColor": "#8FA78D",
+        "butterflyZone": "halo",
+        "category": "murmures-du-vivant",
+        "listeningHint": null,
+        "existentialTheme": "La souplesse",
+        "resonanceQuestion": "Qu'est-ce qui pourrait devenir plus souple dans ta vie ?",
+        "association": "composition-editoriale",
+        "validationStatus": "valide",
+        "verifiedAt": "2026-12-25",
+        "credits": {
+          "title": "Hollister Police Dispatcher Leaves Mic On While Talking About An Officer (May 2017).ogg",
+          "author": "Hollister P.D.",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Hollister_Police_Dispatcher_Leaves_Mic_On_While_Talking_About_An_Officer_(May_2017).ogg",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Hollister_Police_Dispatcher_Leaves_Mic_On_While_Talking_About_An_Officer_(May_2017).ogg"
+        },
+        "photo": {
+          "src": "photos/resonances/feuilles-dans-le-vent.webp",
+          "alt": "Des feuilles agitées par le vent dans un arbre",
+          "credits": {
+            "author": "N1k0mmons",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Bike_and_leaves_colors.jpg"
+          }
+        },
+        "_media": {
+          "audio": {
+            "file": "File:Hollister Police Dispatcher Leaves Mic On While Talking About An Officer (May 2017).ogg",
+            "author": "Hollister P.D.",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Hollister_Police_Dispatcher_Leaves_Mic_On_While_Talking_About_An_Officer_(May_2017).ogg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Hollister_Police_Dispatcher_Leaves_Mic_On_While_Talking_About_An_Officer_%28May_2017%29.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "application/ogg",
+            "verifiedAt": "2026-12-25",
+            "bytes": 193140,
+            "duration": 12,
+            "lufs": -18.5,
+            "truePeak": -5.7,
+            "start": 26
+          },
+          "photo": {
+            "file": "File:Bike and leaves colors.jpg",
+            "author": "N1k0mmons",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Bike_and_leaves_colors.jpg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Bike_and_leaves_colors.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "image/jpeg",
+            "verifiedAt": "2026-12-25",
+            "bytes": 116330,
+            "quality": 58
+          }
+        }
+      },
+      {
+        "id": "chant-d-oiseau",
+        "seasonId": "resonances",
+        "order": 15,
+        "title": "L'expression",
+        "sourceName": "Le chant d'un oiseau",
+        "audioSrc": "audio/resonances/chant-d-oiseau.mp3",
+        "mysteryStart": 0,
+        "mysteryEnd": 6,
+        "contemplationStart": 0,
+        "contemplationEnd": 12,
+        "options": [
+          {
+            "id": "chant-d-oiseau-3",
+            "label": "Un jouet à eau"
+          },
+          {
+            "id": "chant-d-oiseau-4",
+            "label": "Un grillon"
+          },
+          {
+            "id": "chant-d-oiseau-1",
+            "label": "Le chant d'un oiseau"
+          },
+          {
+            "id": "chant-d-oiseau-2",
+            "label": "Un sifflet"
+          }
+        ],
+        "correctOptionId": "chant-d-oiseau-1",
+        "poeticSentence": "Personne n'apprend à un oiseau à se taire.",
+        "sonicWorld": [
+          "Le son avance par événements séparés, environ 1.4 par seconde.",
+          "Entre deux événements, le niveau descend de 20 décibels : les silences sont réels.",
+          "Chaque attaque est nette, et sa fin plus courte encore que son début.",
+          "L'essentiel de l'énergie se situe dans le médium.",
+          "La fin ne s'annonce pas : le son s'arrête au milieu de lui-même."
+        ],
+        "resonanceWords": [
+          "expression",
+          "liberté",
+          "élan",
+          "présence"
+        ],
+        "realWorldInvitation": "Aujourd'hui, tends l'oreille à un chant sans chercher l'espèce.",
+        "butterflyColor": "#9BB8C5",
+        "butterflyZone": "aile-gauche-haute",
+        "category": "murmures-du-vivant",
+        "listeningHint": null,
+        "existentialTheme": "L'expression",
+        "resonanceQuestion": "Qu'aimerais-tu exprimer plus librement ?",
+        "association": "composition-editoriale",
+        "validationStatus": "valide",
+        "verifiedAt": "2026-12-25",
+        "credits": {
+          "title": "XC707075 - European Herring Gull - Larus argentatus.mp3",
+          "author": "Sonothèque ADVL",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:XC707075_-_European_Herring_Gull_-_Larus_argentatus.mp3",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        },
+        "photo": {
+          "src": "photos/resonances/chant-d-oiseau.webp",
+          "alt": "Un oiseau posé sur une branche, bec ouvert",
+          "credits": {
+            "author": "lumoplank",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Zealandia_Te_M%C4%81ra_a_T%C4%81ne_-_Zealandia9196.jpg"
+          }
+        },
+        "_media": {
+          "audio": {
+            "file": "File:XC707075 - European Herring Gull - Larus argentatus.mp3",
+            "author": "Sonothèque ADVL",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:XC707075_-_European_Herring_Gull_-_Larus_argentatus.mp3",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/XC707075_-_European_Herring_Gull_-_Larus_argentatus.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "audio/mpeg",
+            "verifiedAt": "2026-12-25",
+            "bytes": 193140,
+            "duration": 12,
+            "lufs": -18.2,
+            "truePeak": -5.8,
+            "start": 1.08
+          },
+          "photo": {
+            "file": "File:Zealandia Te Māra a Tāne - Zealandia9196.jpg",
+            "author": "lumoplank",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Zealandia_Te_M%C4%81ra_a_T%C4%81ne_-_Zealandia9196.jpg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Zealandia_Te_M%C4%81ra_a_T%C4%81ne_-_Zealandia9196.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "image/jpeg",
+            "verifiedAt": "2026-12-25",
+            "bytes": 54114,
+            "quality": 86
+          }
+        }
+      },
+      {
+        "id": "ruisseau",
+        "seasonId": "resonances",
+        "order": 16,
+        "title": "La continuité",
+        "sourceName": "Un ruisseau",
+        "audioSrc": "audio/resonances/ruisseau.mp3",
+        "mysteryStart": 0,
+        "mysteryEnd": 6,
+        "contemplationStart": 0,
+        "contemplationEnd": 12,
+        "options": [
+          {
+            "id": "ruisseau-2",
+            "label": "Un robinet"
+          },
+          {
+            "id": "ruisseau-3",
+            "label": "Un aquarium"
+          },
+          {
+            "id": "ruisseau-4",
+            "label": "De la pluie dans une gouttière"
+          },
+          {
+            "id": "ruisseau-1",
+            "label": "Un ruisseau"
+          }
+        ],
+        "correctOptionId": "ruisseau-1",
+        "poeticSentence": "L'eau ne s'arrête pas pour se demander où elle va.",
+        "sonicWorld": [
+          "Les événements se suivent sans interruption, environ 4.9 par seconde.",
+          "Chaque attaque est brève : le son se referme aussitôt qu'il a commencé.",
+          "L'énergie se tient dans le grave, sans jamais se poser sur une hauteur stable.",
+          "Le niveau ne varie que de 10 décibels entre les passages forts et les passages faibles.",
+          "Aucune périodicité nette : on ne peut pas anticiper ce qui vient."
+        ],
+        "resonanceWords": [
+          "continuité",
+          "flux",
+          "confiance",
+          "présence"
+        ],
+        "realWorldInvitation": "Aujourd'hui, écoute un écoulement jusqu'au bout.",
+        "butterflyColor": "#9BB8C5",
+        "butterflyZone": "aile-droite-haute",
+        "category": "petites-meteorologies",
+        "listeningHint": null,
+        "existentialTheme": "La continuité",
+        "resonanceQuestion": "Qu'est-ce qui continue de circuler en toi ?",
+        "association": "composition-editoriale",
+        "validationStatus": "valide",
+        "verifiedAt": "2026-12-25",
+        "credits": {
+          "title": "433589 jackthemurray stream-river-water-up-close.wav",
+          "author": "jackthemurray",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:433589_jackthemurray_stream-river-water-up-close.wav",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        },
+        "photo": {
+          "src": "photos/resonances/ruisseau.webp",
+          "alt": "Un ruisseau clair entre des pierres et des racines",
+          "credits": {
+            "author": "Tomwsulcer",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Forest_sunset_at_Loantaka_Reservation.jpg"
+          }
+        },
+        "_media": {
+          "audio": {
+            "file": "File:433589 jackthemurray stream-river-water-up-close.wav",
+            "author": "jackthemurray",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:433589_jackthemurray_stream-river-water-up-close.wav",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/433589_jackthemurray_stream-river-water-up-close.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "audio/wav",
+            "verifiedAt": "2026-12-25",
+            "bytes": 193140,
+            "duration": 12,
+            "lufs": -18.8,
+            "truePeak": -1.6,
+            "start": 39.14
+          },
+          "photo": {
+            "file": "File:Forest sunset at Loantaka Reservation.jpg",
+            "author": "Tomwsulcer",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Forest_sunset_at_Loantaka_Reservation.jpg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Forest_sunset_at_Loantaka_Reservation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "image/jpeg",
+            "verifiedAt": "2026-12-25",
+            "bytes": 99692,
+            "quality": 72
+          }
+        }
+      },
+      {
+        "id": "papier-froisse",
+        "seasonId": "resonances",
+        "order": 17,
+        "title": "L'imperfection",
+        "sourceName": "Du papier froissé",
+        "audioSrc": "audio/resonances/papier-froisse.mp3",
+        "mysteryStart": 0,
+        "mysteryEnd": 6,
+        "contemplationStart": 0,
+        "contemplationEnd": 12,
+        "options": [
+          {
+            "id": "papier-froisse-2",
+            "label": "Un feu de bois"
+          },
+          {
+            "id": "papier-froisse-3",
+            "label": "Des ailes d'oiseau"
+          },
+          {
+            "id": "papier-froisse-4",
+            "label": "Du tissu secoué"
+          },
+          {
+            "id": "papier-froisse-1",
+            "label": "Du papier froissé"
+          }
+        ],
+        "correctOptionId": "papier-froisse-1",
+        "poeticSentence": "Le papier froissé garde la mémoire de la main.",
+        "sonicWorld": [
+          "Le son avance par événements séparés, environ 3.3 par seconde.",
+          "Entre deux événements, le niveau descend de 17 décibels : les silences sont réels.",
+          "Chaque attaque est nette, et sa fin plus courte encore que son début.",
+          "L'essentiel de l'énergie se situe dans le grave.",
+          "Aucune périodicité nette : on ne peut pas anticiper ce qui vient."
+        ],
+        "resonanceWords": [
+          "imperfection",
+          "trace",
+          "main",
+          "présence"
+        ],
+        "realWorldInvitation": "Aujourd'hui, ne défroisse rien.",
+        "butterflyColor": "#D4A45F",
+        "butterflyZone": "aile-gauche-basse",
+        "category": "matieres-qui-parlent",
+        "listeningHint": null,
+        "existentialTheme": "L'imperfection",
+        "resonanceQuestion": "Que pourrais-tu accueillir sans chercher à le corriger ?",
+        "association": "composition-editoriale",
+        "validationStatus": "valide",
+        "verifiedAt": "2026-12-24",
+        "credits": {
+          "title": "Food wrapper crumpling.ogg",
+          "author": "stilgar",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Food_wrapper_crumpling.ogg",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Food_wrapper_crumpling.ogg"
+        },
+        "photo": {
+          "src": "photos/resonances/papier-froisse.webp",
+          "alt": "Une feuille de papier froissée, ombres douces",
+          "credits": {
+            "author": "Uraniumneptuniumplutonium929394",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Crumpled_tissue_paper.jpg"
+          }
+        },
+        "_media": {
+          "audio": {
+            "file": "File:Food wrapper crumpling.ogg",
+            "author": "stilgar",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Food_wrapper_crumpling.ogg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Food_wrapper_crumpling.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "application/ogg",
+            "verifiedAt": "2026-12-24",
+            "bytes": 193140,
+            "duration": 12,
+            "lufs": -18.7,
+            "truePeak": -1.1,
+            "start": 0.34
+          },
+          "photo": {
+            "file": "File:Crumpled tissue paper.jpg",
+            "author": "Uraniumneptuniumplutonium929394",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Crumpled_tissue_paper.jpg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Crumpled_tissue_paper.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "image/jpeg",
+            "verifiedAt": "2026-12-24",
+            "bytes": 43308,
+            "quality": 82
+          }
+        }
+      },
+      {
+        "id": "crayon-sur-papier",
+        "seasonId": "resonances",
+        "order": 18,
+        "title": "La création",
+        "sourceName": "Un crayon sur du papier",
+        "audioSrc": "audio/resonances/crayon-sur-papier.mp3",
+        "mysteryStart": 0,
+        "mysteryEnd": 6,
+        "contemplationStart": 0,
+        "contemplationEnd": 12,
+        "options": [
+          {
+            "id": "crayon-sur-papier-2",
+            "label": "Une brosse sur une toile"
+          },
+          {
+            "id": "crayon-sur-papier-3",
+            "label": "Une craie sur un tableau"
+          },
+          {
+            "id": "crayon-sur-papier-4",
+            "label": "Un stylo qui gratte"
+          },
+          {
+            "id": "crayon-sur-papier-1",
+            "label": "Un crayon sur du papier"
+          }
+        ],
+        "correctOptionId": "crayon-sur-papier-1",
+        "poeticSentence": "Le crayon avance avant de savoir ce qu'il dessine.",
+        "sonicWorld": [
+          "Les événements se suivent sans interruption, environ 4.7 par seconde.",
+          "Chaque attaque est brève : le son se referme aussitôt qu'il a commencé.",
+          "L'énergie se tient dans le grave, sans jamais se poser sur une hauteur stable.",
+          "Le niveau ne varie que de 13 décibels entre les passages forts et les passages faibles.",
+          "Aucune périodicité nette : on ne peut pas anticiper ce qui vient."
+        ],
+        "resonanceWords": [
+          "création",
+          "geste",
+          "hésitation",
+          "présence"
+        ],
+        "realWorldInvitation": "Aujourd'hui, écris trois lignes sans les relire.",
+        "butterflyColor": "#BF8978",
+        "butterflyZone": "aile-droite-basse",
+        "category": "gestes-ordinaires",
+        "listeningHint": null,
+        "existentialTheme": "La création",
+        "resonanceQuestion": "Qu'aimerais-tu faire exister ?",
+        "association": "composition-editoriale",
+        "validationStatus": "valide",
+        "verifiedAt": "2026-12-25",
+        "credits": {
+          "title": "Pencil scratchings.ogg",
+          "author": "gypsygirl",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Pencil_scratchings.ogg",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Pencil_scratchings.ogg"
+        },
+        "photo": {
+          "src": "photos/resonances/crayon-sur-papier.webp",
+          "alt": "Un crayon posé sur une feuille, tracé en cours",
+          "credits": {
+            "author": "Nurulshakierah",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Pencil_at_Freedom250_event.jpg"
+          }
+        },
+        "_media": {
+          "audio": {
+            "file": "File:Pencil scratchings.ogg",
+            "author": "gypsygirl",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Pencil_scratchings.ogg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Pencil_scratchings.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "application/ogg",
+            "verifiedAt": "2026-12-25",
+            "bytes": 193140,
+            "duration": 12,
+            "lufs": -18.9,
+            "truePeak": -1.2,
+            "start": 68.52
+          },
+          "photo": {
+            "file": "File:Pencil at Freedom250 event.jpg",
+            "author": "Nurulshakierah",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Pencil_at_Freedom250_event.jpg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Pencil_at_Freedom250_event.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "image/jpeg",
+            "verifiedAt": "2026-12-25",
+            "bytes": 82498,
+            "quality": 72
+          }
+        }
+      },
+      {
+        "id": "friture-du-soir",
+        "seasonId": "resonances",
+        "order": 19,
+        "title": "La friture du soir",
+        "sourceName": "Une friture dans la poêle",
+        "audioSrc": "audio/resonances/friture-du-soir.mp3",
+        "mysteryStart": 0,
+        "mysteryEnd": 6,
+        "contemplationStart": 0,
+        "contemplationEnd": 12,
+        "options": [
+          {
+            "id": "friture-du-soir-2",
+            "label": "De l'eau qui bout"
+          },
+          {
+            "id": "friture-du-soir-3",
+            "label": "Un grésillement de radio"
+          },
+          {
+            "id": "friture-du-soir-4",
+            "label": "Du papier de soie"
+          },
+          {
+            "id": "friture-du-soir-1",
+            "label": "Une friture dans la poêle"
+          }
+        ],
+        "correctOptionId": "friture-du-soir-1",
+        "poeticSentence": "Ce qui nourrit fait toujours un peu de bruit.",
+        "sonicWorld": [
+          "Le son avance par événements séparés, environ 1.5 par seconde.",
+          "Entre deux événements, le niveau descend de 11 décibels : les silences sont réels.",
+          "Chaque attaque est nette, et sa fin plus courte encore que son début.",
+          "L'essentiel de l'énergie se situe dans le médium.",
+          "Aucune périodicité nette : on ne peut pas anticiper ce qui vient."
+        ],
+        "resonanceWords": [
+          "crépitement",
+          "chaleur",
+          "quotidien",
+          "présence"
+        ],
+        "realWorldInvitation": "Aujourd'hui, écoute ce qui grésille dans ta cuisine.",
+        "butterflyColor": "#D4A45F",
+        "butterflyZone": "corps",
+        "category": "musiques-de-la-maison",
+        "listeningHint": null,
+        "existentialTheme": "Les petits riens",
+        "resonanceQuestion": "Quel geste ordinaire mérite ton attention ?",
+        "association": "composition-editoriale",
+        "validationStatus": "valide",
+        "verifiedAt": "2026-12-24",
+        "credits": {
+          "title": "Frying fries going in and out of oil.ogg",
+          "author": "ezwa",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Frying_fries_going_in_and_out_of_oil.ogg",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Frying_fries_going_in_and_out_of_oil.ogg"
+        },
+        "photo": {
+          "src": "photos/resonances/friture-du-soir.webp",
+          "alt": "Une poêle qui chauffe, huile et fumée légère",
+          "credits": {
+            "author": "Jeni Kirby",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Worlds_Largest_Frying_Pan.jpg"
+          }
+        },
+        "_media": {
+          "audio": {
+            "file": "File:Frying fries going in and out of oil.ogg",
+            "author": "ezwa",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Frying_fries_going_in_and_out_of_oil.ogg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Frying_fries_going_in_and_out_of_oil.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "application/ogg",
+            "verifiedAt": "2026-12-24",
+            "bytes": 193140,
+            "duration": 12,
+            "lufs": -20.7,
+            "truePeak": -1.1,
+            "start": 2.32
+          },
+          "photo": {
+            "file": "File:Worlds Largest Frying Pan.jpg",
+            "author": "Jeni Kirby",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Worlds_Largest_Frying_Pan.jpg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Worlds_Largest_Frying_Pan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "image/jpeg",
+            "verifiedAt": "2026-12-24",
+            "bytes": 79724,
+            "quality": 82
+          }
+        }
+      },
+      {
+        "id": "monnaie-dans-une-poche",
+        "seasonId": "resonances",
+        "order": 20,
+        "title": "La monnaie",
+        "sourceName": "De la monnaie dans une poche",
+        "audioSrc": "audio/resonances/monnaie-dans-une-poche.mp3",
+        "mysteryStart": 0,
+        "mysteryEnd": 6,
+        "contemplationStart": 0,
+        "contemplationEnd": 12,
+        "options": [
+          {
+            "id": "monnaie-dans-une-poche-4",
+            "label": "Des breloques"
+          },
+          {
+            "id": "monnaie-dans-une-poche-1",
+            "label": "De la monnaie dans une poche"
+          },
+          {
+            "id": "monnaie-dans-une-poche-2",
+            "label": "Un trousseau de clés"
+          },
+          {
+            "id": "monnaie-dans-une-poche-3",
+            "label": "Des couverts dans un tiroir"
+          }
+        ],
+        "correctOptionId": "monnaie-dans-une-poche-1",
+        "poeticSentence": "Ce qui tinte annonce parfois un choix.",
+        "sonicWorld": [
+          "Le son tient en un seul bloc, sans rupture, du début à la fin.",
+          "Son niveau se déplace lentement, de 22 décibels au plus entre les creux et les pleins.",
+          "Aucun événement ne se détache vraiment : tout se fond dans la même matière.",
+          "L'énergie occupe surtout le grave, sans hauteur identifiable.",
+          "On entend la pièce autour du son, plus sourde que lui."
+        ],
+        "resonanceWords": [
+          "possibles",
+          "hasard",
+          "choix",
+          "présence"
+        ],
+        "realWorldInvitation": "Aujourd'hui, écoute la monnaie au fond de ta poche.",
+        "butterflyColor": "#9BB8C5",
+        "butterflyZone": "antennes",
+        "category": "gestes-ordinaires",
+        "listeningHint": null,
+        "existentialTheme": "Les possibles",
+        "resonanceQuestion": "Quelle porte aimerais-tu ouvrir ?",
+        "association": "composition-editoriale",
+        "validationStatus": "valide",
+        "verifiedAt": "2026-12-24",
+        "credits": {
+          "title": "Bag of coins.ogg",
+          "author": "cori",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Bag_of_coins.ogg",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Bag_of_coins.ogg"
+        },
+        "photo": {
+          "src": "photos/resonances/monnaie-dans-une-poche.webp",
+          "alt": "Des pièces de monnaie éparpillées sur une table",
+          "credits": {
+            "author": "Auteur non renseigné sur Commons",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Coins_MET_sf25-10-20-365as2.jpg"
+          }
+        },
+        "_media": {
+          "audio": {
+            "file": "File:Bag of coins.ogg",
+            "author": "cori",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Bag_of_coins.ogg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Bag_of_coins.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "application/ogg",
+            "verifiedAt": "2026-12-24",
+            "bytes": 193140,
+            "duration": 12,
+            "lufs": -19.7,
+            "truePeak": -0.7,
+            "start": 26.72
+          },
+          "photo": {
+            "file": "File:Coins MET sf25-10-20-365as2.jpg",
+            "author": "Auteur non renseigné sur Commons",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Coins_MET_sf25-10-20-365as2.jpg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Coins_MET_sf25-10-20-365as2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "image/jpeg",
+            "verifiedAt": "2026-12-24",
+            "bytes": 76970,
+            "quality": 82
+          }
+        }
+      },
+      {
+        "id": "ailes-dans-le-feuillage",
+        "seasonId": "resonances",
+        "order": 21,
+        "title": "La liberté",
+        "sourceName": "Des ailes dans le feuillage",
+        "audioSrc": "audio/resonances/ailes-dans-le-feuillage.mp3",
+        "mysteryStart": 0,
+        "mysteryEnd": 6,
+        "contemplationStart": 0,
+        "contemplationEnd": 12,
+        "options": [
+          {
+            "id": "ailes-dans-le-feuillage-3",
+            "label": "Du tissu secoué"
+          },
+          {
+            "id": "ailes-dans-le-feuillage-4",
+            "label": "Un éventail"
+          },
+          {
+            "id": "ailes-dans-le-feuillage-1",
+            "label": "Des ailes dans le feuillage"
+          },
+          {
+            "id": "ailes-dans-le-feuillage-2",
+            "label": "Des pages d'un livre"
+          }
+        ],
+        "correctOptionId": "ailes-dans-le-feuillage-1",
+        "poeticSentence": "L'air garde la trace des passages.",
+        "sonicWorld": [
+          "Le son tient en un seul bloc, sans rupture, du début à la fin.",
+          "Son niveau se déplace lentement, de 9 décibels au plus entre les creux et les pleins.",
+          "Aucun événement ne se détache vraiment : tout se fond dans la même matière.",
+          "L'énergie occupe surtout le grave, sans hauteur identifiable.",
+          "La fin ne s'annonce pas : le son s'arrête au milieu de lui-même."
+        ],
+        "resonanceWords": [
+          "liberté",
+          "envol",
+          "souffle",
+          "présence"
+        ],
+        "realWorldInvitation": "Aujourd'hui, écoute un mouvement d'air.",
+        "butterflyColor": "#8FA78D",
+        "butterflyZone": "halo",
+        "category": "murmures-du-vivant",
+        "listeningHint": null,
+        "existentialTheme": "La liberté",
+        "resonanceQuestion": "De quel espace aurais-tu besoin ?",
+        "association": "composition-editoriale",
+        "validationStatus": "valide",
+        "verifiedAt": "2026-12-25",
+        "credits": {
+          "title": "Birds singing in garden.ogg",
+          "author": "ezwa",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Birds_singing_in_garden.ogg",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Birds_singing_in_garden.ogg"
+        },
+        "photo": {
+          "src": "photos/resonances/ailes-dans-le-feuillage.webp",
+          "alt": "Un oiseau en vol, ailes déployées",
+          "credits": {
+            "author": "Cristian Butacu",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Flock_of_birds_flying_in_the_sky.jpg"
+          }
+        },
+        "_media": {
+          "audio": {
+            "file": "File:Birds singing in garden.ogg",
+            "author": "ezwa",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Birds_singing_in_garden.ogg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Birds_singing_in_garden.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "application/ogg",
+            "verifiedAt": "2026-12-25",
+            "bytes": 193140,
+            "duration": 12,
+            "lufs": -18.4,
+            "truePeak": -1.7,
+            "start": 31.28
+          },
+          "photo": {
+            "file": "File:Flock of birds flying in the sky.jpg",
+            "author": "Cristian Butacu",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Flock_of_birds_flying_in_the_sky.jpg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Flock_of_birds_flying_in_the_sky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "image/jpeg",
+            "verifiedAt": "2026-12-25",
+            "bytes": 53550,
+            "quality": 94
+          }
+        }
+      },
+      {
+        "id": "cafetiere-qui-s-egoutte",
+        "seasonId": "resonances",
+        "order": 22,
+        "title": "La patience",
+        "sourceName": "Une cafetière qui s'égoutte",
+        "audioSrc": "audio/resonances/cafetiere-qui-s-egoutte.mp3",
+        "mysteryStart": 0,
+        "mysteryEnd": 6,
+        "contemplationStart": 0,
+        "contemplationEnd": 12,
+        "options": [
+          {
+            "id": "cafetiere-qui-s-egoutte-3",
+            "label": "Un bouchon qui saute"
+          },
+          {
+            "id": "cafetiere-qui-s-egoutte-4",
+            "label": "Un clapotis"
+          },
+          {
+            "id": "cafetiere-qui-s-egoutte-1",
+            "label": "Une cafetière qui s'égoutte"
+          },
+          {
+            "id": "cafetiere-qui-s-egoutte-2",
+            "label": "Une horloge"
+          }
+        ],
+        "correctOptionId": "cafetiere-qui-s-egoutte-1",
+        "poeticSentence": "Une goutte met le temps qu'il faut, jamais plus.",
+        "sonicWorld": [
+          "Les événements se suivent sans interruption, environ 8.9 par seconde.",
+          "Chaque attaque est brève : le son se referme aussitôt qu'il a commencé.",
+          "L'énergie se tient dans le grave, sans jamais se poser sur une hauteur stable.",
+          "Le niveau ne varie que de 25 décibels entre les passages forts et les passages faibles.",
+          "La fin ne s'annonce pas : le son s'arrête au milieu de lui-même."
+        ],
+        "resonanceWords": [
+          "patience",
+          "chute",
+          "précision",
+          "présence"
+        ],
+        "realWorldInvitation": "Aujourd'hui, attends qu'une goutte tombe, sans compter.",
+        "butterflyColor": "#9BB8C5",
+        "butterflyZone": "aile-gauche-haute",
+        "category": "musiques-de-la-maison",
+        "listeningHint": null,
+        "existentialTheme": "La patience",
+        "resonanceQuestion": "Qu'est-ce qui mérite que tu lui laisses du temps ?",
+        "association": "composition-editoriale",
+        "validationStatus": "valide",
+        "verifiedAt": "2026-12-25",
+        "credits": {
+          "title": "Drip coffee maker dripping.ogg",
+          "author": "hugh",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Drip_coffee_maker_dripping.ogg",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Drip_coffee_maker_dripping.ogg"
+        },
+        "photo": {
+          "src": "photos/resonances/cafetiere-qui-s-egoutte.webp",
+          "alt": "Une goutte d'eau suspendue, prête à tomber",
+          "credits": {
+            "author": "M.IQFANI",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Water_drop_image.jpg"
+          }
+        },
+        "_media": {
+          "audio": {
+            "file": "File:Drip coffee maker dripping.ogg",
+            "author": "hugh",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Drip_coffee_maker_dripping.ogg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Drip_coffee_maker_dripping.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "application/ogg",
+            "verifiedAt": "2026-12-25",
+            "bytes": 193140,
+            "duration": 12,
+            "lufs": -19.1,
+            "truePeak": -1.5,
+            "start": 40.18
+          },
+          "photo": {
+            "file": "File:Water drop image.jpg",
+            "author": "M.IQFANI",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Water_drop_image.jpg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Water_drop_image.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "image/jpeg",
+            "verifiedAt": "2026-12-25",
+            "bytes": 75460,
+            "quality": 78
+          }
+        }
+      },
+      {
+        "id": "bois-qui-craque",
+        "seasonId": "resonances",
+        "order": 23,
+        "title": "La fragilité",
+        "sourceName": "Du bois qui craque",
+        "audioSrc": "audio/resonances/bois-qui-craque.mp3",
+        "mysteryStart": 0,
+        "mysteryEnd": 6,
+        "contemplationStart": 0,
+        "contemplationEnd": 12,
+        "options": [
+          {
+            "id": "bois-qui-craque-4",
+            "label": "Des chaises remuées"
+          },
+          {
+            "id": "bois-qui-craque-1",
+            "label": "Du bois qui craque"
+          },
+          {
+            "id": "bois-qui-craque-2",
+            "label": "Un parquet qui joue"
+          },
+          {
+            "id": "bois-qui-craque-3",
+            "label": "Une poutre qui travaille"
+          }
+        ],
+        "correctOptionId": "bois-qui-craque-1",
+        "poeticSentence": "Le bois travaille encore des années après l'arbre.",
+        "sonicWorld": [
+          "Les événements se suivent sans interruption, environ 3.7 par seconde.",
+          "Chaque attaque est brève : le son se referme aussitôt qu'il a commencé.",
+          "L'énergie se tient dans le grave, sans jamais se poser sur une hauteur stable.",
+          "Le niveau ne varie que de 18 décibels entre les passages forts et les passages faibles.",
+          "On entend la pièce autour du son, plus sourde que lui."
+        ],
+        "resonanceWords": [
+          "fragilité",
+          "mémoire",
+          "matière",
+          "présence"
+        ],
+        "realWorldInvitation": "Aujourd'hui, écoute une maison qui se tasse.",
+        "butterflyColor": "#BF8978",
+        "butterflyZone": "aile-droite-haute",
+        "category": "matieres-qui-parlent",
+        "listeningHint": null,
+        "existentialTheme": "La fragilité",
+        "resonanceQuestion": "Quelle fragilité pourrais-tu accueillir autrement ?",
+        "association": "composition-editoriale",
+        "validationStatus": "valide",
+        "verifiedAt": "2026-12-25",
+        "credits": {
+          "title": "Assorted creaking noises of office chair.ogg",
+          "author": "stephan",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Assorted_creaking_noises_of_office_chair.ogg",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Assorted_creaking_noises_of_office_chair.ogg"
+        },
+        "photo": {
+          "src": "photos/resonances/bois-qui-craque.webp",
+          "alt": "Un plancher de bois ancien, lames patinées",
+          "credits": {
+            "author": "Rico Cilliers (Processing) Charlotte Baglioni (Scanning) Dimitrios Savva Jenelle van Heerden (Scanning) Amal Kumar Rob Tuytel Dario Barresi (Processing)",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Old_wooden_floor_01_ao_8k_(PNG).png"
+          }
+        },
+        "_media": {
+          "audio": {
+            "file": "File:Assorted creaking noises of office chair.ogg",
+            "author": "stephan",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Assorted_creaking_noises_of_office_chair.ogg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Assorted_creaking_noises_of_office_chair.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "application/ogg",
+            "verifiedAt": "2026-12-25",
+            "bytes": 193140,
+            "duration": 12,
+            "lufs": -20.2,
+            "truePeak": -0.9,
+            "start": 0.4
+          },
+          "photo": {
+            "file": "File:Old wooden floor 01 ao 8k (PNG).png",
+            "author": "Rico Cilliers (Processing) Charlotte Baglioni (Scanning) Dimitrios Savva Jenelle van Heerden (Scanning) Amal Kumar Rob Tuytel Dario Barresi (Processing)",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Old_wooden_floor_01_ao_8k_(PNG).png",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Old_wooden_floor_01_ao_8k_%28PNG%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "image/png",
+            "verifiedAt": "2026-12-25",
+            "bytes": 104428,
+            "quality": 50
+          }
+        }
+      },
+      {
+        "id": "porte-qui-se-referme",
+        "seasonId": "resonances",
+        "order": 24,
+        "title": "La présence",
+        "sourceName": "Une porte qui se referme",
+        "audioSrc": "audio/resonances/porte-qui-se-referme.mp3",
+        "mysteryStart": 0,
+        "mysteryEnd": 6,
+        "contemplationStart": 0,
+        "contemplationEnd": 12,
+        "options": [
+          {
+            "id": "porte-qui-se-referme-3",
+            "label": "Un loquet"
+          },
+          {
+            "id": "porte-qui-se-referme-4",
+            "label": "Une fenêtre tirée"
+          },
+          {
+            "id": "porte-qui-se-referme-1",
+            "label": "Une porte qui se referme"
+          },
+          {
+            "id": "porte-qui-se-referme-2",
+            "label": "Un tiroir poussé"
+          }
+        ],
+        "correctOptionId": "porte-qui-se-referme-1",
+        "poeticSentence": "Ce qui se ferme doucement laisse encore une place.",
+        "sonicWorld": [
+          "Le son avance par événements séparés, environ 1.5 par seconde.",
+          "Entre deux événements, le niveau descend de 25 décibels : les silences sont réels.",
+          "Chaque attaque est nette, et sa fin plus courte encore que son début.",
+          "L'essentiel de l'énergie se situe dans le grave.",
+          "La fin ne s'annonce pas : le son s'arrête au milieu de lui-même."
+        ],
+        "resonanceWords": [
+          "présence",
+          "seuil",
+          "silence",
+          "mouvement"
+        ],
+        "realWorldInvitation": "Aujourd'hui, écoute une porte se refermer.",
+        "butterflyColor": "#9BB8C5",
+        "butterflyZone": "aile-gauche-basse",
+        "category": "gestes-ordinaires",
+        "listeningHint": null,
+        "existentialTheme": "La présence",
+        "resonanceQuestion": "Que remarques-tu lorsque tu ralentis ?",
+        "association": "composition-editoriale",
+        "validationStatus": "valide",
+        "verifiedAt": "2026-12-25",
+        "credits": {
+          "title": "Springlocked cellar door.ogg",
+          "author": "stephan",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Springlocked_cellar_door.ogg",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Springlocked_cellar_door.ogg"
+        },
+        "photo": {
+          "src": "photos/resonances/porte-qui-se-referme.webp",
+          "alt": "Une porte close, poignée de bois usée",
+          "credits": {
+            "author": "Wielandb-paid",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Closed_set_of_double_doors_at_Chemnitz_Main_Station.jpg"
+          }
+        },
+        "_media": {
+          "audio": {
+            "file": "File:Springlocked cellar door.ogg",
+            "author": "stephan",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Springlocked_cellar_door.ogg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Springlocked_cellar_door.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "application/ogg",
+            "verifiedAt": "2026-12-25",
+            "bytes": 193140,
+            "duration": 12,
+            "lufs": -19.3,
+            "truePeak": -0.8,
+            "start": 1.36
+          },
+          "photo": {
+            "file": "File:Closed set of double doors at Chemnitz Main Station.jpg",
+            "author": "Wielandb-paid",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Closed_set_of_double_doors_at_Chemnitz_Main_Station.jpg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Closed_set_of_double_doors_at_Chemnitz_Main_Station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "image/jpeg",
+            "verifiedAt": "2026-12-25",
+            "bytes": 86966,
+            "quality": 74
+          }
+        }
+      },
+      {
+        "id": "orage-lointain",
+        "seasonId": "resonances",
+        "order": 25,
+        "title": "Le renouvellement",
+        "sourceName": "Un orage lointain",
+        "audioSrc": "audio/resonances/orage-lointain.mp3",
+        "mysteryStart": 0,
+        "mysteryEnd": 6,
+        "contemplationStart": 0,
+        "contemplationEnd": 12,
+        "options": [
+          {
+            "id": "orage-lointain-2",
+            "label": "Le vent dans les pins"
+          },
+          {
+            "id": "orage-lointain-3",
+            "label": "Une rivière"
+          },
+          {
+            "id": "orage-lointain-4",
+            "label": "Une douche"
+          },
+          {
+            "id": "orage-lointain-1",
+            "label": "Un orage lointain"
+          }
+        ],
+        "correctOptionId": "orage-lointain-1",
+        "poeticSentence": "La mer recommence sans jamais se répéter.",
+        "sonicWorld": [
+          "Le son avance par événements séparés, environ 1.8 par seconde.",
+          "Entre deux événements, le niveau descend de 11 décibels : les silences sont réels.",
+          "Chaque attaque est nette, et sa fin plus courte encore que son début.",
+          "L'essentiel de l'énergie se situe dans le grave.",
+          "Aucune périodicité nette : on ne peut pas anticiper ce qui vient."
+        ],
+        "resonanceWords": [
+          "renouvellement",
+          "retour",
+          "souffle",
+          "présence"
+        ],
+        "realWorldInvitation": "Aujourd'hui, respire au rythme d'un va-et-vient.",
+        "butterflyColor": "#8FA78D",
+        "butterflyZone": "aile-droite-basse",
+        "category": "petites-meteorologies",
+        "listeningHint": null,
+        "existentialTheme": "Le renouvellement",
+        "resonanceQuestion": "Qu'aimerais-tu accueillir à nouveau ?",
+        "association": "composition-editoriale",
+        "validationStatus": "valide",
+        "verifiedAt": "2026-12-25",
+        "credits": {
+          "title": "Thunder and rain on a v.ogg",
+          "author": "ezwa",
+          "source": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Thunder_and_rain_on_a_v.ogg",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Thunder_and_rain_on_a_v.ogg"
+        },
+        "photo": {
+          "src": "photos/resonances/orage-lointain.webp",
+          "alt": "L'écume d'une vague qui se retire sur le sable",
+          "credits": {
+            "author": "Mohammad Anees Qamar",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "url": "https://commons.wikimedia.org/wiki/File:Sunbeam_Breaking_Through_Storm_Clouds_Over_Cityscape.jpg"
+          }
+        },
+        "_media": {
+          "audio": {
+            "file": "File:Thunder and rain on a v.ogg",
+            "author": "ezwa",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Thunder_and_rain_on_a_v.ogg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Thunder_and_rain_on_a_v.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "application/ogg",
+            "verifiedAt": "2026-12-25",
+            "bytes": 193140,
+            "duration": 12,
+            "lufs": -19.6,
+            "truePeak": -2.5,
+            "start": 4.42
+          },
+          "photo": {
+            "file": "File:Sunbeam Breaking Through Storm Clouds Over Cityscape.jpg",
+            "author": "Mohammad Anees Qamar",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+            "source": "Wikimedia Commons",
+            "page": "https://commons.wikimedia.org/wiki/File:Sunbeam_Breaking_Through_Storm_Clouds_Over_Cityscape.jpg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Sunbeam_Breaking_Through_Storm_Clouds_Over_Cityscape.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "mime": "image/jpeg",
+            "verifiedAt": "2026-12-25",
+            "bytes": 81958,
+            "quality": 78
+          }
+        }
+      }
+    ]
+  }
+}

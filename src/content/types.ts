@@ -94,6 +94,19 @@ export interface Mystery {
   butterflyColor: string;
   butterflyZone: ButterflyZone;
   category: MysteryCategory;
+  /** Thématique existentielle de la résonance, propre à la saison des résonances. */
+  existentialTheme?: string;
+  /** Question ouverte posée après la photographie. Jamais analysée, jamais envoyée. */
+  resonanceQuestion?: string;
+  /**
+   * `capture-authentique` quand le son et l'image viennent du même événement,
+   * `composition-editoriale` quand la photographie n'illustre que le sujet.
+   */
+  association?: 'capture-authentique' | 'composition-editoriale';
+  /** `valide` après contrôle humain, `a-valider` tant que personne n'a écouté. */
+  validationStatus?: 'valide' | 'a-valider';
+  /** Date de vérification des licences (AAAA-MM-JJ). */
+  verifiedAt?: string;
   credits: Credits;
   /** Indice textuel facultatif pour les personnes qui n'entendent pas ce son. */
   listeningHint?: string;

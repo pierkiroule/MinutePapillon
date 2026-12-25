@@ -1,0 +1,875 @@
+[
+ {
+  "id": "tic-tac-horloge",
+  "title": "Le temps suspendu",
+  "source": "Tic-tac d'une horloge",
+  "cat": "gestes-ordinaires",
+  "audio": "clock ticking",
+  "photo": "pendulum clock",
+  "options": [
+   "Tic-tac d'une horloge",
+   "Goutte d'eau dans un évier",
+   "Bielle de machine à coudre",
+   "Métronome"
+  ],
+  "correct": 0,
+  "poetic": "Le temps ne passe pas : il bat, tout près.",
+  "theme": "Le temps",
+  "question": "À quoi aimerais-tu offrir davantage de temps ?",
+  "words": [
+   "temps",
+   "patience",
+   "présence"
+  ],
+  "invitation": "Aujourd'hui, laisse une horloge te rappeler l'heure sans la regarder.",
+  "color": "#D4A45F",
+  "zone": "aile-gauche-haute",
+  "alt": "Une horloge ancienne, cadran clair et aiguilles fines",
+  "audioAlt": [
+   "ticking clock",
+   "ticking",
+   "tick tock"
+  ],
+  "photoAlt": [
+   "clock face",
+   "antique clock",
+   "wall clock"
+  ]
+ },
+ {
+  "id": "porte-qui-s-ouvre",
+  "title": "Le seuil",
+  "source": "Une porte qui s'ouvre",
+  "cat": "gestes-ordinaires",
+  "audio": "door opening creak",
+  "photo": "wooden door open",
+  "options": [
+   "Une porte qui s'ouvre",
+   "Un tiroir en bois",
+   "Une poutre qui travaille",
+   "Un grillon"
+  ],
+  "correct": 0,
+  "poetic": "Une porte qui s'ouvre ne demande rien d'autre que d'avancer.",
+  "theme": "L'ouverture",
+  "question": "Qu'aimerais-tu laisser entrer dans ta vie ?",
+  "words": [
+   "ouverture",
+   "seuil",
+   "accueil"
+  ],
+  "invitation": "Aujourd'hui, remarque le bruit d'une porte que tu franchis.",
+  "color": "#8FA78D",
+  "zone": "aile-droite-haute",
+  "alt": "Une porte en bois entrouverte sur une pièce claire",
+  "audioAlt": [
+   "door opening",
+   "door creak",
+   "door closing",
+   "door"
+  ]
+ },
+ {
+  "id": "pluie-sur-une-vitre",
+  "title": "Le refuge",
+  "source": "Pluie sur une vitre",
+  "cat": "petites-meteorologies",
+  "audio": "rain against the window",
+  "photo": "rain window pane",
+  "options": [
+   "Pluie sur une vitre",
+   "Une friture",
+   "Du sable dans un sablier",
+   "Du papier de soie"
+  ],
+  "correct": 0,
+  "poetic": "La pluie sur la vitre rend la pièce plus grande.",
+  "theme": "Le refuge",
+  "question": "Où trouves-tu refuge ?",
+  "words": [
+   "refuge",
+   "chaleur",
+   "abri"
+  ],
+  "invitation": "Écoute la pluie derrière une fenêtre, sans l'ouvrir.",
+  "color": "#9BB8C5",
+  "zone": "aile-gauche-basse",
+  "alt": "Des gouttes de pluie sur une vitre, en flou doux",
+  "audioAlt": [
+   "rain window",
+   "rain"
+  ],
+  "photoAlt": [
+   "rain drops window",
+   "rain"
+  ]
+ },
+ {
+  "id": "feu-crepitant",
+  "title": "L'élan",
+  "source": "Un feu qui crépite",
+  "cat": "musiques-de-la-maison",
+  "audio": "fire crackle",
+  "photo": "fireplace fire",
+  "options": [
+   "Un feu qui crépite",
+   "Un rideau froissé",
+   "De la grêle sur un toit",
+   "Des chips croquées"
+  ],
+  "correct": 0,
+  "poetic": "Le feu ne monte jamais deux fois de la même façon.",
+  "theme": "L'élan",
+  "question": "Qu'est-ce qui entretient ta flamme ?",
+  "words": [
+   "élan",
+   "chaleur",
+   "lumière"
+  ],
+  "invitation": "Aujourd'hui, regarde une flamme jusqu'à ce qu'elle ralentisse ton souffle.",
+  "color": "#BF8978",
+  "zone": "aile-droite-basse",
+  "alt": "Des flammes de bois dans une cheminée, lumière orangée",
+  "audioAlt": [
+   "crackling",
+   "fireplace"
+  ],
+  "photoAlt": [
+   "campfire",
+   "fire"
+  ]
+ },
+ {
+  "id": "ronronnement",
+  "title": "La douceur",
+  "source": "Le ronronnement d'un chat",
+  "cat": "murmures-du-vivant",
+  "audio": "schnurren hauskatze",
+  "photo": "cat sleeping",
+  "options": [
+   "Le ronronnement d'un chat",
+   "Un réfrigérateur",
+   "Un moteur de bateau",
+   "Un ventilateur"
+  ],
+  "correct": 0,
+  "poetic": "Il y a des moteurs qui ne servent qu'à rassurer.",
+  "theme": "La douceur",
+  "question": "Quand t'autorises-tu à ne rien faire ?",
+  "words": [
+   "douceur",
+   "repos",
+   "confiance"
+  ],
+  "invitation": "Aujourd'hui, accorde-toi une minute sans rien produire.",
+  "color": "#D4A45F",
+  "zone": "corps",
+  "alt": "Un chat endormi, roulé sur lui-même",
+  "audioAlt": [
+   "schnurren",
+   "purring cat"
+  ]
+ },
+ {
+  "id": "carillon-eolien",
+  "title": "L'invisible",
+  "source": "Un carillon éolien",
+  "cat": "sons-presque-invisibles",
+  "audio": "wind chime",
+  "photo": "wind chimes",
+  "options": [
+   "Un carillon éolien",
+   "Des clochettes d'autel",
+   "Des clefs dans une serrure",
+   "Un hochet"
+  ],
+  "correct": 0,
+  "poetic": "On entend le vent seulement quand il touche quelque chose.",
+  "theme": "L'invisible",
+  "question": "Qu'est-ce qui te met en mouvement sans que tu le voies ?",
+  "words": [
+   "invisible",
+   "souffle",
+   "hasard"
+  ],
+  "invitation": "Aujourd'hui, écoute ce que le vent déplace.",
+  "color": "#9BB8C5",
+  "zone": "antennes",
+  "alt": "Des carillons éoliens suspendus à une branche",
+  "audioAlt": [
+   "windchime",
+   "wind chimes",
+   "wind chime",
+   "chimes"
+  ],
+  "photoAlt": [
+   "wind chime",
+   "windchimes",
+   "chimes"
+  ]
+ },
+ {
+  "id": "pas-dans-le-gravier",
+  "title": "Le chemin",
+  "source": "Des pas dans le gravier",
+  "cat": "matieres-qui-parlent",
+  "audio": "assorted gravel rock stones",
+  "photo": "gravel path",
+  "options": [
+   "Des pas dans le gravier",
+   "Du riz qui croustille",
+   "Du sable sec",
+   "Du sucre écrasé"
+  ],
+  "correct": 0,
+  "poetic": "Chaque pas laisse une place derrière lui.",
+  "theme": "Le chemin",
+  "question": "Quel petit pas aurait du sens aujourd'hui ?",
+  "words": [
+   "chemin",
+   "avancée",
+   "ancrage"
+  ],
+  "invitation": "Aujourd'hui, entends tes pas comme s'ils dessinaient un chemin.",
+  "color": "#8FA78D",
+  "zone": "halo",
+  "alt": "Un chemin de gravier clair entre des herbes",
+  "audioAlt": [
+   "gravel footsteps",
+   "gravel"
+  ],
+  "photoAlt": [
+   "gravel"
+  ]
+ },
+ {
+  "id": "vagues-sur-les-galets",
+  "title": "L'apaisement",
+  "source": "Les vagues sur des galets",
+  "cat": "petites-meteorologies",
+  "audio": "on a pebble beach",
+  "photo": "pebble beach",
+  "options": [
+   "Les vagues sur des galets",
+   "Une machine à laver",
+   "De la boue remuée",
+   "Du gravier versé"
+  ],
+  "correct": 0,
+  "poetic": "L'eau ne se fatigue pas de recommencer.",
+  "theme": "L'apaisement",
+  "question": "Qu'est-ce qui pourrait s'adoucir avec le temps ?",
+  "words": [
+   "apaisement",
+   "patience",
+   "écume"
+  ],
+  "invitation": "Aujourd'hui, laisse un son se répéter jusqu'à ce qu'il devienne calme.",
+  "color": "#9BB8C5",
+  "zone": "aile-gauche-haute",
+  "alt": "Des galets ronds au bord de l'eau, écume légère",
+  "audioAlt": [
+   "pebbles",
+   "waves"
+  ],
+  "photoAlt": [
+   "pebbles",
+   "beach stones"
+  ]
+ },
+ {
+  "id": "page-tournee",
+  "title": "Le devenir",
+  "source": "Une page tournée",
+  "cat": "gestes-ordinaires",
+  "audio": "book page turn paper",
+  "photo": "open book pages",
+  "options": [
+   "Une page tournée",
+   "Un billet froissé",
+   "Une aile d'oiseau",
+   "Un éventail"
+  ],
+  "correct": 0,
+  "poetic": "Tourner une page ne déchire rien.",
+  "theme": "Le devenir",
+  "question": "Quelle histoire aimerais-tu encore écrire ?",
+  "words": [
+   "devenir",
+   "lecture",
+   "passage"
+  ],
+  "invitation": "Aujourd'hui, ouvre un livre au hasard et écoute le papier.",
+  "color": "#D4A45F",
+  "zone": "aile-droite-haute",
+  "alt": "Un livre ouvert, pages claires et tranche épaisse",
+  "audioAlt": [
+   "book pages",
+   "page flipping",
+   "paper pages",
+   "pages"
+  ],
+  "photoAlt": [
+   "book pages",
+   "open book",
+   "book"
+  ]
+ },
+ {
+  "id": "fruit-croque",
+  "title": "Le croquant",
+  "source": "Un fruit qu'on croque",
+  "cat": "musiques-de-la-maison",
+  "audio": "crunching munching",
+  "audioAlt": [
+   "crunching",
+   "crunch"
+  ],
+  "photo": "apple fruit",
+  "photoAlt": [
+   "apple",
+   "fruit"
+  ],
+  "options": [
+   "Un fruit qu'on croque",
+   "Des céréales dans un bol",
+   "Du pain grillé",
+   "Des glaçons"
+  ],
+  "correct": 0,
+  "poetic": "Le désir commence souvent par un bruit.",
+  "theme": "Le désir",
+  "question": "De quoi as-tu envie, là, maintenant ?",
+  "words": [
+   "désir",
+   "appétit",
+   "envie"
+  ],
+  "invitation": "Aujourd'hui, écoute ce que tu croques.",
+  "color": "#BF8978",
+  "zone": "aile-gauche-basse",
+  "alt": "Une pomme posée sur un bois clair"
+ },
+ {
+  "id": "bouilloire",
+  "title": "La transformation",
+  "source": "Une bouilloire qui chauffe",
+  "cat": "musiques-de-la-maison",
+  "audio": "kettle boiling water",
+  "photo": "kettle steam",
+  "options": [
+   "Une bouilloire qui chauffe",
+   "Une bouilloire à sifflet",
+   "Une casserole couverte",
+   "Une machine à café"
+  ],
+  "correct": 0,
+  "poetic": "L'eau annonce le bouillonnement bien avant de bouillir.",
+  "theme": "La transformation",
+  "question": "Qu'est-ce qui mûrit silencieusement en toi ?",
+  "words": [
+   "transformation",
+   "patience",
+   "chaleur"
+  ],
+  "invitation": "Aujourd'hui, écoute l'eau chauffer jusqu'au premier frémissement.",
+  "color": "#D4A45F",
+  "zone": "aile-droite-basse",
+  "alt": "Une bouilloire qui fume sur un feu",
+  "audioAlt": [
+   "kettle boiling",
+   "boiling kettle",
+   "kettle",
+   "water boiling"
+  ],
+  "photoAlt": [
+   "boiling kettle",
+   "kettle",
+   "teapot"
+  ]
+ },
+ {
+  "id": "balancoire",
+  "title": "L'équilibre",
+  "source": "Une balançoire",
+  "cat": "gestes-ordinaires",
+  "audio": "city playground",
+  "photo": "swing park",
+  "options": [
+   "Une balançoire",
+   "Une porte qui grince",
+   "Un berceau",
+   "Une poulie"
+  ],
+  "correct": 0,
+  "poetic": "L'équilibre n'est jamais immobile.",
+  "theme": "L'équilibre",
+  "question": "Entre quoi et quoi oscilles-tu ?",
+  "words": [
+   "équilibre",
+   "mouvement",
+   "va-et-vient"
+  ],
+  "invitation": "Aujourd'hui, remarque ce qui va et vient dans ta journée.",
+  "color": "#8FA78D",
+  "zone": "corps",
+  "alt": "Une balançoire de parc, chaînes et siège de bois",
+  "audioAlt": [
+   "playground",
+   "swing"
+  ]
+ },
+ {
+  "id": "cloche",
+  "title": "La trace",
+  "source": "Une cloche",
+  "cat": "resonances-urbaines",
+  "audio": "church bell ring",
+  "photo": "church bell",
+  "options": [
+   "Une cloche",
+   "Une cymbale",
+   "Un verre frotté",
+   "Un tuyau frappé"
+  ],
+  "correct": 0,
+  "poetic": "Une cloche continue longtemps après qu'on l'a oubliée.",
+  "theme": "La trace",
+  "question": "Qu'aimerais-tu laisser résonner ?",
+  "words": [
+   "trace",
+   "mémoire",
+   "écho"
+  ],
+  "invitation": "Aujourd'hui, écoute ce qui reste après un son.",
+  "color": "#BF8978",
+  "zone": "antennes",
+  "alt": "Une cloche d'église dans son clocher",
+  "audioAlt": [
+   "church bell",
+   "bell ringing",
+   "bell"
+  ]
+ },
+ {
+  "id": "feuilles-dans-le-vent",
+  "title": "La souplesse",
+  "source": "Des feuilles dans le vent",
+  "cat": "murmures-du-vivant",
+  "audio": "Leaves falling from the trees during autumn",
+  "photo": "autumn leaves",
+  "options": [
+   "Des feuilles dans le vent",
+   "Du linge secoué",
+   "Un rideau",
+   "Un sac plastique"
+  ],
+  "correct": 0,
+  "poetic": "Les feuilles tiennent parce qu'elles cèdent.",
+  "theme": "La souplesse",
+  "question": "Qu'est-ce qui pourrait devenir plus souple dans ta vie ?",
+  "words": [
+   "souplesse",
+   "vent",
+   "cession"
+  ],
+  "invitation": "Aujourd'hui, écoute un arbre comme s'il respirait.",
+  "color": "#8FA78D",
+  "zone": "halo",
+  "alt": "Des feuilles agitées par le vent dans un arbre",
+  "audioAlt": [
+   "leaves autumn",
+   "leaves"
+  ],
+  "photoAlt": [
+   "leaves",
+   "tree leaves"
+  ]
+ },
+ {
+  "id": "chant-d-oiseau",
+  "title": "L'expression",
+  "source": "Le chant d'un oiseau",
+  "cat": "murmures-du-vivant",
+  "audio": "herring gull song",
+  "photo": "bellbird branch",
+  "options": [
+   "Le chant d'un oiseau",
+   "Un sifflet",
+   "Un jouet à eau",
+   "Un grillon"
+  ],
+  "correct": 0,
+  "poetic": "Personne n'apprend à un oiseau à se taire.",
+  "theme": "L'expression",
+  "question": "Qu'aimerais-tu exprimer plus librement ?",
+  "words": [
+   "expression",
+   "liberté",
+   "élan"
+  ],
+  "invitation": "Aujourd'hui, tends l'oreille à un chant sans chercher l'espèce.",
+  "color": "#9BB8C5",
+  "zone": "aile-gauche-haute",
+  "alt": "Un oiseau posé sur une branche, bec ouvert",
+  "audioAlt": [
+   "XC707075",
+   "bird singing"
+  ],
+  "photoAlt": [
+   "bird branch",
+   "songbird"
+  ]
+ },
+ {
+  "id": "ruisseau",
+  "title": "La continuité",
+  "source": "Un ruisseau",
+  "cat": "petites-meteorologies",
+  "audio": "stream water flowing",
+  "photo": "brook forest",
+  "options": [
+   "Un ruisseau",
+   "Un robinet",
+   "Un aquarium",
+   "De la pluie dans une gouttière"
+  ],
+  "correct": 0,
+  "poetic": "L'eau ne s'arrête pas pour se demander où elle va.",
+  "theme": "La continuité",
+  "question": "Qu'est-ce qui continue de circuler en toi ?",
+  "words": [
+   "continuité",
+   "flux",
+   "confiance"
+  ],
+  "invitation": "Aujourd'hui, écoute un écoulement jusqu'au bout.",
+  "color": "#9BB8C5",
+  "zone": "aile-droite-haute",
+  "alt": "Un ruisseau clair entre des pierres et des racines",
+  "audioAlt": [
+   "stream water",
+   "water trickle",
+   "brook",
+   "stream"
+  ]
+ },
+ {
+  "id": "papier-froisse",
+  "title": "L'imperfection",
+  "source": "Du papier froissé",
+  "cat": "matieres-qui-parlent",
+  "audio": "paper crumple",
+  "photo": "crumpled paper",
+  "options": [
+   "Du papier froissé",
+   "Un feu de bois",
+   "Des ailes d'oiseau",
+   "Du tissu secoué"
+  ],
+  "correct": 0,
+  "poetic": "Le papier froissé garde la mémoire de la main.",
+  "theme": "L'imperfection",
+  "question": "Que pourrais-tu accueillir sans chercher à le corriger ?",
+  "words": [
+   "imperfection",
+   "trace",
+   "main"
+  ],
+  "invitation": "Aujourd'hui, ne défroisse rien.",
+  "color": "#D4A45F",
+  "zone": "aile-gauche-basse",
+  "alt": "Une feuille de papier froissée, ombres douces",
+  "audioAlt": [
+   "paper crumple",
+   "crumpling paper",
+   "paper"
+  ]
+ },
+ {
+  "id": "crayon-sur-papier",
+  "title": "La création",
+  "source": "Un crayon sur du papier",
+  "cat": "gestes-ordinaires",
+  "audio": "pencil writing paper",
+  "photo": "pencil paper drawing",
+  "options": [
+   "Un crayon sur du papier",
+   "Une brosse sur une toile",
+   "Une craie sur un tableau",
+   "Un stylo qui gratte"
+  ],
+  "correct": 0,
+  "poetic": "Le crayon avance avant de savoir ce qu'il dessine.",
+  "theme": "La création",
+  "question": "Qu'aimerais-tu faire exister ?",
+  "words": [
+   "création",
+   "geste",
+   "hésitation"
+  ],
+  "invitation": "Aujourd'hui, écris trois lignes sans les relire.",
+  "color": "#BF8978",
+  "zone": "aile-droite-basse",
+  "alt": "Un crayon posé sur une feuille, tracé en cours",
+  "audioAlt": [
+   "writing paper",
+   "pencil writing",
+   "pencil",
+   "writing pen paper"
+  ],
+  "photoAlt": [
+   "pencil",
+   "pencil drawing",
+   "drawing"
+  ]
+ },
+ {
+  "id": "friture-du-soir",
+  "title": "La friture du soir",
+  "source": "Une friture dans la poêle",
+  "cat": "musiques-de-la-maison",
+  "audio": "frying fries oil",
+  "audioAlt": [
+   "frying",
+   "friture"
+  ],
+  "photo": "frying pan",
+  "photoAlt": [
+   "frying pan oil",
+   "pan"
+  ],
+  "options": [
+   "Une friture dans la poêle",
+   "De l'eau qui bout",
+   "Un grésillement de radio",
+   "Du papier de soie"
+  ],
+  "correct": 0,
+  "poetic": "Ce qui nourrit fait toujours un peu de bruit.",
+  "theme": "Les petits riens",
+  "question": "Quel geste ordinaire mérite ton attention ?",
+  "words": [
+   "crépitement",
+   "chaleur",
+   "quotidien"
+  ],
+  "invitation": "Aujourd'hui, écoute ce qui grésille dans ta cuisine.",
+  "color": "#D4A45F",
+  "zone": "corps",
+  "alt": "Une poêle qui chauffe, huile et fumée légère"
+ },
+ {
+  "id": "monnaie-dans-une-poche",
+  "title": "La monnaie",
+  "source": "De la monnaie dans une poche",
+  "cat": "gestes-ordinaires",
+  "audio": "bag of coins",
+  "audioAlt": [
+   "coins",
+   "clinking"
+  ],
+  "photo": "coins",
+  "photoAlt": [
+   "coins pocket",
+   "coin"
+  ],
+  "options": [
+   "De la monnaie dans une poche",
+   "Un trousseau de clés",
+   "Des couverts dans un tiroir",
+   "Des breloques"
+  ],
+  "correct": 0,
+  "poetic": "Ce qui tinte annonce parfois un choix.",
+  "theme": "Les possibles",
+  "question": "Quelle porte aimerais-tu ouvrir ?",
+  "words": [
+   "possibles",
+   "hasard",
+   "choix"
+  ],
+  "invitation": "Aujourd'hui, écoute la monnaie au fond de ta poche.",
+  "color": "#9BB8C5",
+  "zone": "antennes",
+  "alt": "Des pièces de monnaie éparpillées sur une table"
+ },
+ {
+  "id": "ailes-dans-le-feuillage",
+  "title": "La liberté",
+  "source": "Des ailes dans le feuillage",
+  "cat": "murmures-du-vivant",
+  "audio": "birds singing garden",
+  "photo": "bird flying sky",
+  "options": [
+   "Des ailes dans le feuillage",
+   "Des pages d'un livre",
+   "Du tissu secoué",
+   "Un éventail"
+  ],
+  "correct": 0,
+  "poetic": "L'air garde la trace des passages.",
+  "theme": "La liberté",
+  "question": "De quel espace aurais-tu besoin ?",
+  "words": [
+   "liberté",
+   "envol",
+   "souffle"
+  ],
+  "invitation": "Aujourd'hui, écoute un mouvement d'air.",
+  "color": "#8FA78D",
+  "zone": "halo",
+  "alt": "Un oiseau en vol, ailes déployées",
+  "audioAlt": [
+   "birds garden",
+   "bird"
+  ],
+  "photoAlt": [
+   "bird flight",
+   "flying bird"
+  ]
+ },
+ {
+  "id": "cafetiere-qui-s-egoutte",
+  "title": "La patience",
+  "source": "Une cafetière qui s'égoutte",
+  "cat": "musiques-de-la-maison",
+  "audio": "drip coffee maker dripping",
+  "photo": "water drop",
+  "options": [
+   "Une cafetière qui s'égoutte",
+   "Une horloge",
+   "Un bouchon qui saute",
+   "Un clapotis"
+  ],
+  "correct": 0,
+  "poetic": "Une goutte met le temps qu'il faut, jamais plus.",
+  "theme": "La patience",
+  "question": "Qu'est-ce qui mérite que tu lui laisses du temps ?",
+  "words": [
+   "patience",
+   "chute",
+   "précision"
+  ],
+  "invitation": "Aujourd'hui, attends qu'une goutte tombe, sans compter.",
+  "color": "#9BB8C5",
+  "zone": "aile-gauche-haute",
+  "alt": "Une goutte d'eau suspendue, prête à tomber",
+  "audioAlt": [
+   "drip",
+   "dripping"
+  ],
+  "photoAlt": [
+   "dripping water",
+   "drop"
+  ]
+ },
+ {
+  "id": "bois-qui-craque",
+  "title": "La fragilité",
+  "source": "Du bois qui craque",
+  "cat": "matieres-qui-parlent",
+  "audio": "wood creak",
+  "photo": "old wooden floor",
+  "options": [
+   "Du bois qui craque",
+   "Un parquet qui joue",
+   "Une poutre qui travaille",
+   "Des chaises remuées"
+  ],
+  "correct": 0,
+  "poetic": "Le bois travaille encore des années après l'arbre.",
+  "theme": "La fragilité",
+  "question": "Quelle fragilité pourrais-tu accueillir autrement ?",
+  "words": [
+   "fragilité",
+   "mémoire",
+   "matière"
+  ],
+  "invitation": "Aujourd'hui, écoute une maison qui se tasse.",
+  "color": "#BF8978",
+  "zone": "aile-droite-haute",
+  "alt": "Un plancher de bois ancien, lames patinées",
+  "audioAlt": [
+   "wood creaking",
+   "creaking wood",
+   "floor creak",
+   "creaking"
+  ],
+  "photoAlt": [
+   "wooden floor",
+   "wood planks",
+   "old floor"
+  ]
+ },
+ {
+  "id": "porte-qui-se-referme",
+  "title": "La présence",
+  "source": "Une porte qui se referme",
+  "cat": "gestes-ordinaires",
+  "audio": "door closing",
+  "audioAlt": [
+   "door close",
+   "door"
+  ],
+  "photo": "door closed",
+  "photoAlt": [
+   "door",
+   "wooden door"
+  ],
+  "options": [
+   "Une porte qui se referme",
+   "Un tiroir poussé",
+   "Un loquet",
+   "Une fenêtre tirée"
+  ],
+  "correct": 0,
+  "poetic": "Ce qui se ferme doucement laisse encore une place.",
+  "theme": "La présence",
+  "question": "Que remarques-tu lorsque tu ralentis ?",
+  "words": [
+   "présence",
+   "seuil",
+   "silence"
+  ],
+  "invitation": "Aujourd'hui, écoute une porte se refermer.",
+  "color": "#9BB8C5",
+  "zone": "aile-gauche-basse",
+  "alt": "Une porte close, poignée de bois usée"
+ },
+ {
+  "id": "orage-lointain",
+  "title": "Le renouvellement",
+  "source": "Un orage lointain",
+  "cat": "petites-meteorologies",
+  "audio": "Light Rain Distant Thunder",
+  "photo": "storm clouds",
+  "options": [
+   "Un orage lointain",
+   "Le vent dans les pins",
+   "Une rivière",
+   "Une douche"
+  ],
+  "correct": 0,
+  "poetic": "La mer recommence sans jamais se répéter.",
+  "theme": "Le renouvellement",
+  "question": "Qu'aimerais-tu accueillir à nouveau ?",
+  "words": [
+   "renouvellement",
+   "retour",
+   "souffle"
+  ],
+  "invitation": "Aujourd'hui, respire au rythme d'un va-et-vient.",
+  "color": "#8FA78D",
+  "zone": "aile-droite-basse",
+  "alt": "L'écume d'une vague qui se retire sur le sable",
+  "audioAlt": [
+   "distant thunder",
+   "thunder"
+  ],
+  "photoAlt": [
+   "thunderstorm",
+   "storm clouds"
+  ]
+ }
+]

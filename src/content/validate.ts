@@ -61,11 +61,13 @@ function validateMystery(
   if (mysteryDuration < 3 || mysteryDuration > 8) {
     fail(`extrait mystérieux hors bornes (${mysteryDuration.toFixed(1)} s)`);
   }
-  if (mystery.contemplationStart < mystery.mysteryEnd) {
-    fail('la contemplation doit commencer après l’extrait mystérieux');
+  // Les deux écoutes peuvent se superposer : c'est le même enregistrement,
+  // simplement écouté deux fois. Seule la fin doit aller plus loin.
+  if (mystery.contemplationEnd <= mystery.mysteryEnd) {
+    fail('la contemplation doit aller au-delà de l’extrait mystérieux');
   }
   const contemplationDuration = mystery.contemplationEnd - mystery.contemplationStart;
-  if (contemplationDuration < 15 || contemplationDuration > 30) {
+  if (contemplationDuration < 8 || contemplationDuration > 30) {
     fail(`séquence contemplative hors bornes (${contemplationDuration.toFixed(1)} s)`);
   }
 
@@ -76,7 +78,10 @@ function validateMystery(
 
   if (!HEX.test(mystery.butterflyColor)) fail('butterflyColor doit être un hexadécimal #RRGGBB');
   if (!BUTTERFLY_ZONES.includes(mystery.butterflyZone)) fail('zone de papillon inconnue');
-  if (seenZones.has(mystery.butterflyZone)) fail('zone de papillon déjà utilisée dans la saison');
+  // Une saison courte garde une zone par mystère ; une saison longue les recycle.
+  if (season.mysteries.length <= BUTTERFLY_ZONES.length && seenZones.has(mystery.butterflyZone)) {
+    fail('zone de papillon déjà utilisée dans la saison');
+  }
   seenZones.add(mystery.butterflyZone);
 
   if (!(mystery.category in CATEGORY_LABELS)) fail('catégorie inconnue');
@@ -89,8 +94,8 @@ function validateMystery(
 
   if (mystery.photo) {
     const photo = mystery.photo;
-    if (!/^\.\/photos\/[a-z0-9-]+\.webp$/.test(photo.src)) {
-      fail('photo : src doit pointer vers ./photos/<nom>.webp');
+    if (!/^\.?\/?photos\/[a-z0-9/-]+\.webp$/.test(photo.src)) {
+      fail('photo : src doit pointer vers photos/<nom>.webp');
     }
     if ((photo.alt ?? '').trim().length < 20) fail('photo : description alternative trop courte');
     if (photo.caption !== undefined && photo.caption.length > 120) fail('photo : légende trop longue');

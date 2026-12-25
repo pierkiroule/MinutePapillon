@@ -1,0 +1,1178 @@
+[
+  {
+    "id": "tic-tac-horloge",
+    "status": "valide",
+    "audio": {
+      "file": "File:Tick2.ogg",
+      "author": "Marble Toast",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Tick2.ogg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Tick2.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "application/ogg",
+      "verifiedAt": "2026-12-24",
+      "bytes": 193140,
+      "duration": 12,
+      "lufs": -19.6,
+      "truePeak": 0.7,
+      "start": 24.36
+    },
+    "photo": {
+      "file": "File:Pendulum clock MET 36167.jpg",
+      "author": "Creator:Schöner",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Pendulum_clock_MET_36167.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Pendulum_clock_MET_36167.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "image/jpeg",
+      "verifiedAt": "2026-12-24",
+      "bytes": 59140,
+      "quality": 82
+    },
+    "sonicWorld": [
+      "Le son avance par événements séparés, environ 1.3 par seconde.",
+      "Entre deux événements, le niveau descend de 20 décibels : les silences sont réels.",
+      "Chaque attaque est nette, et sa fin plus courte encore que son début.",
+      "L'essentiel de l'énergie se situe dans le grave.",
+      "La fin ne s'annonce pas : le son s'arrête au milieu de lui-même."
+    ],
+    "seconds": 6,
+    "descriptors": {
+      "perSecond": 1.33,
+      "rangeDb": 20,
+      "zcrHz": 752,
+      "family": "impacts"
+    }
+  },
+  {
+    "id": "porte-qui-s-ouvre",
+    "status": "valide",
+    "audio": {
+      "file": "File:Rusty metal door clasp 02.ogg",
+      "author": "stephan",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Rusty_metal_door_clasp_02.ogg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Rusty_metal_door_clasp_02.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "application/ogg",
+      "verifiedAt": "2026-12-24",
+      "bytes": 193140,
+      "duration": 12,
+      "lufs": -18.5,
+      "truePeak": -1.3,
+      "start": 12.08
+    },
+    "photo": {
+      "file": "File:Wooden door lion heads Vienna variant.jpg",
+      "author": "Jebulon",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Wooden_door_lion_heads_Vienna_variant.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Wooden_door_lion_heads_Vienna_variant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "image/jpeg",
+      "verifiedAt": "2026-12-24",
+      "bytes": 102660,
+      "quality": 82
+    },
+    "sonicWorld": [
+      "Le son tient en un seul bloc, sans rupture, du début à la fin.",
+      "Son niveau se déplace lentement, de 32 décibels au plus entre les creux et les pleins.",
+      "Aucun événement ne se détache vraiment : tout se fond dans la même matière.",
+      "L'énergie occupe surtout le médium, sans hauteur identifiable.",
+      "Rien ne se répète à l'identique : chaque seconde reprend la précédente sans la copier."
+    ],
+    "seconds": 8.5,
+    "descriptors": {
+      "perSecond": 0.83,
+      "rangeDb": 32,
+      "zcrHz": 927,
+      "family": "continu"
+    }
+  },
+  {
+    "id": "pluie-sur-une-vitre",
+    "status": "valide",
+    "audio": {
+      "file": "File:Rain against the window.ogg",
+      "author": "cori",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Rain_against_the_window.ogg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Rain_against_the_window.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "application/ogg",
+      "verifiedAt": "2026-12-25",
+      "bytes": 193140,
+      "duration": 12,
+      "lufs": -18.4,
+      "truePeak": -2.4,
+      "start": 16.7
+    },
+    "photo": {
+      "file": "File:Summer rain on window pane. - Flickr - Charos Pix.jpg",
+      "author": "Charos Pix",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Summer_rain_on_window_pane._-_Flickr_-_Charos_Pix.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Summer_rain_on_window_pane._-_Flickr_-_Charos_Pix.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "image/jpeg",
+      "verifiedAt": "2026-12-25",
+      "bytes": 97886,
+      "quality": 72
+    },
+    "sonicWorld": [
+      "Le son tient en un seul bloc, sans rupture, du début à la fin.",
+      "Son niveau se déplace lentement, de 8 décibels au plus entre les creux et les pleins.",
+      "Aucun événement ne se détache vraiment : tout se fond dans la même matière.",
+      "L'énergie occupe surtout le grave, sans hauteur identifiable.",
+      "La fin ne s'annonce pas : le son s'arrête au milieu de lui-même."
+    ],
+    "seconds": 8.3,
+    "descriptors": {
+      "perSecond": 0.58,
+      "rangeDb": 8,
+      "zcrHz": 611,
+      "family": "continu"
+    }
+  },
+  {
+    "id": "feu-crepitant",
+    "status": "valide",
+    "audio": {
+      "file": "File:Fire Crackle.wav",
+      "author": "Dma62",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Fire_Crackle.wav",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Fire_Crackle.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "audio/wav",
+      "verifiedAt": "2026-12-24",
+      "bytes": 193140,
+      "duration": 12,
+      "lufs": -18.8,
+      "truePeak": -1.3,
+      "start": 18.56
+    },
+    "photo": {
+      "file": "File:Design for a Fireplace with Frontal and Profile Views MET 62.635.202.jpg",
+      "author": "James Stuart",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Design_for_a_Fireplace_with_Frontal_and_Profile_Views_MET_62.635.202.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Design_for_a_Fireplace_with_Frontal_and_Profile_Views_MET_62.635.202.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "image/jpeg",
+      "verifiedAt": "2026-12-24",
+      "bytes": 53770,
+      "quality": 82
+    },
+    "sonicWorld": [
+      "Le son avance par événements séparés, environ 2.9 par seconde.",
+      "Entre deux événements, le niveau descend de 12 décibels : les silences sont réels.",
+      "Chaque attaque est nette, et sa fin plus courte encore que son début.",
+      "L'essentiel de l'énergie se situe dans le grave.",
+      "On entend la pièce autour du son, plus sourde que lui."
+    ],
+    "seconds": 24.4,
+    "descriptors": {
+      "perSecond": 2.92,
+      "rangeDb": 12,
+      "zcrHz": 263,
+      "family": "impacts"
+    }
+  },
+  {
+    "id": "ronronnement",
+    "status": "valide",
+    "audio": {
+      "file": "File:Schnurren einer Hauskatze (schnell).ogg",
+      "author": "User:Mattes",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Schnurren_einer_Hauskatze_(schnell).ogg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Schnurren_einer_Hauskatze_%28schnell%29.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "application/ogg",
+      "verifiedAt": "2026-12-25",
+      "bytes": 193140,
+      "duration": 12,
+      "lufs": -18.8,
+      "truePeak": -1.4,
+      "start": 4.7
+    },
+    "photo": {
+      "file": "File:Orange tabby persian cat sleeping on a couch.png",
+      "author": "TheOmniCommie",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Orange_tabby_persian_cat_sleeping_on_a_couch.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Orange_tabby_persian_cat_sleeping_on_a_couch.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "image/png",
+      "verifiedAt": "2026-12-25",
+      "bytes": 90028,
+      "quality": 72
+    },
+    "sonicWorld": [
+      "Les événements se suivent sans interruption, environ 4.2 par seconde.",
+      "Chaque attaque est brève : le son se referme aussitôt qu'il a commencé.",
+      "L'énergie se tient dans le grave, sans jamais se poser sur une hauteur stable.",
+      "Le niveau ne varie que de 20 décibels entre les passages forts et les passages faibles.",
+      "Aucune périodicité nette : on ne peut pas anticiper ce qui vient."
+    ],
+    "seconds": 70,
+    "descriptors": {
+      "perSecond": 4.17,
+      "rangeDb": 20,
+      "zcrHz": 898,
+      "family": "dense"
+    }
+  },
+  {
+    "id": "carillon-eolien",
+    "status": "valide",
+    "audio": {
+      "file": "File:Windglockenspiel.Koshi.ogg",
+      "author": "Membeth .",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Windglockenspiel.Koshi.ogg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Windglockenspiel.Koshi.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "application/ogg",
+      "verifiedAt": "2026-12-25",
+      "bytes": 193140,
+      "duration": 12,
+      "lufs": -20.5,
+      "truePeak": -4.4,
+      "start": 0.46
+    },
+    "photo": {
+      "file": "File:Wind chimes spell \"I love you” (Unsplash).jpg",
+      "author": "Suresh Kumar sureshsnaps",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Wind_chimes_spell_%22I_love_you%E2%80%9D_(Unsplash).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Wind_chimes_spell_%22I_love_you%E2%80%9D_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "image/jpeg",
+      "verifiedAt": "2026-12-25",
+      "bytes": 42400,
+      "quality": 86
+    },
+    "sonicWorld": [
+      "Le son tient en un seul bloc, sans rupture, du début à la fin.",
+      "Son niveau se déplace lentement, de 7 décibels au plus entre les creux et les pleins.",
+      "Aucun événement ne se détache vraiment : tout se fond dans la même matière.",
+      "L'énergie occupe surtout le médium, sans hauteur identifiable.",
+      "Aucune périodicité nette : on ne peut pas anticiper ce qui vient."
+    ],
+    "seconds": 48.9,
+    "descriptors": {
+      "perSecond": 1.08,
+      "rangeDb": 7,
+      "zcrHz": 1609,
+      "family": "continu"
+    }
+  },
+  {
+    "id": "pas-dans-le-gravier",
+    "status": "valide",
+    "audio": {
+      "file": "File:Assorted gravel rock and stones.ogg",
+      "author": "stephan",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Assorted_gravel_rock_and_stones.ogg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Assorted_gravel_rock_and_stones.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "application/ogg",
+      "verifiedAt": "2026-12-24",
+      "bytes": 193140,
+      "duration": 12,
+      "lufs": -20.7,
+      "truePeak": -0.9,
+      "start": 16.32
+    },
+    "photo": {
+      "file": "File:Gravel road - Preview (Amal Kumar via Poly Haven).webp",
+      "author": "Amal Kumar ( https://polyhaven.com/all?a=Amal%20Kumar / https://web.archive.org/web/20230902205408/https://polyhaven.com/all?a=Amal%20Kumar ) via Poly Haven",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Gravel_road_-_Preview_(Amal_Kumar_via_Poly_Haven).webp",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Gravel_road_-_Preview_%28Amal_Kumar_via_Poly_Haven%29.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "image/webp",
+      "verifiedAt": "2026-12-24",
+      "bytes": 107296,
+      "quality": 82
+    },
+    "sonicWorld": [
+      "Les événements se suivent sans interruption, environ 4.1 par seconde.",
+      "Chaque attaque est brève : le son se referme aussitôt qu'il a commencé.",
+      "L'énergie se tient dans le grave, sans jamais se poser sur une hauteur stable.",
+      "Le niveau ne varie que de 18 décibels entre les passages forts et les passages faibles.",
+      "La fin ne s'annonce pas : le son s'arrête au milieu de lui-même."
+    ],
+    "seconds": 6.2,
+    "descriptors": {
+      "perSecond": 4.08,
+      "rangeDb": 18,
+      "zcrHz": 361,
+      "family": "dense"
+    }
+  },
+  {
+    "id": "vagues-sur-les-galets",
+    "status": "valide",
+    "audio": {
+      "file": "File:On a pebble beach.ogg",
+      "author": "earthcalling",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:On_a_pebble_beach.ogg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/On_a_pebble_beach.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "application/ogg",
+      "verifiedAt": "2026-12-25",
+      "bytes": 193140,
+      "duration": 12,
+      "lufs": -19.2,
+      "truePeak": -1.4,
+      "start": 15.48
+    },
+    "photo": {
+      "file": "File:Cypress, Pebble Beach, California MET DP114608.jpg",
+      "author": "Creator:Henry Ravell",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Cypress,_Pebble_Beach,_California_MET_DP114608.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Cypress%2C_Pebble_Beach%2C_California_MET_DP114608.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "image/jpeg",
+      "verifiedAt": "2026-12-25",
+      "bytes": 99234,
+      "quality": 78
+    },
+    "sonicWorld": [
+      "Les événements se suivent sans interruption, environ 5.8 par seconde.",
+      "Chaque attaque est brève : le son se referme aussitôt qu'il a commencé.",
+      "L'énergie se tient dans le grave, sans jamais se poser sur une hauteur stable.",
+      "Le niveau ne varie que de 16 décibels entre les passages forts et les passages faibles.",
+      "Rien ne se répète à l'identique : chaque seconde reprend la précédente sans la copier."
+    ],
+    "seconds": 104.3,
+    "descriptors": {
+      "perSecond": 5.75,
+      "rangeDb": 16,
+      "zcrHz": 144,
+      "family": "dense"
+    }
+  },
+  {
+    "id": "page-tournee",
+    "status": "valide",
+    "audio": {
+      "file": "File:Old book.ogg",
+      "author": "cori",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Old_book.ogg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Old_book.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "application/ogg",
+      "verifiedAt": "2026-12-25",
+      "bytes": 193140,
+      "duration": 12,
+      "lufs": -18.1,
+      "truePeak": -1.4,
+      "start": 2.8
+    },
+    "photo": {
+      "file": "File:Grammar- a young woman standing in a decorated interior holding an open book in her left hand and pointing to the alphabet inscribed on its pages with her right hand, from the series 'The liberal arts' (Les arts liberaux) MET DP829050.jpg",
+      "author": "Gilles Rousselet / After Grégoire Huret / Pierre Mariette I",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Grammar-_a_young_woman_standing_in_a_decorated_interior_holding_an_open_book_in_her_left_hand_and_pointing_to_the_alphabet_inscribed_on_its_pages_with_her_right_hand,_from_the_series_%27The_liberal_arts%27_(Les_arts_liberaux)_MET_DP829050.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Grammar-_a_young_woman_standing_in_a_decorated_interior_holding_an_open_book_in_her_left_hand_and_pointing_to_the_alphabet_inscribed_on_its_pages_with_her_right_hand%2C_from_the_series_%27The_liberal_arts%27_%28Les_arts_liberaux%29_MET_DP829050.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "image/jpeg",
+      "verifiedAt": "2026-12-25",
+      "bytes": 60750,
+      "quality": 72
+    },
+    "sonicWorld": [
+      "Les événements se suivent sans interruption, environ 6.7 par seconde.",
+      "Chaque attaque est brève : le son se referme aussitôt qu'il a commencé.",
+      "L'énergie se tient dans le grave, sans jamais se poser sur une hauteur stable.",
+      "Le niveau ne varie que de 33 décibels entre les passages forts et les passages faibles.",
+      "Rien ne se répète à l'identique : chaque seconde reprend la précédente sans la copier."
+    ],
+    "seconds": 18.3,
+    "descriptors": {
+      "perSecond": 6.66,
+      "rangeDb": 33,
+      "zcrHz": 82,
+      "family": "dense"
+    }
+  },
+  {
+    "id": "fruit-croque",
+    "status": "valide",
+    "audio": {
+      "file": "File:Crunching munching grinding.ogg",
+      "author": "stephan",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Crunching_munching_grinding.ogg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Crunching_munching_grinding.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "application/ogg",
+      "verifiedAt": "2026-12-24",
+      "bytes": 193140,
+      "duration": 12,
+      "lufs": -19.7,
+      "truePeak": -1.1,
+      "start": 4.58
+    },
+    "photo": {
+      "file": "File:Studies of the trunk, blossoms and fruit of a wild apple tree (Malus sylvestris) MET DP222156.jpg",
+      "author": "Creator:Ludwig Pfleger",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Studies_of_the_trunk,_blossoms_and_fruit_of_a_wild_apple_tree_(Malus_sylvestris)_MET_DP222156.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Studies_of_the_trunk%2C_blossoms_and_fruit_of_a_wild_apple_tree_%28Malus_sylvestris%29_MET_DP222156.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "image/jpeg",
+      "verifiedAt": "2026-12-24",
+      "bytes": 79900,
+      "quality": 82
+    },
+    "sonicWorld": [
+      "Les événements se suivent sans interruption, environ 6.2 par seconde.",
+      "Chaque attaque est brève : le son se referme aussitôt qu'il a commencé.",
+      "L'énergie se tient dans le grave, sans jamais se poser sur une hauteur stable.",
+      "Le niveau ne varie que de 14 décibels entre les passages forts et les passages faibles.",
+      "La fin ne s'annonce pas : le son s'arrête au milieu de lui-même."
+    ],
+    "seconds": 34.3,
+    "descriptors": {
+      "perSecond": 6.17,
+      "rangeDb": 14,
+      "zcrHz": 330,
+      "family": "dense"
+    }
+  },
+  {
+    "id": "bouilloire",
+    "status": "valide",
+    "audio": {
+      "file": "File:Electric kettle and a gastherme.ogg",
+      "author": "thore",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Electric_kettle_and_a_gastherme.ogg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Electric_kettle_and_a_gastherme.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "application/ogg",
+      "verifiedAt": "2026-12-24",
+      "bytes": 192722,
+      "duration": 12,
+      "lufs": -18.4,
+      "truePeak": -7.5,
+      "start": 69.68
+    },
+    "photo": {
+      "file": "File:Steaming Kettle - Boston, MA.jpg",
+      "author": "Daderot",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Steaming_Kettle_-_Boston,_MA.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Steaming_Kettle_-_Boston%2C_MA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "image/jpeg",
+      "verifiedAt": "2026-12-24",
+      "bytes": 101008,
+      "quality": 82
+    },
+    "sonicWorld": [
+      "Le son avance par événements séparés, environ 2.4 par seconde.",
+      "Entre deux événements, le niveau descend de 3 décibels : les silences sont réels.",
+      "Chaque attaque est nette, et sa fin plus courte encore que son début.",
+      "L'essentiel de l'énergie se situe dans le médium.",
+      "La fin ne s'annonce pas : le son s'arrête au milieu de lui-même."
+    ],
+    "seconds": 63.4,
+    "descriptors": {
+      "perSecond": 2.42,
+      "rangeDb": 3,
+      "zcrHz": 1038,
+      "family": "impacts"
+    }
+  },
+  {
+    "id": "balancoire",
+    "status": "valide",
+    "audio": {
+      "file": "File:209901 foongaz city-playground-boxhagenerplatz-berlin.wav",
+      "author": "foongaz",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:209901_foongaz_city-playground-boxhagenerplatz-berlin.wav",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/209901_foongaz_city-playground-boxhagenerplatz-berlin.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "audio/wav",
+      "verifiedAt": "2026-12-25",
+      "bytes": 193140,
+      "duration": 12,
+      "lufs": -18.4,
+      "truePeak": -2.4,
+      "start": 72.98
+    },
+    "photo": {
+      "file": "File:Swing, The Australian Solder Park Beersheba IMG 0742.JPG",
+      "author": "Eddau",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Swing,_The_Australian_Solder_Park_Beersheba_IMG_0742.JPG",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Swing%2C_The_Australian_Solder_Park_Beersheba_IMG_0742.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "image/jpeg",
+      "verifiedAt": "2026-12-25",
+      "bytes": 80424,
+      "quality": 78
+    },
+    "sonicWorld": [
+      "Le son tient en un seul bloc, sans rupture, du début à la fin.",
+      "Son niveau se déplace lentement, de 4 décibels au plus entre les creux et les pleins.",
+      "Aucun événement ne se détache vraiment : tout se fond dans la même matière.",
+      "L'énergie occupe surtout le grave, sans hauteur identifiable.",
+      "Rien ne se répète à l'identique : chaque seconde reprend la précédente sans la copier."
+    ],
+    "seconds": 34.2,
+    "descriptors": {
+      "perSecond": 0.25,
+      "rangeDb": 4,
+      "zcrHz": 586,
+      "family": "continu"
+    }
+  },
+  {
+    "id": "cloche",
+    "status": "valide",
+    "audio": {
+      "file": "File:Cloche de l'Eglise de Sainte-Marie-des-Batignolles.ogg",
+      "author": "milo",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Cloche_de_l%27Eglise_de_Sainte-Marie-des-Batignolles.ogg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Cloche_de_l%27Eglise_de_Sainte-Marie-des-Batignolles.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "application/ogg",
+      "verifiedAt": "2026-12-24",
+      "bytes": 193140,
+      "duration": 12,
+      "lufs": -18.4,
+      "truePeak": -3.3,
+      "start": 56.9
+    },
+    "photo": {
+      "file": "File:Historic church bell at Gethsemane Church in Pekin, Illinois.jpg",
+      "author": "TGC1611",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Historic_church_bell_at_Gethsemane_Church_in_Pekin,_Illinois.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Historic_church_bell_at_Gethsemane_Church_in_Pekin%2C_Illinois.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "image/jpeg",
+      "verifiedAt": "2026-12-24",
+      "bytes": 63092,
+      "quality": 82
+    },
+    "sonicWorld": [
+      "Le son avance par événements séparés, environ 1.3 par seconde.",
+      "Entre deux événements, le niveau descend de 13 décibels : les silences sont réels.",
+      "Chaque attaque est nette, et sa fin plus courte encore que son début.",
+      "L'essentiel de l'énergie se situe dans le médium.",
+      "La fin ne s'annonce pas : le son s'arrête au milieu de lui-même."
+    ],
+    "seconds": 6.4,
+    "descriptors": {
+      "perSecond": 1.25,
+      "rangeDb": 13,
+      "zcrHz": 984,
+      "family": "impacts"
+    }
+  },
+  {
+    "id": "feuilles-dans-le-vent",
+    "status": "valide",
+    "audio": {
+      "file": "File:Hollister Police Dispatcher Leaves Mic On While Talking About An Officer (May 2017).ogg",
+      "author": "Hollister P.D.",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Hollister_Police_Dispatcher_Leaves_Mic_On_While_Talking_About_An_Officer_(May_2017).ogg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Hollister_Police_Dispatcher_Leaves_Mic_On_While_Talking_About_An_Officer_%28May_2017%29.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "application/ogg",
+      "verifiedAt": "2026-12-25",
+      "bytes": 193140,
+      "duration": 12,
+      "lufs": -18.5,
+      "truePeak": -5.7,
+      "start": 26
+    },
+    "photo": {
+      "file": "File:Bike and leaves colors.jpg",
+      "author": "N1k0mmons",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Bike_and_leaves_colors.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Bike_and_leaves_colors.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "image/jpeg",
+      "verifiedAt": "2026-12-25",
+      "bytes": 116330,
+      "quality": 58
+    },
+    "sonicWorld": [
+      "Le son avance par événements séparés, environ 3.3 par seconde.",
+      "Entre deux événements, le niveau descend de 19 décibels : les silences sont réels.",
+      "Chaque attaque est nette, et sa fin plus courte encore que son début.",
+      "L'essentiel de l'énergie se situe dans le médium.",
+      "Rien ne se répète à l'identique : chaque seconde reprend la précédente sans la copier."
+    ],
+    "seconds": 115,
+    "descriptors": {
+      "perSecond": 3.25,
+      "rangeDb": 19,
+      "zcrHz": 1337,
+      "family": "impacts"
+    },
+    "note": "photo 113 Ko : texture très détaillée, acceptée après contrôle visuel"
+  },
+  {
+    "id": "chant-d-oiseau",
+    "status": "valide",
+    "audio": {
+      "file": "File:XC707075 - European Herring Gull - Larus argentatus.mp3",
+      "author": "Sonothèque ADVL",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:XC707075_-_European_Herring_Gull_-_Larus_argentatus.mp3",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/XC707075_-_European_Herring_Gull_-_Larus_argentatus.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "audio/mpeg",
+      "verifiedAt": "2026-12-25",
+      "bytes": 193140,
+      "duration": 12,
+      "lufs": -18.2,
+      "truePeak": -5.8,
+      "start": 1.08
+    },
+    "photo": {
+      "file": "File:Zealandia Te Māra a Tāne - Zealandia9196.jpg",
+      "author": "lumoplank",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Zealandia_Te_M%C4%81ra_a_T%C4%81ne_-_Zealandia9196.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Zealandia_Te_M%C4%81ra_a_T%C4%81ne_-_Zealandia9196.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "image/jpeg",
+      "verifiedAt": "2026-12-25",
+      "bytes": 54114,
+      "quality": 86
+    },
+    "sonicWorld": [
+      "Le son avance par événements séparés, environ 1.4 par seconde.",
+      "Entre deux événements, le niveau descend de 20 décibels : les silences sont réels.",
+      "Chaque attaque est nette, et sa fin plus courte encore que son début.",
+      "L'essentiel de l'énergie se situe dans le médium.",
+      "La fin ne s'annonce pas : le son s'arrête au milieu de lui-même."
+    ],
+    "seconds": 49,
+    "descriptors": {
+      "perSecond": 1.42,
+      "rangeDb": 20,
+      "zcrHz": 1436,
+      "family": "impacts"
+    }
+  },
+  {
+    "id": "ruisseau",
+    "status": "valide",
+    "audio": {
+      "file": "File:433589 jackthemurray stream-river-water-up-close.wav",
+      "author": "jackthemurray",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:433589_jackthemurray_stream-river-water-up-close.wav",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/433589_jackthemurray_stream-river-water-up-close.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "audio/wav",
+      "verifiedAt": "2026-12-25",
+      "bytes": 193140,
+      "duration": 12,
+      "lufs": -18.8,
+      "truePeak": -1.6,
+      "start": 39.14
+    },
+    "photo": {
+      "file": "File:Forest sunset at Loantaka Reservation.jpg",
+      "author": "Tomwsulcer",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Forest_sunset_at_Loantaka_Reservation.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Forest_sunset_at_Loantaka_Reservation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "image/jpeg",
+      "verifiedAt": "2026-12-25",
+      "bytes": 99692,
+      "quality": 72
+    },
+    "sonicWorld": [
+      "Les événements se suivent sans interruption, environ 4.9 par seconde.",
+      "Chaque attaque est brève : le son se referme aussitôt qu'il a commencé.",
+      "L'énergie se tient dans le grave, sans jamais se poser sur une hauteur stable.",
+      "Le niveau ne varie que de 10 décibels entre les passages forts et les passages faibles.",
+      "Aucune périodicité nette : on ne peut pas anticiper ce qui vient."
+    ],
+    "seconds": 25.2,
+    "descriptors": {
+      "perSecond": 4.92,
+      "rangeDb": 10,
+      "zcrHz": 457,
+      "family": "dense"
+    }
+  },
+  {
+    "id": "papier-froisse",
+    "status": "valide",
+    "audio": {
+      "file": "File:Food wrapper crumpling.ogg",
+      "author": "stilgar",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Food_wrapper_crumpling.ogg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Food_wrapper_crumpling.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "application/ogg",
+      "verifiedAt": "2026-12-24",
+      "bytes": 193140,
+      "duration": 12,
+      "lufs": -18.7,
+      "truePeak": -1.1,
+      "start": 0.34
+    },
+    "photo": {
+      "file": "File:Crumpled tissue paper.jpg",
+      "author": "Uraniumneptuniumplutonium929394",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Crumpled_tissue_paper.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Crumpled_tissue_paper.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "image/jpeg",
+      "verifiedAt": "2026-12-24",
+      "bytes": 43308,
+      "quality": 82
+    },
+    "sonicWorld": [
+      "Le son avance par événements séparés, environ 3.3 par seconde.",
+      "Entre deux événements, le niveau descend de 17 décibels : les silences sont réels.",
+      "Chaque attaque est nette, et sa fin plus courte encore que son début.",
+      "L'essentiel de l'énergie se situe dans le grave.",
+      "Aucune périodicité nette : on ne peut pas anticiper ce qui vient."
+    ],
+    "seconds": 8.2,
+    "descriptors": {
+      "perSecond": 3.25,
+      "rangeDb": 17,
+      "zcrHz": 660,
+      "family": "impacts"
+    }
+  },
+  {
+    "id": "crayon-sur-papier",
+    "status": "valide",
+    "audio": {
+      "file": "File:Pencil scratchings.ogg",
+      "author": "gypsygirl",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Pencil_scratchings.ogg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Pencil_scratchings.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "application/ogg",
+      "verifiedAt": "2026-12-25",
+      "bytes": 193140,
+      "duration": 12,
+      "lufs": -18.9,
+      "truePeak": -1.2,
+      "start": 68.52
+    },
+    "photo": {
+      "file": "File:Pencil at Freedom250 event.jpg",
+      "author": "Nurulshakierah",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Pencil_at_Freedom250_event.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Pencil_at_Freedom250_event.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "image/jpeg",
+      "verifiedAt": "2026-12-25",
+      "bytes": 82498,
+      "quality": 72
+    },
+    "sonicWorld": [
+      "Les événements se suivent sans interruption, environ 4.7 par seconde.",
+      "Chaque attaque est brève : le son se referme aussitôt qu'il a commencé.",
+      "L'énergie se tient dans le grave, sans jamais se poser sur une hauteur stable.",
+      "Le niveau ne varie que de 13 décibels entre les passages forts et les passages faibles.",
+      "Aucune périodicité nette : on ne peut pas anticiper ce qui vient."
+    ],
+    "seconds": 9.6,
+    "descriptors": {
+      "perSecond": 4.67,
+      "rangeDb": 13,
+      "zcrHz": 98,
+      "family": "dense"
+    }
+  },
+  {
+    "id": "friture-du-soir",
+    "status": "valide",
+    "audio": {
+      "file": "File:Frying fries going in and out of oil.ogg",
+      "author": "ezwa",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Frying_fries_going_in_and_out_of_oil.ogg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Frying_fries_going_in_and_out_of_oil.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "application/ogg",
+      "verifiedAt": "2026-12-24",
+      "bytes": 193140,
+      "duration": 12,
+      "lufs": -20.7,
+      "truePeak": -1.1,
+      "start": 2.32
+    },
+    "photo": {
+      "file": "File:Worlds Largest Frying Pan.jpg",
+      "author": "Jeni Kirby",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Worlds_Largest_Frying_Pan.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Worlds_Largest_Frying_Pan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "image/jpeg",
+      "verifiedAt": "2026-12-24",
+      "bytes": 79724,
+      "quality": 82
+    },
+    "sonicWorld": [
+      "Le son avance par événements séparés, environ 1.5 par seconde.",
+      "Entre deux événements, le niveau descend de 11 décibels : les silences sont réels.",
+      "Chaque attaque est nette, et sa fin plus courte encore que son début.",
+      "L'essentiel de l'énergie se situe dans le médium.",
+      "Aucune périodicité nette : on ne peut pas anticiper ce qui vient."
+    ],
+    "seconds": 36.2,
+    "descriptors": {
+      "perSecond": 1.5,
+      "rangeDb": 11,
+      "zcrHz": 1286,
+      "family": "impacts"
+    }
+  },
+  {
+    "id": "monnaie-dans-une-poche",
+    "status": "valide",
+    "audio": {
+      "file": "File:Bag of coins.ogg",
+      "author": "cori",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Bag_of_coins.ogg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Bag_of_coins.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "application/ogg",
+      "verifiedAt": "2026-12-24",
+      "bytes": 193140,
+      "duration": 12,
+      "lufs": -19.7,
+      "truePeak": -0.7,
+      "start": 26.72
+    },
+    "photo": {
+      "file": "File:Coins MET sf25-10-20-365as2.jpg",
+      "author": "Auteur non renseigné sur Commons",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Coins_MET_sf25-10-20-365as2.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Coins_MET_sf25-10-20-365as2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "image/jpeg",
+      "verifiedAt": "2026-12-24",
+      "bytes": 76970,
+      "quality": 82
+    },
+    "sonicWorld": [
+      "Le son tient en un seul bloc, sans rupture, du début à la fin.",
+      "Son niveau se déplace lentement, de 22 décibels au plus entre les creux et les pleins.",
+      "Aucun événement ne se détache vraiment : tout se fond dans la même matière.",
+      "L'énergie occupe surtout le grave, sans hauteur identifiable.",
+      "On entend la pièce autour du son, plus sourde que lui."
+    ],
+    "seconds": 5.9,
+    "descriptors": {
+      "perSecond": 0.67,
+      "rangeDb": 22,
+      "zcrHz": 231,
+      "family": "continu"
+    }
+  },
+  {
+    "id": "ailes-dans-le-feuillage",
+    "status": "valide",
+    "audio": {
+      "file": "File:Birds singing in garden.ogg",
+      "author": "ezwa",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Birds_singing_in_garden.ogg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Birds_singing_in_garden.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "application/ogg",
+      "verifiedAt": "2026-12-25",
+      "bytes": 193140,
+      "duration": 12,
+      "lufs": -18.4,
+      "truePeak": -1.7,
+      "start": 31.28
+    },
+    "photo": {
+      "file": "File:Flock of birds flying in the sky.jpg",
+      "author": "Cristian Butacu",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Flock_of_birds_flying_in_the_sky.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Flock_of_birds_flying_in_the_sky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "image/jpeg",
+      "verifiedAt": "2026-12-25",
+      "bytes": 53550,
+      "quality": 94
+    },
+    "sonicWorld": [
+      "Le son tient en un seul bloc, sans rupture, du début à la fin.",
+      "Son niveau se déplace lentement, de 9 décibels au plus entre les creux et les pleins.",
+      "Aucun événement ne se détache vraiment : tout se fond dans la même matière.",
+      "L'énergie occupe surtout le grave, sans hauteur identifiable.",
+      "La fin ne s'annonce pas : le son s'arrête au milieu de lui-même."
+    ],
+    "seconds": 9.6,
+    "descriptors": {
+      "perSecond": 1.17,
+      "rangeDb": 9,
+      "zcrHz": 701,
+      "family": "continu"
+    }
+  },
+  {
+    "id": "cafetiere-qui-s-egoutte",
+    "status": "valide",
+    "audio": {
+      "file": "File:Drip coffee maker dripping.ogg",
+      "author": "hugh",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Drip_coffee_maker_dripping.ogg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Drip_coffee_maker_dripping.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "application/ogg",
+      "verifiedAt": "2026-12-25",
+      "bytes": 193140,
+      "duration": 12,
+      "lufs": -19.1,
+      "truePeak": -1.5,
+      "start": 40.18
+    },
+    "photo": {
+      "file": "File:Water drop image.jpg",
+      "author": "M.IQFANI",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Water_drop_image.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Water_drop_image.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "image/jpeg",
+      "verifiedAt": "2026-12-25",
+      "bytes": 75460,
+      "quality": 78
+    },
+    "sonicWorld": [
+      "Les événements se suivent sans interruption, environ 8.9 par seconde.",
+      "Chaque attaque est brève : le son se referme aussitôt qu'il a commencé.",
+      "L'énergie se tient dans le grave, sans jamais se poser sur une hauteur stable.",
+      "Le niveau ne varie que de 25 décibels entre les passages forts et les passages faibles.",
+      "La fin ne s'annonce pas : le son s'arrête au milieu de lui-même."
+    ],
+    "seconds": 5.8,
+    "descriptors": {
+      "perSecond": 8.92,
+      "rangeDb": 25,
+      "zcrHz": 637,
+      "family": "dense"
+    }
+  },
+  {
+    "id": "bois-qui-craque",
+    "status": "valide",
+    "audio": {
+      "file": "File:Assorted creaking noises of office chair.ogg",
+      "author": "stephan",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Assorted_creaking_noises_of_office_chair.ogg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Assorted_creaking_noises_of_office_chair.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "application/ogg",
+      "verifiedAt": "2026-12-25",
+      "bytes": 193140,
+      "duration": 12,
+      "lufs": -20.2,
+      "truePeak": -0.9,
+      "start": 0.4
+    },
+    "photo": {
+      "file": "File:Old wooden floor 01 ao 8k (PNG).png",
+      "author": "Rico Cilliers (Processing) Charlotte Baglioni (Scanning) Dimitrios Savva Jenelle van Heerden (Scanning) Amal Kumar Rob Tuytel Dario Barresi (Processing)",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Old_wooden_floor_01_ao_8k_(PNG).png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Old_wooden_floor_01_ao_8k_%28PNG%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "image/png",
+      "verifiedAt": "2026-12-25",
+      "bytes": 104428,
+      "quality": 50
+    },
+    "sonicWorld": [
+      "Les événements se suivent sans interruption, environ 3.7 par seconde.",
+      "Chaque attaque est brève : le son se referme aussitôt qu'il a commencé.",
+      "L'énergie se tient dans le grave, sans jamais se poser sur une hauteur stable.",
+      "Le niveau ne varie que de 18 décibels entre les passages forts et les passages faibles.",
+      "On entend la pièce autour du son, plus sourde que lui."
+    ],
+    "seconds": 19.1,
+    "descriptors": {
+      "perSecond": 3.67,
+      "rangeDb": 18,
+      "zcrHz": 223,
+      "family": "dense"
+    }
+  },
+  {
+    "id": "porte-qui-se-referme",
+    "status": "valide",
+    "audio": {
+      "file": "File:Springlocked cellar door.ogg",
+      "author": "stephan",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Springlocked_cellar_door.ogg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Springlocked_cellar_door.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "application/ogg",
+      "verifiedAt": "2026-12-25",
+      "bytes": 193140,
+      "duration": 12,
+      "lufs": -19.3,
+      "truePeak": -0.8,
+      "start": 1.36
+    },
+    "photo": {
+      "file": "File:Closed set of double doors at Chemnitz Main Station.jpg",
+      "author": "Wielandb-paid",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Closed_set_of_double_doors_at_Chemnitz_Main_Station.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Closed_set_of_double_doors_at_Chemnitz_Main_Station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "image/jpeg",
+      "verifiedAt": "2026-12-25",
+      "bytes": 86966,
+      "quality": 74
+    },
+    "sonicWorld": [
+      "Le son avance par événements séparés, environ 1.5 par seconde.",
+      "Entre deux événements, le niveau descend de 25 décibels : les silences sont réels.",
+      "Chaque attaque est nette, et sa fin plus courte encore que son début.",
+      "L'essentiel de l'énergie se situe dans le grave.",
+      "La fin ne s'annonce pas : le son s'arrête au milieu de lui-même."
+    ],
+    "seconds": 16.5,
+    "descriptors": {
+      "perSecond": 1.5,
+      "rangeDb": 25,
+      "zcrHz": 284,
+      "family": "impacts"
+    }
+  },
+  {
+    "id": "orage-lointain",
+    "status": "valide",
+    "audio": {
+      "file": "File:Thunder and rain on a v.ogg",
+      "author": "ezwa",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Thunder_and_rain_on_a_v.ogg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Thunder_and_rain_on_a_v.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "application/ogg",
+      "verifiedAt": "2026-12-25",
+      "bytes": 193140,
+      "duration": 12,
+      "lufs": -19.6,
+      "truePeak": -2.5,
+      "start": 4.42
+    },
+    "photo": {
+      "file": "File:Sunbeam Breaking Through Storm Clouds Over Cityscape.jpg",
+      "author": "Mohammad Anees Qamar",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "Wikimedia Commons",
+      "page": "https://commons.wikimedia.org/wiki/File:Sunbeam_Breaking_Through_Storm_Clouds_Over_Cityscape.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Sunbeam_Breaking_Through_Storm_Clouds_Over_Cityscape.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "mime": "image/jpeg",
+      "verifiedAt": "2026-12-25",
+      "bytes": 81958,
+      "quality": 78
+    },
+    "sonicWorld": [
+      "Le son avance par événements séparés, environ 1.8 par seconde.",
+      "Entre deux événements, le niveau descend de 11 décibels : les silences sont réels.",
+      "Chaque attaque est nette, et sa fin plus courte encore que son début.",
+      "L'essentiel de l'énergie se situe dans le grave.",
+      "Aucune périodicité nette : on ne peut pas anticiper ce qui vient."
+    ],
+    "seconds": 40.7,
+    "descriptors": {
+      "perSecond": 1.75,
+      "rangeDb": 11,
+      "zcrHz": 481,
+      "family": "impacts"
+    }
+  }
+]

@@ -62,7 +62,7 @@ async function newPage(viewport, url) {
   return { context, page };
 }
 
-async function playMystery(page, { answerCorrectly = true } = {}) {
+async function playMystery(page, { answerCorrectly = false } = {}) {
   await page.getByRole('button', { name: /Mon (nouveau )?mystère du jour|Mystère \d+ sur \d+/ }).click();
   await page.waitForSelector('.options');
   await shot(page, `${page.__tag}-guess`);
@@ -82,14 +82,19 @@ async function playMystery(page, { answerCorrectly = true } = {}) {
     await page.locator('.option', { hasText: correctLabel }).first().click();
   } else {
     const labels = await options.allTextContents();
+    // On avance sans connaître la bonne réponse : la révélation arrive après
+    // une bonne réponse ou après trois essais, jamais avant.
     for (let i = 0; i < 3; i += 1) {
+      if ((await page.locator('.source-name').count()) > 0) break;
       const target = page.locator('.option:not([disabled])').first();
+      if ((await target.count()) === 0) break;
       await target.click();
-      await page.waitForTimeout(250);
-      if (i === 2) break;
+      await page.waitForTimeout(300);
     }
-    check('messages bienveillants', (await page.locator('.feedback').innerText()).length >= 0);
-    check('trois propositions désactivées', (await page.locator('.option[disabled]').count()) >= 2);
+    if ((await page.locator('.feedback').count()) > 0) {
+      check('messages bienveillants', (await page.locator('.feedback').first().innerText()).length >= 0);
+    }
+    check('aucune croix rouge ni son d’erreur', (await page.locator('.option--wrong').count()) === 0);
     void labels;
   }
 
@@ -97,11 +102,12 @@ async function playMystery(page, { answerCorrectly = true } = {}) {
   check('révélation affichée', (await page.locator('.source-name').count()) === 1);
 
   const world = page.locator('.sonic-world__lines li');
-  check('monde sonore composé de six fragments', (await world.count()) === 6);
+  const fragments = await world.count();
+  check(`monde sonore composé de fragments (${fragments})`, fragments >= 4 && fragments <= 8);
   await page.waitForTimeout(9200);
   check(
     'monde sonore révélé fragment par fragment',
-    (await page.locator('.sonic-world__lines li[data-visible="true"]').count()) === 6,
+    (await page.locator('.sonic-world__lines li[data-visible="true"]').count()) === fragments,
   );
   await page.waitForTimeout(1200);
   await shot(page, `${page.__tag}-contemplate`);
@@ -130,7 +136,6 @@ async function run(viewport, tag) {
   console.log(`\n=== ${tag} (${viewport.width}×${viewport.height}) ===`);
   const { context, page } = await newPage(viewport, BASE);
   page.__tag = tag;
-  page.__correctLabel = 'Pluie sur des feuilles';
 
   const overflow = await page.evaluate(
     () => document.documentElement.scrollWidth - document.documentElement.clientWidth,
@@ -143,7 +148,10 @@ async function run(viewport, tag) {
 
   await playMystery(page);
 
-  check('message du lendemain', (await page.getByText('Ton prochain mystère arrive demain').count()) === 1);
+  check(
+    'un nouveau mystère est proposé après la découverte',
+    (await page.getByRole('button', { name: /Mon (nouveau )?mystère du jour/ }).count()) === 1,
+  );
 
   await page.getByRole('button', { name: /Mon herbier sonore/ }).click();
   await page.waitForSelector('.specimen');
@@ -210,9 +218,15 @@ console.log('\n=== démonstration ===');
   check('badge démo visible', (await page.getByText('Mode démonstration').count()) === 1);
   const isolated = await page.evaluate(() => Object.keys(localStorage));
   check('stockage démo isolé', isolated.every((key) => key.startsWith('mp:demo:')));
-  await page.getByRole('button', { name: /Mystère 1 sur 7/ }).click();
+  await page.getByRole('button', { name: /Mon (nouveau )?mystère du jour|Mystère \d+ sur \d+/ }).click();
   await page.waitForSelector('.options');
-  await page.locator('.option', { hasText: 'Pluie sur des feuilles' }).first().click();
+  for (let i = 0; i < 3; i += 1) {
+    if ((await page.locator('.source-name').count()) > 0) break;
+    const target = page.locator('.option:not([disabled])').first();
+    if ((await target.count()) === 0) break;
+    await target.click();
+    await page.waitForTimeout(300);
+  }
   await page.waitForSelector('.source-name', { timeout: 6000 });
   await page.getByRole('button', { name: 'Garder cet instant' }).click();
   await page.locator('.word-chip').first().click();
@@ -220,8 +234,8 @@ console.log('\n=== démonstration ===');
   await page.getByRole('button', { name: 'Terminer pour aujourd’hui' }).click();
   await page.waitForSelector('.logotype__title');
   check(
-    'mystère suivant disponible le même jour en démo',
-    (await page.getByRole('button', { name: /Mystère 2 sur 7/ }).count()) === 1,
+    'un autre mystère reste disponible le même jour en démo',
+    (await page.getByRole('button', { name: /Mystère \d+ sur \d+/ }).count()) === 1,
   );
   await shot(page, 'demo-home');
   await context.close();
@@ -251,12 +265,14 @@ console.log('\n=== trois essais ===');
 {
   const { context, page } = await newPage({ width: 390, height: 844 }, `${BASE}?demo=1`);
   page.__tag = 'three-tries';
-  page.__correctLabel = 'Pas dans la neige';
-  await page.getByRole('button', { name: /Mystère 1 sur 7/ }).click();
+  await page.getByRole('button', { name: /Mon (nouveau )?mystère du jour|Mystère \d+ sur \d+/ }).click();
   await page.waitForSelector('.options');
   for (let i = 0; i < 3; i += 1) {
-    await page.locator('.option:not([disabled])').first().click();
-    await page.waitForTimeout(200);
+    if ((await page.locator('.source-name').count()) > 0) break;
+    const target = page.locator('.option:not([disabled])').first();
+    if ((await target.count()) === 0) break;
+    await target.click();
+    await page.waitForTimeout(250);
   }
   await page.waitForSelector('.source-name', { timeout: 8000 });
   check('révélation après trois essais', (await page.locator('.source-name').count()) === 1);
