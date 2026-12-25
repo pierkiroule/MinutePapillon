@@ -18,6 +18,47 @@ Le logotype est **une double lemniscate** : deux infinis croisés, une lemniscat
   <img src="docs/captures/herbarium.webp" width="200" alt="L’herbier sonore — spécimen avec sa signature acoustique" />
 </p>
 
+
+## Les résonances du quotidien (seconde saison)
+
+Vingt-cinq couples **son + photographie**, tous hébergés dans le dépôt, tous sous licence
+CC0 ou domaine public, vérifiés fichier par fichier. Aucun appel réseau n'est nécessaire
+pour jouer : ni API, ni CDN, ni police distante.
+
+Deux parcours partagent la même sonothèque :
+
+- **Le jeu** — deviner la source en trois essais, découvrir, garder un mot dans l'herbier.
+- **La résonance** — écouter sans chercher, voir la photographie, recevoir une question
+  ouverte, garder un mot si on le souhaite (`docs/resonance.md`).
+
+Le mystère du jour est tiré au hasard parmi les sons validés encore inconnus : aucune série
+à préserver, aucune pénalité, aucun échec.
+
+### Le studio
+
+Un lien discret « Studio » ouvre une page locale de contrôle : écouter, lire les licences,
+valider ou écarter un mystère, prévisualiser les deux expériences, exporter le catalogue
+(`docs/studio.md`).
+
+### Chaîne de production des médias
+
+```bash
+node scripts/prospect-media.mjs   # prospection Commons, vérification CC0, téléchargement, optimisation
+node scripts/build-catalog.mjs    # catalogue JSON, CREDITS.md, docs/sonotheque.md
+npm test                          # dont les tests de licences et de poids des médias
+```
+
+Le plan éditorial vit dans `scripts/media-plan.json`, la traçabilité dans
+`scripts/media-manifest.json`, et le résultat publié dans `src/content/resonances.json`.
+Voir `docs/sonotheque.md` pour la liste des fichiers, leurs auteurs et leurs licences.
+
+### Limites assumées
+
+Les photographies illustrent le sujet : elles ne prouvent pas la provenance du son. Chaque
+mystère est donc déclaré `composition-editoriale`, et l'interface ne prétend jamais montrer
+« l'image du son ». Sept sujets prévus n'avaient pas de couple acceptable en CC0 ; ils ont été
+remplacés par des sons équivalents, documentés dans le plan éditorial.
+
 ## Ce que le jeu ne fait pas
 
 Aucun classement, aucun score, aucun chronomètre, aucune série à préserver, aucune pénalité, aucun échec, aucune publicité, aucune mécanique de rappel culpabilisant. Le jeu ne demande ni compte, ni e-mail, ni téléphone.

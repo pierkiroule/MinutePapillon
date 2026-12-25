@@ -1,10 +1,17 @@
+import resonances from './resonances.json';
 import { seasonOne } from './season-one';
 import { validateSeasons } from './validate';
 import type { Mystery, Season } from './types';
 
-export const seasons: Season[] = [seasonOne];
+interface CatalogFile {
+  season: Season;
+}
 
-export const currentSeason: Season = seasons[0];
+export const resonanceSeason: Season = (resonances as unknown as CatalogFile).season;
+
+export const seasons: Season[] = [seasonOne, resonanceSeason];
+
+export const currentSeason: Season = resonanceSeason;
 
 export function getSeason(seasonId: string): Season | undefined {
   return seasons.find((season) => season.id === seasonId);
@@ -21,6 +28,9 @@ export function findMystery(mysteryId: string): Mystery | undefined {
 export function seasonOf(mysteryId: string): Season | undefined {
   return seasons.find((season) => season.mysteries.some((m) => m.id === mysteryId));
 }
+
+/** Tous les mystères jouables, toutes saisons confondues. */
+export const allMysteries: Mystery[] = seasons.flatMap((season) => season.mysteries);
 
 export const contentIssues = validateSeasons(seasons);
 

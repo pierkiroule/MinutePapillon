@@ -6,16 +6,22 @@ import { HerbariumScreen } from './screens/HerbariumScreen';
 import { CreateScreen } from './screens/CreateScreen';
 import { FeedbackScreen } from './screens/FeedbackScreen';
 import { PhotoScreen } from './screens/PhotoScreen';
+import { ResonanceFlow } from './screens/ResonanceFlow';
+import { StudioScreen } from './screens/StudioScreen';
 import { currentSeason, findMystery } from './content/catalog';
+import { drawMystery } from './lib/draw';
+import { recordResonance, sanitizeResonance } from './lib/resonance';
+import type { ResonanceState } from './lib/resonance';
+import { sanitizeStudio } from './lib/studio';
+import type { StudioState } from './lib/studio';
 import { dayKey } from './lib/dates';
 import {
   createProgress,
-  dayStatus,
   recordDiscovery,
   sanitizeProgress,
   wingColoring,
 } from './lib/progress';
-import type { ProgressState } from './lib/progress';
+import type { DayStatus, ProgressState } from './lib/progress';
 import {
   createExperiment,
   noteCreation,
@@ -43,6 +49,8 @@ type Route =
   | { name: 'create' }
   | { name: 'feedback' }
   | { name: 'photo'; mysteryId?: string }
+  | { name: 'resonance'; mystery: Mystery }
+  | { name: 'studio' }
   | { name: 'shared-end' };
 
 const season = currentSeason;
@@ -67,6 +75,14 @@ export function App() {
     }
     return { name: 'home' };
   });
+  const resonanceKey = `${prefix}resonance`;
+  const studioKey = `${prefix}studio`;
+  const [resonance, setResonance] = useState<ResonanceState>(() =>
+    sanitizeResonance(readJson<unknown>(localStore, resonanceKey, null), season),
+  );
+  const [studio, setStudio] = useState<StudioState>(() =>
+    sanitizeStudio(readJson<unknown>(localStore, studioKey, null), season),
+  );
   const [toast, setToast] = useState<string | null>(null);
   const visited = useRef(false);
 
@@ -77,6 +93,14 @@ export function App() {
   useEffect(() => {
     writeJson(localStore, experimentKey, experiment);
   }, [experiment, experimentKey]);
+
+  useEffect(() => {
+    writeJson(localStore, resonanceKey, resonance);
+  }, [resonance, resonanceKey]);
+
+  useEffect(() => {
+    writeJson(localStore, studioKey, studio);
+  }, [studio, studioKey]);
 
   useEffect(() => {
     if (visited.current) return;
@@ -94,7 +118,17 @@ export function App() {
     return () => getAudioEngine().stop();
   }, []);
 
-  const status = dayStatus(progress, season, dayKey(), { allUnlocked: mode.kind === 'demo' });
+  // Tirage au hasard parmi les sons validés encore inconnus, sans répétition.
+  const discoveredIds = progress.discoveries.map((item) => item.mysteryId);
+  const drawKey = `${discoveredIds.length}-${studio.disabled.join(',')}-${mode.kind}`;
+  const drawn = useMemo(
+    () => drawMystery(season, discoveredIds, { disabled: studio.disabled }),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [drawKey, season],
+  );
+  const status: DayStatus = drawn
+    ? { kind: 'available', index: progress.discoveries.length, mystery: drawn }
+    : { kind: 'season-complete', index: progress.discoveries.length, mystery: null };
   const coloring = wingColoring(progress, season);
   const lastDiscovery = useMemo(() => {
     const last = progress.discoveries[progress.discoveries.length - 1];
@@ -191,6 +225,11 @@ export function App() {
           onOpenCreate={() => setRoute({ name: 'create' })}
           onOpenPhoto={() => setRoute({ name: 'photo' })}
           onOpenFeedback={() => setRoute({ name: 'feedback' })}
+          onOpenResonance={() => {
+            const next = drawn ?? season.mysteries[0];
+            setRoute({ name: 'resonance', mystery: next });
+          }}
+          onOpenStudio={() => setRoute({ name: 'studio' })}
           onReplayLast={() => {
             if (lastDiscovery) startFlow(lastDiscovery.mystery, 'contemplate');
           }}
@@ -267,6 +306,41 @@ export function App() {
           onProposed={() => {
             setExperiment((value) => notePhotoProposal(value));
             setToast('Proposition gardée sur cet appareil.');
+          }}
+        />
+      ) : null}
+
+      {route.name === 'resonance' ? (
+        <ResonanceFlow
+          key={route.mystery.id}
+          mystery={route.mystery}
+          onExit={() => setRoute({ name: 'home' })}
+          onKeep={(input) => {
+            setResonance((value) =>
+              recordResonance(value, {
+                mysteryId: route.mystery.id,
+                dayKey: dayKey(),
+                createdAt: new Date().toISOString(),
+                word: input.word,
+                thought: input.thought,
+              }),
+            );
+            setToast(input.word || input.thought ? 'Gardé dans ton carnet.' : 'La résonance reste en toi.');
+            setRoute({ name: 'home' });
+          }}
+        />
+      ) : null}
+
+      {route.name === 'studio' ? (
+        <StudioScreen
+          season={season}
+          studio={studio}
+          onUpdate={setStudio}
+          onBack={() => setRoute({ name: 'home' })}
+          onPreview={(mysteryId, mode) => {
+            const mystery = findMystery(mysteryId);
+            if (!mystery) return;
+            setRoute(mode === 'jeu' ? { name: 'play', mystery } : { name: 'resonance', mystery });
           }}
         />
       ) : null}

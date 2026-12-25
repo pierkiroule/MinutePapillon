@@ -16,6 +16,8 @@ interface HomeScreenProps {
   onOpenCreate: () => void;
   onOpenPhoto: () => void;
   onOpenFeedback: () => void;
+  onOpenResonance: () => void;
+  onOpenStudio: () => void;
   onReplayLast: () => void;
   onRestartDemo: () => void;
   onLeaveDemo: () => void;
@@ -34,6 +36,8 @@ export function HomeScreen({
   onOpenCreate,
   onOpenPhoto,
   onOpenFeedback,
+  onOpenResonance,
+  onOpenStudio,
   onReplayLast,
   onRestartDemo,
   onLeaveDemo,
@@ -107,11 +111,17 @@ export function HomeScreen({
             Mon herbier sonore
             {discoveredCount > 0 ? ` · ${discoveredCount} petits riens` : ''}
           </button>
+          <button type="button" className="btn btn--quiet btn--wide" onClick={onOpenResonance}>
+            La résonance du jour
+          </button>
           <button type="button" className="btn btn--quiet btn--wide" onClick={onOpenCreate}>
             Mystifier un proche
           </button>
           <button type="button" className="linkish linkish--quiet" onClick={onOpenPhoto}>
             Proposer une photo
+          </button>
+          <button type="button" className="linkish linkish--quiet" onClick={onOpenStudio}>
+            Studio
           </button>
         </div>
 
