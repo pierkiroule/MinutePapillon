@@ -4,6 +4,8 @@ import { buildShareUrl } from '../lib/share';
 
 interface ProlongStepProps {
   mystery: Mystery;
+  remaining: number;
+  onNextMystery: () => void;
   onInvitationOpened: () => void;
   onShareMystery: () => Promise<'shared' | 'copied' | 'unavailable' | 'cancelled' | 'downloaded'>;
   onCreateMystery: () => void;
@@ -15,6 +17,8 @@ interface ProlongStepProps {
 
 export function ProlongStep({
   mystery,
+  remaining,
+  onNextMystery,
   onInvitationOpened,
   onShareMystery,
   onCreateMystery,
@@ -98,8 +102,17 @@ export function ProlongStep({
         </section>
 
         <div className="actions">
-          <button type="button" className="btn btn--primary btn--wide" onClick={onFinish}>
-            Terminer pour aujourd’hui
+          {remaining > 0 ? (
+            <button type="button" className="btn btn--primary btn--wide" onClick={onNextMystery}>
+              Un autre son au hasard
+            </button>
+          ) : null}
+          <button
+            type="button"
+            className={remaining > 0 ? 'btn btn--quiet btn--wide' : 'btn btn--primary btn--wide'}
+            onClick={onFinish}
+          >
+            Terminer
           </button>
           <button type="button" className="btn btn--quiet btn--wide" onClick={onOpenHerbarium}>
             Voir mon herbier sonore

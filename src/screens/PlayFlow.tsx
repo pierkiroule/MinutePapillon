@@ -19,6 +19,8 @@ export interface DiscoveryInput {
 interface PlayFlowProps {
   mystery: Mystery;
   onDiscovery: (input: DiscoveryInput) => void;
+  remaining: number;
+  onNextMystery: () => void;
   onExit: (to: 'home' | 'herbarium') => void;
   onShareMystery: () => Promise<'shared' | 'copied' | 'unavailable' | 'cancelled' | 'downloaded'>;
   onInvitationOpened: () => void;
@@ -33,6 +35,8 @@ interface PlayFlowProps {
 export function PlayFlow({
   mystery,
   onDiscovery,
+  remaining,
+  onNextMystery,
   onExit,
   onShareMystery,
   onInvitationOpened,
@@ -126,6 +130,8 @@ export function PlayFlow({
       {step === 'prolong' ? (
         <ProlongStep
           mystery={mystery}
+          remaining={remaining}
+          onNextMystery={onNextMystery}
           onInvitationOpened={onInvitationOpened}
           onShareMystery={onShareMystery}
           onCreateMystery={onCreateMystery}

@@ -7,7 +7,7 @@ import { CreateScreen } from './screens/CreateScreen';
 import { FeedbackScreen } from './screens/FeedbackScreen';
 import { StudioScreen } from './screens/StudioScreen';
 import { currentSeason, findMystery } from './content/catalog';
-import { drawMystery } from './lib/draw';
+import { drawMystery, remainingCount } from './lib/draw';
 import { sanitizeStudio } from './lib/studio';
 import type { StudioState } from './lib/studio';
 import { dayKey } from './lib/dates';
@@ -17,7 +17,7 @@ import {
   sanitizeProgress,
   wingColoring,
 } from './lib/progress';
-import type { DayStatus, ProgressState } from './lib/progress';
+import type { ProgressState, SeasonStatus } from './lib/progress';
 import {
   createExperiment,
   noteCreation,
@@ -113,7 +113,8 @@ export function App() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [drawKey, season],
   );
-  const status: DayStatus = drawn
+  const remaining = remainingCount(season, discoveredIds, studio.disabled);
+  const status: SeasonStatus = drawn
     ? { kind: 'available', index: progress.discoveries.length, mystery: drawn }
     : { kind: 'season-complete', index: progress.discoveries.length, mystery: null };
   const coloring = wingColoring(progress, season);
@@ -203,6 +204,7 @@ export function App() {
           status={status}
           coloring={coloring}
           discoveredCount={progress.discoveries.length}
+          remaining={remaining}
           introSeen={progress.introSeen}
           lastDiscovery={lastDiscovery}
           onStart={() => {
@@ -236,6 +238,11 @@ export function App() {
               return;
             }
             setRoute(to === 'home' ? { name: 'home' } : { name: 'herbarium' });
+          }}
+          remaining={remaining}
+          onNextMystery={() => {
+            if (status.kind === 'available') startFlow(status.mystery);
+            else setRoute({ name: 'home' });
           }}
           onShareMystery={() => shareMystery(route.mystery)}
           onInvitationOpened={() => setExperiment((value) => noteInvitation(value))}

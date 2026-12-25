@@ -1,14 +1,15 @@
 import { Logotype } from '../components/Logotype';
-import type { Discovery, DayStatus, WingColoring } from '../lib/progress';
+import type { Discovery, SeasonStatus, WingColoring } from '../lib/progress';
 import type { Mystery, Season } from '../content/types';
 import type { Mode } from '../lib/mode';
 
 interface HomeScreenProps {
   season: Season;
   mode: Mode;
-  status: DayStatus;
+  status: SeasonStatus;
   coloring: WingColoring[];
   discoveredCount: number;
+  remaining: number;
   introSeen: boolean;
   lastDiscovery: { mystery: Mystery; discovery: Discovery } | null;
   onStart: () => void;
@@ -27,6 +28,7 @@ export function HomeScreen({
   status,
   coloring,
   discoveredCount,
+  remaining,
   introSeen,
   lastDiscovery,
   onStart,
@@ -58,7 +60,8 @@ export function HomeScreen({
 
         {!introSeen ? (
           <p className="lead center">
-            Chaque jour, un petit mystère à écouter, à deviner et à savourer.
+            Un son du quotidien à reconnaître, puis trois mondes à traverser. Autant de sons que tu
+            veux, quand tu veux.
           </p>
         ) : null}
 
@@ -70,24 +73,18 @@ export function HomeScreen({
 
         <div className="actions">
           {status.kind === 'available' ? (
-            <button type="button" className="btn btn--primary btn--wide" onClick={onStart}>
-              {isDemo
-                ? `Mystère ${status.mystery.order} sur ${total}`
-                : discoveredCount === 0
-                  ? 'Mon mystère du jour'
-                  : 'Mon nouveau mystère du jour'}
-            </button>
-          ) : null}
-
-          {status.kind === 'tomorrow' ? (
             <>
-              <p className="lead center">
-                Ton prochain mystère arrive demain. Rien ne presse, rien ne se perd.
-              </p>
-              {lastDiscovery ? (
-                <button type="button" className="btn btn--wide" onClick={onReplayLast}>
-                  Réécouter « {lastDiscovery.mystery.title} »
-                </button>
+              <button type="button" className="btn btn--primary btn--wide" onClick={onStart}>
+                {isDemo
+                  ? `Mystère ${status.mystery.order} sur ${total}`
+                  : discoveredCount === 0
+                    ? 'Mon premier son'
+                    : 'Un son au hasard'}
+              </button>
+              {!isDemo && discoveredCount > 0 ? (
+                <p className="tiny center">
+                  {remaining} son{remaining > 1 ? 's' : ''} encore à découvrir sur {total}.
+                </p>
               ) : null}
             </>
           ) : null}
@@ -95,6 +92,9 @@ export function HomeScreen({
           {status.kind === 'season-complete' ? (
             <>
               <p className="poem center">{season.closingSentence}</p>
+              <p className="lead center">
+                Les {total} sons sont dans ton herbier, à réécouter quand tu veux.
+              </p>
               {lastDiscovery ? (
                 <button type="button" className="btn btn--wide" onClick={onReplayLast}>
                   Réécouter « {lastDiscovery.mystery.title} »
@@ -121,7 +121,7 @@ export function HomeScreen({
               Recommencer la démonstration
             </button>
             <button type="button" className="linkish" onClick={onLeaveDemo}>
-              Revenir au jeu quotidien
+              Revenir au jeu
             </button>
           </div>
         ) : null}

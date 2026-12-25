@@ -4,18 +4,20 @@
 
 > Une minute pour jouer. Toute une journée pour s'émerveiller.
 
-Minute papillon est un jeu quotidien d'écoute sensible. On écoute un son du
-quotidien, on le reconnaît, puis on découvre **trois mondes** qu'il relie : une
-histoire, une société, une science, un poème. Chaque réponse ouvre sa source.
+Minute papillon est un jeu d'écoute sensible. On tire **un son au hasard parmi
+vingt-cinq**, on le reconnaît, puis on découvre **trois mondes** qu'il relie :
+une histoire, une société, une science, un poème. Chaque réponse ouvre sa
+source.
 
 Le son n'est plus la devinette : il est la porte. Ce qui se joue, c'est ce que
 le son réveille — un fait, une mémoire, une image du monde.
 
-Aucun classement, aucun score, aucune série à préserver, aucun échec. Une minute
-de jeu, puis le monde réel.
+Aucun classement, aucun score, aucune série à préserver, aucun échec, aucune
+limite quotidienne : autant de sons qu'on veut, quand on veut. Une minute de
+jeu, puis le monde réel.
 
 <p align="center">
-  <img src="docs/captures/home.webp" width="180" alt="Accueil — le logotype et le bouton Mon mystère du jour" />
+  <img src="docs/captures/home.webp" width="180" alt="Accueil — le logotype et le bouton Un son au hasard" />
   <img src="docs/captures/guess.webp" width="180" alt="Deviner — extrait sonore, quatre propositions, trois essais" />
   <img src="docs/captures/reveal.webp" width="180" alt="Révéler — la source, son estampe acoustique, le monde sonore" />
   <img src="docs/captures/monde.webp" width="180" alt="Un des trois mondes — une énigme de résonance documentée" />
@@ -38,7 +40,7 @@ de jeu, puis le monde réel.
 
 ## Le parcours
 
-1. **Le rendez-vous** — l'accueil, le logotype, un bouton : « Mon mystère du jour ».
+1. **Le rendez-vous** — l'accueil, le logotype, un bouton : « Un son au hasard ».
 2. **Deviner** — un extrait de 3 à 8 secondes, quatre propositions plausibles,
    trois essais, des formulations douces, aucun son d'erreur.
 3. **Révéler** — le nom de la source, son titre poétique, l'estampe acoustique,
@@ -48,8 +50,9 @@ de jeu, puis le monde réel.
    non, ouvre immédiatement sa révélation et ses sources. Aucun cumul de points.
 5. **Garder** — un mot emporté, ou aucun ; le mystère rejoint l'herbier et une
    nuance se diffuse dans les ailes du papillon.
-6. **Prolonger** — une invitation à écouter le monde réel, et la possibilité de
-   mystifier un proche.
+6. **Prolonger** — une invitation à écouter le monde réel, la possibilité de
+   mystifier un proche, et « Un autre son au hasard » pour continuer sans
+   attendre demain.
 
 ## La sonothèque
 
@@ -62,7 +65,8 @@ Traitement : fenêtre de 12 s, normalisation EBU R128 à −18 LUFS, crête born
 fondus de 80 ms, MP3 128 kb/s 44,1 kHz stéréo, métadonnées supprimées. Aucune
 réverbération, aucune spatialisation, aucun effet décoratif.
 
-Poids : **4,7 Mo** d'audio et **54 Ko** d'estampes pour la saison jouable.
+Poids : **4,7 Mo** d'audio et **104 Ko** d'estampes, pour l'unique saison du
+catalogue.
 
 ## Stack
 
@@ -77,7 +81,7 @@ traqueur, aucune police distante.
 ```bash
 npm install
 npm run dev      # http://localhost:5173/MinutePapillon/
-npm test         # 107 tests (vitest)
+npm test         # 100 tests (vitest)
 npm run build    # dist/ + service worker versionné
 npm run preview  # sert dist/ sur le chemin de GitHub Pages
 ```
@@ -86,7 +90,7 @@ npm run preview  # sert dist/ sur le chemin de GitHub Pages
 
 | URL | Effet |
 | --- | --- |
-| `/` | le jeu quotidien |
+| `/` | le jeu, au hasard |
 | `/?demo=1` | démonstration : les 25 mystères, progression isolée |
 | `/?mystere=<id>` | un mystère partagé, jouable sans toucher à sa progression |
 | `/?studio=1` | le studio documentaire |
@@ -95,7 +99,7 @@ npm run preview  # sert dist/ sur le chemin de GitHub Pages
 
 ```
 src/
-  content/     types, catalogue JSON généré, validation, saison 1 historique
+  content/     types, catalogue JSON généré, validation
   lib/         audio, progression, herbier, studio, ateliers, quiz, export
   screens/     Home, PlayFlow (Deviner → Révéler → 3 mondes → Garder → Prolonger), Herbier, Studio…
   components/  Papillon SVG audioréactif, boutons, logotype
@@ -141,10 +145,9 @@ GitHub Pages, via `.github/workflows/deploy.yml` : tests, build, publication de
   documentées, pas des faits établis.
 - Aucun test sur appareil physique (iOS Safari, Android Chrome) n'a été mené
   dans cet environnement : seuls Chromium mobile et desktop ont été vérifiés.
-- La saison 1 historique (« Les petits riens », 7 sons de la première version)
-  reste dans le catalogue pour les liens déjà partagés : elle ajoute 2,5 Mo au
-  build. La retirer consiste à supprimer `seasonOne` de `seasons` dans
-  `src/content/catalog.ts` et les fichiers `public/audio/*.mp3`.
+- Le catalogue ne contient qu'une saison, celle des vingt-cinq sons Wikimedia.
+  Les sept sons de la première version ont été retirés du dépôt : leurs anciens
+  liens partagés (`?mystere=<id>`) retombent proprement sur le jeu.
 
 ## Crédits
 

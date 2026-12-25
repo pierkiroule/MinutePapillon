@@ -139,7 +139,7 @@ npm run build
 Une saison est un objet `Season` dans `src/content/catalog.ts` :
 
 ```ts
-export const seasons: Season[] = [seasonOne, resonanceSeason, maNouvelleSaison];
+export const seasons: Season[] = [resonanceSeason, maNouvelleSaison];
 ```
 
 Chaque mystère porte `seasonId`, `order` (1..n, sans trou) et une

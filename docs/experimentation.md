@@ -32,7 +32,7 @@ Ces limites sont affichées dans l’écran « Retour d’expérience » et ne d
 
 ## Déroulé proposé
 
-1. **Jour 0** — envoi du lien, avec la phrase : « Chaque jour, un petit mystère à écouter, à deviner et à savourer. Une minute suffit. »
+1. **Jour 0** — envoi du lien, avec la phrase : « Un son du quotidien à reconnaître, trois mondes à traverser. Une minute suffit, et tu peux en écouter autant que tu veux. »
 2. **Jours 1 à 7** — aucune relance automatique n’existe dans le produit. Une relance humaine unique à J+3 est possible si le protocole le prévoit, sans culpabilisation.
 3. **Jour 7** — proposition de répondre aux trois questions facultatives et d’exporter le bilan JSON.
 4. **Après** — un entretien de 10 minutes par participant, avec trois questions ouvertes : un son remarqué dans la semaine, une envie de transmettre, une attente pour une saison suivante.
@@ -76,7 +76,7 @@ Il ne contient ni mot choisi, ni enregistrement, ni nom.
 - Ne jamais présenter l’expérience comme un soin, une thérapie ou un protocole psychologique.
 - Ne pas collecter de données de santé, même par conversation.
 - Ne pas publier de verbatim sans accord explicite.
-- Rappeler aux participants qu’ils peuvent arrêter à tout moment, et que manquer un jour ne fait rien perdre.
+- Rappeler aux participants qu’ils peuvent arrêter à tout moment : aucun rendez-vous quotidien, aucune attente, rien ne se perd.
 
 ## Grille de lecture simple
 

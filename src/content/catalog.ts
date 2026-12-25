@@ -1,5 +1,4 @@
 import resonances from './resonances.json';
-import { seasonOne } from './season-one';
 import { validateSeasons } from './validate';
 import type { Mystery, Season } from './types';
 
@@ -9,7 +8,7 @@ interface CatalogFile {
 
 export const resonanceSeason: Season = (resonances as unknown as CatalogFile).season;
 
-export const seasons: Season[] = [seasonOne, resonanceSeason];
+export const seasons: Season[] = [resonanceSeason];
 
 export const currentSeason: Season = resonanceSeason;
 

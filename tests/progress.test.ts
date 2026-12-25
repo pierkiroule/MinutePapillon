@@ -1,18 +1,19 @@
 import { describe, expect, it } from 'vitest';
-import { seasonOne } from '../src/content/season-one';
+import { currentSeason } from '../src/content/catalog';
+import { drawMystery, remainingCount } from '../src/lib/draw';
 import {
   createProgress,
-  dayStatus,
   discoveredMysteries,
   isSeasonComplete,
   recordDiscovery,
   sanitizeProgress,
+  seasonStatus,
   wingColoring,
 } from '../src/lib/progress';
 import { dayKey } from '../src/lib/dates';
 import { resolveMode, storagePrefix } from '../src/lib/mode';
 
-const season = seasonOne;
+const season = currentSeason;
 const ids = season.mysteries.map((mystery) => mystery.id);
 
 function discover(state = createProgress(), index = 0, day = '2026-03-01') {
@@ -27,43 +28,34 @@ function discover(state = createProgress(), index = 0, day = '2026-03-01') {
   });
 }
 
-describe('progression quotidienne', () => {
-  it('ouvre le premier mystère dès la première utilisation', () => {
-    const status = dayStatus(createProgress(), season, '2026-03-01');
+function discoverAll() {
+  return ids.reduce((state, _, index) => discover(state, index, `2026-03-01`), createProgress());
+}
+
+describe('progression libre', () => {
+  it('ouvre un son dès la première utilisation', () => {
+    const status = seasonStatus(createProgress(), season);
     expect(status.kind).toBe('available');
-    if (status.kind === 'available') expect(status.mystery.id).toBe(ids[0]);
   });
 
-  it('ne rouvre rien le jour même après une découverte', () => {
-    const state = discover();
-    const status = dayStatus(state, season, '2026-03-01');
-    expect(status.kind).toBe('tomorrow');
-  });
-
-  it('ouvre le mystère suivant le jour calendaire suivant', () => {
-    const state = discover();
-    const status = dayStatus(state, season, '2026-03-02');
+  it('reste disponible le jour même après une découverte', () => {
+    const status = seasonStatus(discover(), season);
     expect(status.kind).toBe('available');
-    if (status.kind === 'available') expect(status.mystery.id).toBe(ids[1]);
   });
 
-  it('ne cumule jamais plusieurs mystères après une absence', () => {
-    const state = discover();
-    const status = dayStatus(state, season, '2026-04-15');
-    expect(status.kind).toBe('available');
-    if (status.kind === 'available') {
-      expect(status.mystery.id).toBe(ids[1]);
-      expect(status.index).toBe(1);
-    }
+  it('ne compte aucune attente, même après plusieurs sons d’affilée', () => {
+    let state = discover();
+    state = discover(state, 1);
+    state = discover(state, 2);
+    expect(seasonStatus(state, season).kind).toBe('available');
+    expect(state.discoveries).toHaveLength(3);
   });
 
-  it('signale la fin de saison après sept découvertes', () => {
-    let state = createProgress();
-    ids.forEach((_, index) => {
-      state = discover(state, index, `2026-03-0${index + 1}`);
-    });
+  it('signale la fin de saison après les vingt-cinq sons', () => {
+    const state = discoverAll();
     expect(isSeasonComplete(state, season)).toBe(true);
-    expect(dayStatus(state, season, '2026-03-20').kind).toBe('season-complete');
+    expect(seasonStatus(state, season).kind).toBe('season-complete');
+    expect(remainingCount(season, state.discoveries.map((d) => d.mysteryId))).toBe(0);
   });
 
   it('ignore une découverte déjà enregistrée', () => {
@@ -84,6 +76,46 @@ describe('progression quotidienne', () => {
       listeningMs: 0,
     });
     expect(state.discoveries).toHaveLength(0);
+  });
+});
+
+describe('tirage au hasard', () => {
+  it('ne propose jamais un son déjà découvert', () => {
+    const state = discover();
+    const discovered = state.discoveries.map((d) => d.mysteryId);
+    for (let i = 0; i < 200; i += 1) {
+      const drawn = drawMystery(season, discovered);
+      expect(drawn).not.toBeNull();
+      expect(discovered).not.toContain(drawn?.id);
+    }
+  });
+
+  it('tire parmi les vingt-cinq sons, sans ordre imposé', () => {
+    const seen = new Set<string>();
+    for (let i = 0; i < 400; i += 1) {
+      const drawn = drawMystery(season, []);
+      if (drawn) seen.add(drawn.id);
+    }
+    expect(seen.size).toBeGreaterThan(20);
+  });
+
+  it('suit la source d’aléa injectée', () => {
+    expect(drawMystery(season, [], { random: () => 0 })?.id).toBe(ids[0]);
+    expect(drawMystery(season, [], { random: () => 0.999999 })?.id).toBe(ids[ids.length - 1]);
+    const middle = drawMystery(season, [], { random: () => 0.5 });
+    expect(middle?.id).toBe(ids[Math.floor(ids.length / 2)]);
+  });
+
+  it('écarte les sons masqués dans le studio', () => {
+    for (let i = 0; i < 100; i += 1) {
+      const drawn = drawMystery(season, [], { disabled: [ids[0], ids[1]] });
+      expect([ids[0], ids[1]]).not.toContain(drawn?.id);
+    }
+    expect(remainingCount(season, [], [ids[0]])).toBe(24);
+  });
+
+  it('renvoie null quand tout a été découvert', () => {
+    expect(drawMystery(season, ids)).toBeNull();
   });
 });
 
@@ -142,8 +174,8 @@ describe('herbier et papillon', () => {
 
   it('colore autant de zones que de mystères découverts', () => {
     let state = discover();
-    state = discover(state, 1, '2026-03-02');
-    state = discover(state, 2, '2026-03-03');
+    state = discover(state, 1);
+    state = discover(state, 2);
     expect(wingColoring(state, season)).toHaveLength(3);
     expect(discoveredMysteries(state, season)).toHaveLength(3);
   });
@@ -171,22 +203,13 @@ describe('isolation des modes', () => {
     expect(storagePrefix({ kind: 'daily' })).toBe('mp:daily:');
   });
 
-  it('débloque tous les mystères en démonstration', () => {
-    const status = dayStatus(createProgress(), season, '2026-03-01', { allUnlocked: true });
-    expect(status.kind).toBe('available');
-    const state = discover();
-    const next = dayStatus(state, season, '2026-03-01', { allUnlocked: true });
-    expect(next.kind).toBe('available');
-    if (next.kind === 'available') expect(next.mystery.id).toBe(ids[1]);
-  });
-
-  it('isole un mystère partagé de la progression quotidienne', () => {
+  it('isole un mystère partagé de la progression', () => {
     const mode = resolveMode(`?mystere=${ids[3]}`);
     expect(mode).toEqual({ kind: 'shared', mysteryId: ids[3] });
     expect(storagePrefix(mode)).toBe('mp:shared:');
   });
 
-  it('revient au jeu quotidien pour un identifiant inconnu', () => {
+  it('revient au jeu pour un identifiant inconnu', () => {
     expect(resolveMode('?mystere=inexistant').kind).toBe('daily');
     expect(resolveMode('').kind).toBe('daily');
     expect(resolveMode('?demo=0').kind).toBe('daily');

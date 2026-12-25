@@ -19,9 +19,8 @@ export interface ProgressState {
   discoveries: Discovery[];
 }
 
-export type DayStatus =
+export type SeasonStatus =
   | { kind: 'available'; index: number; mystery: Mystery }
-  | { kind: 'tomorrow'; index: number; mystery: Mystery | null }
   | { kind: 'season-complete'; index: number; mystery: null };
 
 export function createProgress(): ProgressState {
@@ -94,31 +93,14 @@ export function isSeasonComplete(state: ProgressState, season: Season): boolean 
 }
 
 /**
- * Le premier mystère est disponible immédiatement. Ensuite, un seul mystère
- * s'ouvre par jour calendaire local, et seulement si le précédent est découvert.
- * Une absence ne cumule jamais plusieurs ouvertures.
+ * Un son reste disponible tant qu'il en reste un à découvrir : aucun rendez-vous
+ * quotidien, aucune attente, aucune absence ne ferme quoi que ce soit.
  */
-export function dayStatus(
-  state: ProgressState,
-  season: Season,
-  today: string,
-  options: { allUnlocked?: boolean } = {},
-): DayStatus {
+export function seasonStatus(state: ProgressState, season: Season): SeasonStatus {
   const count = state.discoveries.length;
   const next = season.mysteries[count];
-
-  if (options.allUnlocked) {
-    if (next) return { kind: 'available', index: count, mystery: next };
-    return { kind: 'season-complete', index: count, mystery: null };
-  }
-
-  if (!next) return { kind: 'season-complete', index: count, mystery: null };
-  if (count === 0) return { kind: 'available', index: 0, mystery: next };
-
-  const last = state.lastDiscoveryDayKey;
-  if (!last) return { kind: 'available', index: count, mystery: next };
-  if (today > last) return { kind: 'available', index: count, mystery: next };
-  return { kind: 'tomorrow', index: count, mystery: next };
+  if (next) return { kind: 'available', index: count, mystery: next };
+  return { kind: 'season-complete', index: count, mystery: null };
 }
 
 export interface RecordDiscoveryInput {
