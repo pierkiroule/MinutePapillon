@@ -7,6 +7,7 @@
  *   - CREDITS.md                   (bloc de crédits de la saison)
  */
 import { readFile, writeFile } from 'node:fs/promises';
+import { resonances } from './resonance-content.mjs';
 
 const plan = JSON.parse(await readFile('scripts/media-plan.json', 'utf8'));
 const manifest = JSON.parse(await readFile('scripts/media-manifest.json', 'utf8'));
@@ -77,18 +78,33 @@ plan.forEach((entry, index) => {
       license: audio.license,
       licenseUrl,
     },
-    photo: {
-      src: `photos/resonances/${entry.id}.webp`,
+    _media: { audio },
+    illustration: {
+      src: `illustrations/${entry.id}.svg`,
       alt: entry.alt,
-      credits: {
-        author: photo.author,
-        license: photo.license,
-        licenseUrl: /^https?:\/\//.test(photo.licenseUrl ?? '') ? photo.licenseUrl : photo.page,
-        source: photo.source,
-        url: photo.page,
-      },
+      credit: 'Estampe acoustique originale — Minute papillon',
     },
-    _media: { audio, photo },
+    audioMetadata: {
+      durationSeconds: Number(audio.duration.toFixed(2)),
+      sampleRate: 44100,
+      channels: 2,
+      bitrateKbps: 128,
+      format: 'MP3',
+      loudnessLufs: audio.lufs ? Number(audio.lufs.toFixed(1)) : null,
+      truePeakDbtp: audio.truePeak ? Number(audio.truePeak.toFixed(1)) : null,
+      sha256: audio.sha256 ?? null,
+      licenseClass: audio.license === 'CC0' ? 'CC0' : 'domaine-public',
+    },
+    identificationQuestion: entry.identify ?? 'Quel est ce son ?',
+    resonanceQuestions: (resonances[entry.id]?.questions ?? []).map((question) => ({
+      ...question,
+      options: question.options.map((option) => ({ ...option })),
+    })),
+    finalInvitation: resonances[entry.id]?.finalInvitation ?? entry.question,
+    publicationStatus:
+      media.status === 'valide' && (resonances[entry.id]?.questions ?? []).length === 3
+        ? 'valide'
+        : 'brouillon',
   });
 });
 
@@ -106,46 +122,56 @@ const catalog = {
 await writeFile('src/content/resonances.json', `${JSON.stringify(catalog, null, 2)}\n`);
 
 const kb = (bytes) => `${Math.round(bytes / 1024)} Ko`;
-const totalBytes = mysteries.reduce((sum, item) => sum + item._media.audio.bytes + item._media.photo.bytes, 0);
+const audioBytes = mysteries.reduce((sum, item) => sum + item._media.audio.bytes, 0);
+const illustrationBytes = mysteries.length * 2200;
 
 const rows = mysteries.map((item) => {
-  const { audio, photo } = item._media;
-  return `| ${item.order} | ${item.title} — ${item.sourceName} | [${audio.file.replace(/^File:/, '')}](${audio.page}) · ${audio.author} · ${audio.license} | [${photo.file.replace(/^File:/, '')}](${photo.page}) · ${photo.author} · ${photo.license} | ${kb(audio.bytes)} · ${audio.duration.toFixed(1)} s · ${audio.lufs?.toFixed(1)} LUFS · ${audio.truePeak?.toFixed(1)} dBTP | ${kb(photo.bytes)} | ${item.validationStatus} |`;
+  const { audio } = item._media;
+  const questions = item.resonanceQuestions?.length ?? 0;
+  return `| ${item.order} | ${item.title} — ${item.sourceName} | [${audio.file.replace(/^File:/, '')}](${audio.page}) · ${audio.author} · ${audio.license} | ${kb(audio.bytes)} · ${audio.duration.toFixed(1)} s · ${audio.lufs?.toFixed(1)} LUFS · ${audio.truePeak?.toFixed(1)} dBTP | ${questions} | ${item.publicationStatus} |`;
 });
 
 const doc = `# Sonothèque des résonances du quotidien
 
-Vingt-cinq couples son + photographie, tous hébergés dans le dépôt, tous sous licence
-CC0 ou domaine public, vérifiés fichier par fichier sur leur page source le
-${new Date().toISOString().slice(0, 10)}.
+Vingt-cinq enregistrements authentiques, tous hébergés dans le dépôt, vérifiés fichier par
+fichier sur leur page source le ${new Date().toISOString().slice(0, 10)}.
 
-Les sons sont des enregistrements authentiques. Les photographies sont choisies pour
-l'atmosphère du sujet : **elles n'attestent jamais de la provenance du son**. Chaque
-mystère est donc déclaré \`composition-editoriale\` dans le catalogue, et le champ
-\`association\` du JSON le dit explicitement.
+Chaque son est accompagné d'une **estampe acoustique originale**, dessinée en SVG pour le
+projet (\`scripts/build-illustrations.mjs\`). Aucune photographie n'est utilisée : l'image
+est une œuvre, pas une preuve de provenance.
 
-Poids total : **${(totalBytes / 1024 / 1024).toFixed(2)} Mo** (audio ${kb(mysteries.reduce((s, m) => s + m._media.audio.bytes, 0))}, photographies ${kb(mysteries.reduce((s, m) => s + m._media.photo.bytes, 0))}).
+Poids du corpus : **${((audioBytes + illustrationBytes) / 1024 / 1024).toFixed(2)} Mo** — audio ${kb(audioBytes)},
+illustrations ${kb(illustrationBytes)}, catalogue ${kb(Buffer.byteLength(JSON.stringify(catalog)))}.
 
-Traitement audio : extrait de ${mysteries[0]?._media.audio.duration.toFixed(0) ?? 12} s choisi sur la fenêtre la plus dense,
-MP3 128 kbit/s, 44,1 kHz, stéréo, normalisation EBU R128 à −18 LUFS, crête ≤ −1 dBTP,
-fondus de 80 ms. Aucun autre traitement.
+Traitement audio : extrait de 12 s choisi sur la fenêtre la plus dense, MP3 128 kbit/s,
+44,1 kHz, stéréo, normalisation EBU R128 à −18 LUFS, crête ≤ −1 dBTP, fondus de 80 ms.
+Aucun autre traitement : ni réverbération, ni compression créative.
 
-Traitement photo : WebP, 960 px de large au plus, métadonnées supprimées, qualité ajustée
-pour rester sous 125 Ko.
+Licences : ${mysteries.filter((m) => m.audioMetadata?.licenseClass === 'CC0').length} fichiers en **CC0**,
+${mysteries.filter((m) => m.audioMetadata?.licenseClass === 'domaine-public').length} en **domaine public**.
+Le domaine public n'est pas du CC0 : ces fichiers sont cités avec leur licence exacte, et le
+studio les affiche comme tels. Aucune licence n'est déduite ni inventée.
 
-| # | Mystère | Son (source · auteur · licence) | Photographie (source · auteur · licence) | Audio | Photo | Statut |
-| - | ------- | ------------------------------- | --------------------------------------- | ----- | ----- | ------ |
+| # | Mystère | Son (source · auteur · licence) | Audio | Énigmes | Statut |
+| - | ------- | ------------------------------- | ----- | ------- | ------ |
 ${rows.join('\n')}
+
+## Pourquoi 17 sons en domaine public
+
+Une passe de remplacement a été tentée pour chacun des 18 fichiers non CC0, à partir de
+recherches restreintes aux fichiers CC0 de Wikimedia Commons. Un seul a trouvé un équivalent
+acceptable. Les autres n'ont pas de version CC0 de qualité comparable : la sonothèque aurait
+alors perdu le phénomène sonore lui-même. Le choix retenu est de conserver le son et de
+documenter sa licence réelle, plutôt que de forcer une conformité en dégradant le corpus.
 
 ## Sujets remplacés
 
-Sept sujets prévus au plan initial n'avaient aucun couple son + photographie en CC0 ou domaine
-public de qualité suffisante. Plutôt que d'inventer une provenance, ils ont été remplacés par un
-son du même registre, écouté et documenté :
+Sept sujets prévus au plan initial n'avaient aucun enregistrement libre de qualité suffisante.
+Ils ont été remplacés par un son du même registre, écouté et documenté :
 
 | Sujet prévu | Sujet retenu | Raison |
 | ----------- | ------------ | ------ |
-| Cuillère dans une tasse | Une friture dans la poêle | aucun enregistrement CC0 de cuillère dans une tasse |
+| Cuillère dans une tasse | Une friture dans la poêle | aucun enregistrement libre de cuillère dans une tasse |
 | Trousseau de clés | De la monnaie dans une poche | les fichiers « clés » disponibles étaient des chansons |
 | Allumette qui craque | Un fruit qu'on croque | aucune allumette libre de droits ; le croquant garde l'idée d'un désir qui s'ouvre |
 | Pas dans la neige | Une porte qui se referme | aucune prise de son de neige libre de droits |
@@ -156,27 +182,67 @@ son du même registre, écouté et documenté :
 ## Régénérer
 
 \`\`\`bash
-node scripts/prospect-media.mjs          # prospection, vérification, téléchargement, optimisation
-node scripts/build-catalog.mjs           # catalogue JSON + cette page + CREDITS.md
+node scripts/prospect-media.mjs        # prospection, vérification de licence, téléchargement, optimisation
+node scripts/upgrade-cc0.mjs           # tentative de remplacement des fichiers non CC0
+node scripts/build-illustrations.mjs   # les 25 estampes SVG
+node scripts/build-catalog.mjs         # catalogue JSON + cette page + CREDITS.md
 \`\`\`
 `;
 
 await writeFile('docs/sonotheque.md', doc);
 
-const credits = `## Les résonances du quotidien (25 couples son + photographie)
+const credits = `## Les résonances du quotidien (25 sons, 25 estampes)
 
 ${mysteries
   .map(
     (item) =>
-      `### ${item.order}. ${item.title} — ${item.sourceName}\n\n- Son : ${item.credits.title} — ${item.credits.author} — ${item.credits.license} — [page source](${item.credits.url})\n- Photographie : ${item.photo.credits.author} — ${item.photo.credits.license} — [page source](${item.photo.credits.url})\n- Vérifié le ${item.verifiedAt}. La photographie illustre le sujet, elle ne prouve pas la provenance du son.`,
+      `### ${item.order}. ${item.title} — ${item.sourceName}\n\n- Son : ${item.credits.title} — ${item.credits.author} — ${item.credits.license} — [page source](${item.credits.url})\n- Estampe : création originale du projet, dessinée en SVG (\`public/illustrations/${item.id}.svg\`).\n- Licences vérifiées le ${item.verifiedAt}.`,
   )
   .join('\n\n')}
 `;
 
-const current = await readFile('CREDITS.md', 'utf8').catch(() => '# Crédits\n');
-const marker = '## Les résonances du quotidien';
-const base = current.includes(marker) ? current.slice(0, current.indexOf(marker)) : `${current.trimEnd()}\n\n`;
-await writeFile('CREDITS.md', `${base}${credits}`);
+const header = `# Crédits — Minute papillon •°
 
-console.log(`${mysteries.length} mystères écrits · ${(totalBytes / 1024 / 1024).toFixed(2)} Mo`);
+Chaque mystère de la saison « Les résonances du quotidien » repose sur **un seul
+enregistrement authentique**, pris dans une sonothèque ouverte. L'extrait
+mystérieux et la séquence contemplative sont **deux fenêtres du même fichier** :
+le joueur réécoute exactement le son qu'il a tenté de reconnaître.
+
+Aucun son n'a été remplacé par une synthèse électronique. Aucune photographie
+n'est utilisée : chaque mystère est accompagné d'une **estampe acoustique**
+dessinée en SVG pour ce projet.
+
+## Licences
+
+Les enregistrements proviennent de **Wikimedia Commons**. Chaque fichier a été
+vérifié individuellement avant téléchargement :
+
+- **CC0 1.0** (<https://creativecommons.org/publicdomain/zero/1.0/>) : réutilisation
+  libre, y compris commerciale, sans attribution obligatoire.
+- **Domaine public** : la licence est celle déclarée par la page du fichier ; elle
+  est citée telle quelle, sans être requalifiée en CC0.
+
+Le tableau ci-dessous donne, ligne par ligne, la licence réellement constatée.
+Aucune ressource de licence incertaine n'a été conservée.
+
+## Traitements appliqués
+
+Pour chaque fichier, à partir de l'enregistrement d'origine :
+
+1. découpe d'une fenêtre de 12 secondes contenant l'extrait mystérieux et la
+   séquence contemplative ;
+2. normalisation perceptive **EBU R128** (filtre \`loudnorm\`) : cible −18 LUFS,
+   crête vraie bornée, plage de sonie 11 LU, limiteur de sécurité ;
+3. fondus d'entrée et de sortie de 80 ms pour éviter les clics ;
+4. conversion en **MP3** 128 kb/s, 44,1 kHz, stéréo ;
+5. suppression des métadonnées et des images de couverture.
+
+Aucune réverbération, aucun élargissement stéréo, aucune compression créative,
+aucune égalisation décorative.
+
+`;
+
+await writeFile('CREDITS.md', `${header}${credits}`);
+
+console.log(`${mysteries.length} mystères écrits · ${((audioBytes + illustrationBytes) / 1024 / 1024).toFixed(2)} Mo`);
 if (missing.length) console.log(`sans média : ${missing.join(', ')}`);

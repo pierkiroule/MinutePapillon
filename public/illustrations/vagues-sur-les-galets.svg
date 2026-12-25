@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="t-vagues-sur-les-galets d-vagues-sur-les-galets">
+  <title id="t-vagues-sur-les-galets">L'apaisement</title>
+  <desc id="d-vagues-sur-les-galets">Les vagues sur des galets — estampe acoustique originale</desc>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+
+    <path d="M32 150 C74 132 168 132 210 152 L210 202 L32 202 Z" fill="#9BB8C5" opacity="0.2"/>
+    <path d="M34 150c26-11 52 9 78-2s52 11 78-2" fill="none" stroke="#303D37" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/><path d="M34 163c26-11 52 9 78-2s52 11 78-2" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/><path d="M34 176c26-11 52 9 78-2s52 11 78-2" fill="none" stroke="#303D37" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.3"/><path d="M34 189c26-11 52 9 78-2s52 11 78-2" fill="none" stroke="#303D37" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.19999999999999996"/>
+      <ellipse cx="70" cy="176" rx="16" ry="10" fill="#C6A98F" opacity="0.4" transform="rotate(-12 70 176)"/>
+      <path d="M57.2 178a16 10 0 0 1 25.6 0" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+      <ellipse cx="110" cy="186" rx="12" ry="8" fill="#C6A98F" opacity="0.4" transform="rotate(8 110 186)"/>
+      <path d="M100.4 187.6a12 8 0 0 1 19.2 0" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+      <ellipse cx="146" cy="174" rx="18" ry="11" fill="#C6A98F" opacity="0.4" transform="rotate(-6 146 174)"/>
+      <path d="M131.6 176.2a18 11 0 0 1 28.8 0" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+      <ellipse cx="178" cy="190" rx="11" ry="7" fill="#C6A98F" opacity="0.4" transform="rotate(14 178 190)"/>
+      <path d="M169.2 191.4a11 7 0 0 1 17.6 0" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+      <ellipse cx="98" cy="166" rx="9" ry="6" fill="#C6A98F" opacity="0.4" transform="rotate(-18 98 166)"/>
+      <path d="M90.8 167.2a9 6 0 0 1 14.4 0" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+    <path d="M52 118c14-8 26 6 40-2s26 6 40-2 26 6 40-2" fill="none" stroke="#303D37" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.22"/>
+    <circle cx="60" cy="132" r="1" fill="#9BB8C5" opacity="0.28"/><circle cx="128" cy="128" r="1.1" fill="#9BB8C5" opacity="0.28"/><circle cx="190" cy="136" r="0.9" fill="#9BB8C5" opacity="0.28"/>
+  </g>
+</svg>

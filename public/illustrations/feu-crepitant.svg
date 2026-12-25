@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="t-feu-crepitant d-feu-crepitant">
+  <title id="t-feu-crepitant">L'élan</title>
+  <desc id="d-feu-crepitant">Un feu qui crépite — estampe acoustique originale</desc>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+
+    <path d="M64 190 C88 176 152 176 176 190 Z" fill="#A9805C" opacity="0.3"/>
+    <path d="M64 190C88 176 152 176 176 190" fill="none" stroke="#303D37" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M74 190L166 190" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+    <path d="M120 96 C138 128 150 148 132 172 C124 184 108 184 102 172 C88 148 104 128 120 96 Z" fill="#D4A45F" opacity="0.3"/>
+    <path d="M118 122 C128 144 132 158 122 170 C114 178 106 174 106 164 C106 150 112 136 118 122 Z" fill="#BF8978" opacity="0.35"/>
+    <path d="M120 96C138 128 150 148 132 172C124 184 108 184 102 172C88 148 104 128 120 96Z" fill="none" stroke="#303D37" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M108 168c8-14 4-28 12-40" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+    <circle cx="92" cy="104" r="1.4" fill="#D4A45F" opacity="0.4"/><circle cx="150" cy="112" r="1.1" fill="#D4A45F" opacity="0.4"/><circle cx="160" cy="140" r="0.9" fill="#D4A45F" opacity="0.4"/><circle cx="78" cy="136" r="1" fill="#D4A45F" opacity="0.4"/><circle cx="128" cy="84" r="1.2" fill="#D4A45F" opacity="0.4"/><circle cx="146" cy="168" r="1" fill="#D4A45F" opacity="0.4"/>
+  </g>
+</svg>

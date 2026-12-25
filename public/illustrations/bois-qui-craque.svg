@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="t-bois-qui-craque d-bois-qui-craque">
+  <title id="t-bois-qui-craque">La fragilité</title>
+  <desc id="d-bois-qui-craque">Du bois qui craque — estampe acoustique originale</desc>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+
+    <path d="M46 128 C46 106 194 106 194 128 C194 152 46 152 46 128 Z" fill="#A9805C" opacity="0.2"/>
+    <path d="M46 128a74 22 0 0 0 148 0" fill="none" stroke="#303D37" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M46 128a74 22 0 0 1 148 0" fill="none" stroke="#303D37" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+    <ellipse cx="120" cy="128" rx="74" ry="22" fill="#A9805C" opacity="0.1"/>
+    <path d="M66 122a10 5 0 0 1 14 0" fill="none" stroke="#303D37" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.2"/><path d="M93 126a12 5 0 0 1 16 0" fill="none" stroke="#303D37" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.2"/><path d="M120 122a14 5 0 0 1 18 0" fill="none" stroke="#303D37" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.2"/><path d="M147 126a16 5 0 0 1 20 0" fill="none" stroke="#303D37" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.2"/><path d="M174 122a18 5 0 0 1 22 0" fill="none" stroke="#303D37" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.2"/>
+    <path d="M92 112c-4 8 2 14-4 22" fill="none" stroke="#303D37" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M92 112l-8-16" fill="none" stroke="#303D37" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+    <path d="M88 134l-10 14" fill="none" stroke="#303D37" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+    <path d="M150 118c4 6 0 12 6 18" fill="none" stroke="#303D37" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+    <path d="M156 136l8 10" fill="none" stroke="#303D37" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+    <path d="M64 120c14-4 26 4 40 0" fill="none" stroke="#303D37" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.25"/>
+    <circle cx="104" cy="118" r="1.1" fill="#A9805C" opacity="0.26"/><circle cx="140" cy="138" r="0.9" fill="#A9805C" opacity="0.26"/><circle cx="76" cy="136" r="0.8" fill="#A9805C" opacity="0.26"/><circle cx="168" cy="124" r="0.7" fill="#A9805C" opacity="0.26"/>
+  </g>
+</svg>

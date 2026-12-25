@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="t-friture-du-soir d-friture-du-soir">
+  <title id="t-friture-du-soir">La friture du soir</title>
+  <desc id="d-friture-du-soir">Une friture dans la poêle — estampe acoustique originale</desc>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+
+    <ellipse cx="120" cy="148" rx="66" ry="26" fill="#303D37" opacity="0.12"/>
+    <path d="M54 148a66 26 0 0 0 132 0" fill="none" stroke="#303D37" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M54 148a66 26 0 0 1 132 0" fill="none" stroke="#303D37" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+    <path d="M54 148L30 132" fill="none" stroke="#303D37" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M186 148L214 132" fill="none" stroke="#303D37" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <circle cx="84" cy="140" r="2.2" fill="#D4A45F" opacity="0.5"/><circle cx="99" cy="134" r="3.2" fill="#D4A45F" opacity="0.5"/><circle cx="114" cy="128" r="2.2" fill="#D4A45F" opacity="0.5"/><circle cx="129" cy="140" r="3.2" fill="#D4A45F" opacity="0.5"/><circle cx="144" cy="134" r="2.2" fill="#D4A45F" opacity="0.5"/><circle cx="159" cy="128" r="3.2" fill="#D4A45F" opacity="0.5"/>
+    <path d="M104 120c-4-14 6-20 2-32" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.28"/><path d="M120 120c-4-14 6-20 2-32" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.22000000000000003"/><path d="M136 120c-4-14 6-20 2-32" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.16000000000000003"/>
+    <circle cx="92" cy="116" r="1.2" fill="#D4A45F" opacity="0.35"/><circle cx="140" cy="112" r="0.9" fill="#D4A45F" opacity="0.35"/><circle cx="160" cy="126" r="1.1" fill="#D4A45F" opacity="0.35"/><circle cx="78" cy="128" r="0.8" fill="#D4A45F" opacity="0.35"/>
+  </g>
+</svg>

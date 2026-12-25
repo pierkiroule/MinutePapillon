@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="t-feuilles-dans-le-vent d-feuilles-dans-le-vent">
+  <title id="t-feuilles-dans-le-vent">La souplesse</title>
+  <desc id="d-feuilles-dans-le-vent">Des feuilles dans le vent — estampe acoustique originale</desc>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+
+    <path d="M40 96c22-14 40 10 62-4s40 10 62-4 26 4 36-2" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.28"/>
+    <path d="M34 140c26-16 46 12 72-4s46 12 72-4 24 6 30 0" fill="none" stroke="#303D37" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.2"/>
+      <ellipse cx="96" cy="92" rx="26" ry="12" fill="#8FA78D" opacity="0.24" transform="rotate(-24 96 92)"/>
+      <path d="M74 92q22-12 44 0q-22 12-44 0" fill="none" stroke="#303D37" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+      <path d="M76 92l40 0" fill="none" stroke="#303D37" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.3"/>
+      <ellipse cx="140" cy="120" rx="26" ry="12" fill="#D4A45F" opacity="0.24" transform="rotate(18 140 120)"/>
+      <path d="M118 120q22-12 44 0q-22 12-44 0" fill="none" stroke="#303D37" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+      <path d="M120 120l40 0" fill="none" stroke="#303D37" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.3"/>
+      <ellipse cx="104" cy="156" rx="26" ry="12" fill="#BF8978" opacity="0.24" transform="rotate(-10 104 156)"/>
+      <path d="M82 156q22-12 44 0q-22 12-44 0" fill="none" stroke="#303D37" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+      <path d="M84 156l40 0" fill="none" stroke="#303D37" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.3"/>
+    <circle cx="70" cy="120" r="1" fill="#8FA78D" opacity="0.26"/><circle cx="176" cy="96" r="1.1" fill="#8FA78D" opacity="0.26"/><circle cx="150" cy="172" r="0.9" fill="#8FA78D" opacity="0.26"/><circle cx="84" cy="178" r="1" fill="#8FA78D" opacity="0.26"/>
+  </g>
+</svg>

@@ -92,7 +92,6 @@ export function FeedbackScreen({
             <li>{plural(experiment.invitationsOpened, 'invitation ouverte', 'invitations ouvertes')}</li>
             <li>{plural(experiment.sharesTriggered, 'partage déclenché', 'partages déclenchés')}</li>
             <li>{plural(experiment.creationsMade, 'création personnelle', 'créations personnelles')}</li>
-            <li>{plural(experiment.photoProposals, 'photo proposée', 'photos proposées')}</li>
           </ul>
           <p className="tiny" style={{ marginTop: '0.6rem' }}>
             Un partage déclenché n’est pas un partage reçu : aucune confirmation distante n’est possible

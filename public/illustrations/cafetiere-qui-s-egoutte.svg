@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="t-cafetiere-qui-s-egoutte d-cafetiere-qui-s-egoutte">
+  <title id="t-cafetiere-qui-s-egoutte">La patience</title>
+  <desc id="d-cafetiere-qui-s-egoutte">Une cafetière qui s'égoutte — estampe acoustique originale</desc>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+
+    <path d="M86 78 C86 70 154 70 154 78 C160 108 156 138 146 150 L94 150 C84 138 80 108 86 78 Z" fill="#303D37" opacity="0.1"/>
+    <path d="M86 78C86 70 154 70 154 78C160 108 156 138 146 150L94 150C84 138 80 108 86 78Z" fill="none" stroke="#303D37" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M86 84L154 84" fill="none" stroke="#303D37" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+    <path d="M94 110 L146 110 L146 146 L94 146 Z" fill="#A9805C" opacity="0.28"/>
+    <path d="M94 110L146 110" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+    <path d="M154 92c12 4 16 16 12 26" fill="none" stroke="#303D37" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M120 150v10" fill="none" stroke="#303D37" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+    <path d="M120 165.28 C122.88 169.76 123.2 173.28 120 175.2 C116.8 173.28 117.12 169.76 120 165.28Z" fill="#A9805C" opacity="0.4"/><path d="M120 177.28 C122.88 181.76 123.2 185.28 120 187.2 C116.8 185.28 117.12 181.76 120 177.28Z" fill="#A9805C" opacity="0.32"/><path d="M120 189.28 C122.88 193.76 123.2 197.28 120 199.2 C116.8 197.28 117.12 193.76 120 189.28Z" fill="#A9805C" opacity="0.24000000000000002"/>
+    <circle cx="104" cy="128" r="1" fill="#A9805C" opacity="0.22"/><circle cx="134" cy="136" r="0.9" fill="#A9805C" opacity="0.22"/>
+  </g>
+</svg>

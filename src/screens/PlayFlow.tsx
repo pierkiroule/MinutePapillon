@@ -1,12 +1,13 @@
 import { useCallback, useRef, useState } from 'react';
 import { GuessStep } from './GuessStep';
-import { ContemplateStep } from './ContemplateStep';
+import { RevealStep } from './RevealStep';
+import { ResonanceQuizStep } from './ResonanceQuizStep';
 import { KeepStep } from './KeepStep';
 import { ProlongStep } from './ProlongStep';
 import { useMysteryPlayer } from '../lib/useMysteryPlayer';
 import type { Mystery } from '../content/types';
 
-export type FlowStep = 'guess' | 'contemplate' | 'keep' | 'prolong';
+export type FlowStep = 'guess' | 'reveal' | 'quiz' | 'keep' | 'prolong';
 
 export interface DiscoveryInput {
   word: string | null;
@@ -22,7 +23,6 @@ interface PlayFlowProps {
   onShareMystery: () => Promise<'shared' | 'copied' | 'unavailable' | 'cancelled' | 'downloaded'>;
   onInvitationOpened: () => void;
   onCreateMystery: () => void;
-  onProposePhoto: () => void;
   onAttempt: () => void;
   onReplay: () => void;
   onListening: (durationMs: number) => void;
@@ -37,7 +37,6 @@ export function PlayFlow({
   onShareMystery,
   onInvitationOpened,
   onCreateMystery,
-  onProposePhoto,
   onAttempt,
   onReplay,
   onListening,
@@ -78,7 +77,7 @@ export function PlayFlow({
   const handleAnswered = ({ attempts: used }: { revealed: boolean; found: boolean; attempts: number }) => {
     setAttempts(used);
     onAttempt();
-    goTo('contemplate');
+    goTo('reveal');
   };
 
   const handleKeep = (word: string | null) => {
@@ -103,14 +102,22 @@ export function PlayFlow({
         />
       ) : null}
 
-      {step === 'contemplate' ? (
-        <ContemplateStep
+      {step === 'reveal' ? (
+        <RevealStep
           mystery={mystery}
           playing={player.playing && player.activeRange === 'contemplation'}
           analyser={player.analyser}
-          onToggle={() => player.toggle('contemplation')}
-          onKeep={() => goTo('keep')}
-          onProposePhoto={onProposePhoto}
+          onContinue={() => goTo(mystery.resonanceQuestions?.length ? 'quiz' : 'keep')}
+        />
+      ) : null}
+
+      {step === 'quiz' ? (
+        <ResonanceQuizStep
+          mystery={mystery}
+          playing={player.playing && player.activeRange === 'contemplation'}
+          analyser={player.analyser}
+          onToggleListen={() => player.toggle('contemplation')}
+          onDone={() => goTo('keep')}
         />
       ) : null}
 

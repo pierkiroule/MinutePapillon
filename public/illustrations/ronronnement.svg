@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="t-ronronnement d-ronronnement">
+  <title id="t-ronronnement">La douceur</title>
+  <desc id="d-ronronnement">Le ronronnement d'un chat — estampe acoustique originale</desc>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+
+    <path d="M74 172 C68 140 88 116 120 116 C152 116 172 140 166 172 C158 188 82 188 74 172 Z" fill="#C6A98F" opacity="0.2"/>
+    <path d="M74 172C68 140 88 116 120 116C152 116 172 140 166 172" fill="none" stroke="#303D37" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M166 172c-8 16-84 16-92 0" fill="none" stroke="#303D37" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M92 122c-4-12 2-20 8-18 4 2 6 8 12 8s8-6 12-8c6-2 12 6 8 18" fill="none" stroke="#303D37" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M104 146c4-3 8-3 12 0" fill="none" stroke="#303D37" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/>
+    <path d="M136 146c4-3 8-3 12 0" fill="none" stroke="#303D37" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/>
+    <path d="M118 158c2 2 4 2 6 0" fill="none" stroke="#303D37" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+    <path d="M96 168c10 4 38 4 48 0" fill="none" stroke="#303D37" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.3"/>
+    <path d="M172 160c12-2 20-10 22-22" fill="none" stroke="#303D37" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+    <ellipse cx="120" cy="190" rx="46" ry="6.44" fill="none" stroke="#D4A45F" stroke-width="0.8" opacity="0.2"/><ellipse cx="120" cy="196" rx="59" ry="8.26" fill="none" stroke="#D4A45F" stroke-width="0.8" opacity="0.15000000000000002"/><ellipse cx="120" cy="202" rx="72" ry="10.08" fill="none" stroke="#D4A45F" stroke-width="0.8" opacity="0.1"/>
+    <circle cx="100" cy="134" r="0.9" fill="#C6A98F" opacity="0.3"/><circle cx="142" cy="136" r="0.8" fill="#C6A98F" opacity="0.3"/>
+  </g>
+</svg>

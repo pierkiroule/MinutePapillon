@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="t-papier-froisse d-papier-froisse">
+  <title id="t-papier-froisse">L'imperfection</title>
+  <desc id="d-papier-froisse">Du papier froissé — estampe acoustique originale</desc>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+
+    <path d="M62 70 L178 62 L186 176 L70 184 Z" fill="#C6A98F" opacity="0.2"/>
+    <path d="M62 70L178 62L186 176L70 184Z" fill="none" stroke="#303D37" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M62 70L118 108L186 176" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+    <path d="M178 62L118 108L70 184" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.3"/>
+    <path d="M96 66L104 122L86 182" fill="none" stroke="#303D37" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.25"/>
+    <path d="M150 66L138 118L166 178" fill="none" stroke="#303D37" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.22"/>
+    <path d="M118 108L150 66" fill="none" stroke="#303D37" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.2"/>
+    <path d="M118 108 L178 62 L186 176 Z" fill="#A9805C" opacity="0.1"/>
+    <circle cx="86" cy="96" r="1.1" fill="#A9805C" opacity="0.22"/><circle cx="150" cy="140" r="1" fill="#A9805C" opacity="0.22"/><circle cx="104" cy="160" r="0.9" fill="#A9805C" opacity="0.22"/>
+  </g>
+</svg>

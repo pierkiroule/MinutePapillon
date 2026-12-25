@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="t-porte-qui-se-referme d-porte-qui-se-referme">
+  <title id="t-porte-qui-se-referme">La présence</title>
+  <desc id="d-porte-qui-se-referme">Une porte qui se referme — estampe acoustique originale</desc>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+
+    <path d="M72 52 L156 44 L156 196 L72 190 Z" fill="#BF8978" opacity="0.12"/>
+    <path d="M72 52L156 44L156 196L72 190Z" fill="none" stroke="#303D37" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M156 44L172 52L172 190L156 196" fill="none" stroke="#303D37" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+    <circle cx="148" cy="122" r="2.6" fill="#D4A45F" opacity="0.9"/>
+    <path d="M60 44a100 100 0 0 0 0 156" fill="none" stroke="#303D37" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.28" stroke-dasharray="3 7"/>
+    <path d="M46 52a118 118 0 0 0 0 140" fill="none" stroke="#303D37" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.16" stroke-dasharray="3 9"/>
+    <path d="M40 190 L200 190 L200 200 L40 200 Z" fill="#303D37" opacity="0.12"/>
+    <circle cx="120" cy="80" r="1" fill="#BF8978" opacity="0.22"/><circle cx="96" cy="150" r="1.1" fill="#BF8978" opacity="0.22"/>
+  </g>
+</svg>

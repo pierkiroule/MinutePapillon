@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="t-porte-qui-s-ouvre d-porte-qui-s-ouvre">
+  <title id="t-porte-qui-s-ouvre">Le seuil</title>
+  <desc id="d-porte-qui-s-ouvre">Une porte qui s'ouvre — estampe acoustique originale</desc>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+
+    <path d="M84 56 L84 196 L46 186 L46 66 Z" fill="#BF8978" opacity="0.14"/>
+    <path d="M84 56L84 196" fill="none" stroke="#303D37" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M84 56L136 44L136 208L84 196" fill="none" stroke="#303D37" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M136 44L136 208" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+    <path d="M46 66L46 186L84 196" fill="none" stroke="#303D37" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M46 66L84 56" fill="none" stroke="#303D37" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <circle cx="126" cy="128" r="2.6" fill="#D4A45F" opacity="0.9"/>
+    <path d="M60 196a74 74 0 0 1 0-140" fill="none" stroke="#303D37" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.3" stroke-dasharray="3 6"/>
+    <circle cx="150" cy="70" r="1.4" fill="#D4A45F" opacity="0.2"/><circle cx="162" cy="96" r="1" fill="#D4A45F" opacity="0.2"/><circle cx="176" cy="120" r="1.6" fill="#D4A45F" opacity="0.2"/><circle cx="158" cy="150" r="1.2" fill="#D4A45F" opacity="0.2"/><circle cx="172" cy="180" r="1" fill="#D4A45F" opacity="0.2"/>
+    <path d="M146 62 C176 92 176 156 146 190 L196 196 L196 52 Z" fill="#D4A45F" opacity="0.09"/>
+  </g>
+</svg>

@@ -110,6 +110,18 @@ function Specimen({
         <line x1="0" y1="24" x2="320" y2="24" stroke={mystery.butterflyColor} strokeWidth="0.6" opacity="0.35" />
         <path d={path} fill={`${mystery.butterflyColor}66`} stroke={mystery.butterflyColor} strokeWidth="1.1" />
       </svg>
+      {mystery.illustration ? (
+        <figure className="estampe estampe--herbier">
+          <img
+            src={mystery.illustration.src}
+            alt={mystery.illustration.alt}
+            loading="lazy"
+            decoding="async"
+            width={240}
+            height={240}
+          />
+        </figure>
+      ) : null}
       <p className="muted">{mystery.sourceName}</p>
       <p className="specimen__word">{word ? `« ${word} »` : 'Aucun mot gardé, seulement le son.'}</p>
       <p className="muted">{mystery.poeticSentence}</p>

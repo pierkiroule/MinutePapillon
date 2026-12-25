@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="t-page-tournee d-page-tournee">
+  <title id="t-page-tournee">Le devenir</title>
+  <desc id="d-page-tournee">Une page tournée — estampe acoustique originale</desc>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+
+    <path d="M54 60 L186 60 L186 186 L54 186 Z" fill="#C6A98F" opacity="0.12"/>
+    <path d="M54 60L186 60L186 186L54 186Z" fill="none" stroke="#303D37" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M120 60L120 186" fill="none" stroke="#303D37" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.25"/>
+    <path d="M120 62 C148 74 148 172 120 184 C100 172 100 74 120 62 Z" fill="#D4A45F" opacity="0.14"/>
+    <path d="M120 62C148 74 148 172 120 184" fill="none" stroke="#303D37" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M120 62C100 74 100 172 120 184" fill="none" stroke="#303D37" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+    <path d="M66 84c12-4 26 4 40-1" fill="none" stroke="#303D37" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.22"/><path d="M66 102c12-4 26 4 40-1" fill="none" stroke="#303D37" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.22"/><path d="M66 120c12-4 26 4 40-1" fill="none" stroke="#303D37" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.22"/><path d="M66 138c12-4 26 4 40-1" fill="none" stroke="#303D37" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.22"/><path d="M66 156c12-4 26 4 40-1" fill="none" stroke="#303D37" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.22"/>
+    <path d="M138 92c10-3 20 3 34-1" fill="none" stroke="#303D37" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.2"/><path d="M138 110c10-3 20 3 34-1" fill="none" stroke="#303D37" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.2"/><path d="M138 128c10-3 20 3 34-1" fill="none" stroke="#303D37" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.2"/><path d="M138 146c10-3 20 3 34-1" fill="none" stroke="#303D37" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.2"/>
+    <circle cx="172" cy="96" r="1" fill="#D4A45F" opacity="0.22"/><circle cx="160" cy="140" r="1.2" fill="#D4A45F" opacity="0.22"/><circle cx="178" cy="168" r="0.9" fill="#D4A45F" opacity="0.22"/>
+  </g>
+</svg>

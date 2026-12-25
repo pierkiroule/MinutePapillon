@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="t-carillon-eolien d-carillon-eolien">
+  <title id="t-carillon-eolien">L'invisible</title>
+  <desc id="d-carillon-eolien">Un carillon éolien — estampe acoustique originale</desc>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+
+    <path d="M120 40L120 92" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+    <path d="M74 92L166 92" fill="none" stroke="#303D37" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+      <path d="M88 92L88 154" fill="none" stroke="#303D37" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+      <path d="M83 154 L93 154 L92 188 L84 188 Z" fill="#9BB8C5" opacity="0.2"/>
+      <path d="M83 154L93 154L92 188L84 188Z" fill="none" stroke="#303D37" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+      <path d="M106 92L106 170" fill="none" stroke="#303D37" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+      <path d="M101 170 L111 170 L110 204 L102 204 Z" fill="#9BB8C5" opacity="0.2"/>
+      <path d="M101 170L111 170L110 204L102 204Z" fill="none" stroke="#303D37" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+      <path d="M124 92L124 144" fill="none" stroke="#303D37" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+      <path d="M119 144 L129 144 L128 178 L120 178 Z" fill="#9BB8C5" opacity="0.2"/>
+      <path d="M119 144L129 144L128 178L120 178Z" fill="none" stroke="#303D37" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+      <path d="M142 92L142 162" fill="none" stroke="#303D37" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+      <path d="M137 162 L147 162 L146 196 L138 196 Z" fill="#9BB8C5" opacity="0.2"/>
+      <path d="M137 162L147 162L146 196L138 196Z" fill="none" stroke="#303D37" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+      <path d="M158 92L158 136" fill="none" stroke="#303D37" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+      <path d="M153 136 L163 136 L162 170 L154 170 Z" fill="#9BB8C5" opacity="0.2"/>
+      <path d="M153 136L163 136L162 170L154 170Z" fill="none" stroke="#303D37" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M60 60c14-8 24 6 38-2" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.3"/>
+    <path d="M150 52c12-6 22 4 34-4" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.25"/>
+    <circle cx="86" cy="200" r="1" fill="#9BB8C5" opacity="0.3"/><circle cx="122" cy="206" r="1.2" fill="#9BB8C5" opacity="0.3"/><circle cx="154" cy="198" r="0.9" fill="#9BB8C5" opacity="0.3"/>
+  </g>
+</svg>

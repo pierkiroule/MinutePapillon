@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="t-balancoire d-balancoire">
+  <title id="t-balancoire">L'équilibre</title>
+  <desc id="d-balancoire">Une balançoire — estampe acoustique originale</desc>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+
+    <path d="M64 62L64 176" fill="none" stroke="#303D37" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+    <path d="M176 62L176 176" fill="none" stroke="#303D37" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+    <path d="M52 62L188 62" fill="none" stroke="#303D37" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M120 62L120 132" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" stroke-dasharray="3 6"/>
+    <path d="M96 62L92 148" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+    <path d="M144 62L148 148" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+    <path d="M84 148 L156 148 L152 158 L88 158 Z" fill="#A9805C" opacity="0.3"/>
+    <path d="M84 148L156 148L152 158L88 158Z" fill="none" stroke="#303D37" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M40 176a80 42 0 0 1 160 0" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.28" stroke-dasharray="4 7"/>
+    <path d="M28 180a92 52 0 0 1 184 0" fill="none" stroke="#303D37" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.18" stroke-dasharray="4 9"/>
+    <circle cx="70" cy="100" r="1" fill="#8FA78D" opacity="0.3"/><circle cx="170" cy="108" r="0.9" fill="#8FA78D" opacity="0.3"/><circle cx="120" cy="92" r="1.1" fill="#8FA78D" opacity="0.3"/>
+  </g>
+</svg>

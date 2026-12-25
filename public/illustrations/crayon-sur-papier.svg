@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="t-crayon-sur-papier d-crayon-sur-papier">
+  <title id="t-crayon-sur-papier">La création</title>
+  <desc id="d-crayon-sur-papier">Un crayon sur du papier — estampe acoustique originale</desc>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+
+    <path d="M46 176c22-30 40-8 58-34s34-26 52-8 20 30 34 26" fill="none" stroke="#303D37" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+    <path d="M46 186c22-30 40-8 58-34s34-26 52-8 20 30 34 26" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.22"/>
+    <path d="M148 62 L176 84 L120 152 L96 160 L100 136 Z" fill="#D4A45F" opacity="0.24"/>
+    <path d="M148 62L176 84L120 152L96 160L100 136Z" fill="none" stroke="#303D37" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M148 62L100 136" fill="none" stroke="#303D37" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+    <path d="M96 160 L100 136 L120 152 Z" fill="#303D37" opacity="0.45"/>
+    <path d="M120 152L96 160L100 136" fill="none" stroke="#303D37" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <circle cx="64" cy="120" r="1" fill="#303D37" opacity="0.18"/><circle cx="78" cy="140" r="0.8" fill="#303D37" opacity="0.18"/><circle cx="56" cy="152" r="1.1" fill="#303D37" opacity="0.18"/>
+  </g>
+</svg>

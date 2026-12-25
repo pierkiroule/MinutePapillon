@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="t-cloche d-cloche">
+  <title id="t-cloche">La trace</title>
+  <desc id="d-cloche">Une cloche — estampe acoustique originale</desc>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+
+    <path d="M120 62 C96 62 92 96 90 122 C88 142 80 156 74 166 L166 166 C160 156 152 142 150 122 C148 96 144 62 120 62 Z" fill="#D4A45F" opacity="0.16"/>
+    <path d="M120 62C96 62 92 96 90 122C88 142 80 156 74 166L166 166C160 156 152 142 150 122C148 96 144 62 120 62Z" fill="none" stroke="#303D37" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M74 166L166 166" fill="none" stroke="#303D37" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M120 52L120 62" fill="none" stroke="#303D37" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M110 174a10 10 0 0 0 20 0" fill="none" stroke="#303D37" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M96 96c8-6 18-8 24-8" fill="none" stroke="#303D37" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.3"/>
+    <path d="M46 104a86 86 0 0 1 -4 -8" fill="none" stroke="#303D37" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.22"/><path d="M40 120a100 100 0 0 1 -4 -8" fill="none" stroke="#303D37" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.16999999999999998"/><path d="M34 136a114 114 0 0 1 -4 -8" fill="none" stroke="#303D37" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.12"/>
+    <path d="M194 104a86 86 0 0 0 4 -8" fill="none" stroke="#303D37" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.22"/><path d="M200 120a100 100 0 0 0 4 -8" fill="none" stroke="#303D37" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.16999999999999998"/><path d="M206 136a114 114 0 0 0 4 -8" fill="none" stroke="#303D37" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.12"/>
+    <circle cx="88" cy="132" r="1" fill="#D4A45F" opacity="0.24"/><circle cx="152" cy="128" r="1.1" fill="#D4A45F" opacity="0.24"/><circle cx="120" cy="148" r="0.9" fill="#D4A45F" opacity="0.24"/>
+  </g>
+</svg>

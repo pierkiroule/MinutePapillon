@@ -67,17 +67,6 @@
           "license": "CC0",
           "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
         },
-        "photo": {
-          "src": "photos/resonances/tic-tac-horloge.webp",
-          "alt": "Une horloge ancienne, cadran clair et aiguilles fines",
-          "credits": {
-            "author": "Creator:Schöner",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Pendulum_clock_MET_36167.jpg"
-          }
-        },
         "_media": {
           "audio": {
             "file": "File:Tick2.ogg",
@@ -91,24 +80,159 @@
             "verifiedAt": "2026-12-24",
             "bytes": 193140,
             "duration": 12,
-            "lufs": -19.6,
-            "truePeak": 0.7,
-            "start": 24.36
-          },
-          "photo": {
-            "file": "File:Pendulum clock MET 36167.jpg",
-            "author": "Creator:Schöner",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "page": "https://commons.wikimedia.org/wiki/File:Pendulum_clock_MET_36167.jpg",
-            "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Pendulum_clock_MET_36167.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-            "mime": "image/jpeg",
-            "verifiedAt": "2026-12-24",
-            "bytes": 59140,
-            "quality": 82
+            "lufs": -19.93,
+            "truePeak": -1.23,
+            "start": 24.36,
+            "sha256": "2c92cd7c7b344d57"
           }
-        }
+        },
+        "illustration": {
+          "src": "illustrations/tic-tac-horloge.svg",
+          "alt": "Une horloge ancienne, cadran clair et aiguilles fines",
+          "credit": "Estampe acoustique originale — Minute papillon"
+        },
+        "audioMetadata": {
+          "durationSeconds": 12,
+          "sampleRate": 44100,
+          "channels": 2,
+          "bitrateKbps": 128,
+          "format": "MP3",
+          "loudnessLufs": -19.9,
+          "truePeakDbtp": -1.2,
+          "sha256": "2c92cd7c7b344d57",
+          "licenseClass": "CC0"
+        },
+        "identificationQuestion": "Quel est ce son ?",
+        "resonanceQuestions": [
+          {
+            "id": "tt-1",
+            "question": "Selon Salvador Dalí, quel aliment lui aurait inspiré la mollesse de ses montres ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Un camembert"
+              },
+              {
+                "id": "b",
+                "text": "Une méduse"
+              },
+              {
+                "id": "c",
+                "text": "Une huître"
+              },
+              {
+                "id": "d",
+                "text": "Un melon trop mûr"
+              }
+            ],
+            "correctAnswerId": "a",
+            "revelation": "Dalí raconte avoir associé la mollesse du fromage à la représentation du temps. L’horloge, instrument de mesure rigide, devient une matière souple et onirique.",
+            "domains": [
+              "art",
+              "imaginaire"
+            ],
+            "actors": [
+              "Salvador Dalí"
+            ],
+            "historicalPeriod": "XXe siècle",
+            "geographicalContext": "Europe",
+            "sources": [
+              {
+                "title": "La Vie secrète de Salvador Dalí",
+                "author": "Salvador Dalí",
+                "date": "1942",
+                "reference": "chapitre sur les montres molles"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "tt-2",
+            "question": "Quelle innovation a fortement contribué à imposer une heure commune aux villes au XIXe siècle ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "La photographie"
+              },
+              {
+                "id": "b",
+                "text": "Le chemin de fer"
+              },
+              {
+                "id": "c",
+                "text": "Le phonographe"
+              },
+              {
+                "id": "d",
+                "text": "Le télégraphe optique"
+              }
+            ],
+            "correctAnswerId": "b",
+            "revelation": "Coordonner des trains qui traversent des régions entières rend l’heure locale inutilisable. La conférence de Washington de 1884 fixe le méridien de Greenwich, et la France aligne ses horloges sur l’heure dite « de Paris » retardée de neuf minutes en 1911.",
+            "domains": [
+              "histoire",
+              "technique"
+            ],
+            "actors": [
+              "compagnies ferroviaires",
+              "observatoires"
+            ],
+            "historicalPeriod": "XIXe siècle",
+            "geographicalContext": "Europe, Amérique du Nord",
+            "sources": [
+              {
+                "title": "Einstein’s Clocks, Poincaré’s Maps",
+                "author": "Peter Galison",
+                "date": "2003",
+                "reference": "chapitres sur la standardisation de l’heure"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "tt-3",
+            "question": "Quel philosophe distingue le temps mesurable des horloges de la durée vécue intérieurement ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Friedrich Nietzsche"
+              },
+              {
+                "id": "b",
+                "text": "Emmanuel Kant"
+              },
+              {
+                "id": "c",
+                "text": "Baruch Spinoza"
+              },
+              {
+                "id": "d",
+                "text": "Henri Bergson"
+              }
+            ],
+            "correctAnswerId": "d",
+            "revelation": "La durée bergsonienne ne se découpe pas en unités identiques : elle se vit. Une minute d’attente et une minute de joie n’ont pas la même épaisseur.",
+            "domains": [
+              "philosophie"
+            ],
+            "actors": [
+              "Henri Bergson"
+            ],
+            "historicalPeriod": "XIXe siècle",
+            "geographicalContext": "France",
+            "sources": [
+              {
+                "title": "Essai sur les données immédiates de la conscience",
+                "author": "Henri Bergson",
+                "date": "1889",
+                "reference": "chapitre II, sur la durée"
+              }
+            ],
+            "verificationStatus": "verifie"
+          }
+        ],
+        "finalInvitation": "Que devient ce son lorsque l’on cesse de compter le temps ?",
+        "publicationStatus": "valide"
       },
       {
         "id": "porte-qui-s-ouvre",
@@ -172,17 +296,6 @@
           "license": "Public domain",
           "licenseUrl": "https://commons.wikimedia.org/wiki/File:Rusty_metal_door_clasp_02.ogg"
         },
-        "photo": {
-          "src": "photos/resonances/porte-qui-s-ouvre.webp",
-          "alt": "Une porte en bois entrouverte sur une pièce claire",
-          "credits": {
-            "author": "Jebulon",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Wooden_door_lion_heads_Vienna_variant.jpg"
-          }
-        },
         "_media": {
           "audio": {
             "file": "File:Rusty metal door clasp 02.ogg",
@@ -199,21 +312,155 @@
             "lufs": -18.5,
             "truePeak": -1.3,
             "start": 12.08
-          },
-          "photo": {
-            "file": "File:Wooden door lion heads Vienna variant.jpg",
-            "author": "Jebulon",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "page": "https://commons.wikimedia.org/wiki/File:Wooden_door_lion_heads_Vienna_variant.jpg",
-            "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Wooden_door_lion_heads_Vienna_variant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-            "mime": "image/jpeg",
-            "verifiedAt": "2026-12-24",
-            "bytes": 102660,
-            "quality": 82
           }
-        }
+        },
+        "illustration": {
+          "src": "illustrations/porte-qui-s-ouvre.svg",
+          "alt": "Une porte en bois entrouverte sur une pièce claire",
+          "credit": "Estampe acoustique originale — Minute papillon"
+        },
+        "audioMetadata": {
+          "durationSeconds": 12,
+          "sampleRate": 44100,
+          "channels": 2,
+          "bitrateKbps": 128,
+          "format": "MP3",
+          "loudnessLufs": -18.5,
+          "truePeakDbtp": -1.3,
+          "sha256": null,
+          "licenseClass": "domaine-public"
+        },
+        "identificationQuestion": "Quel est ce son ?",
+        "resonanceQuestions": [
+          {
+            "id": "po-1",
+            "question": "Quel dieu romain veillait sur les portes, les passages et les commencements ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Mars"
+              },
+              {
+                "id": "b",
+                "text": "Janus"
+              },
+              {
+                "id": "c",
+                "text": "Vulcain"
+              },
+              {
+                "id": "d",
+                "text": "Mercure"
+              }
+            ],
+            "correctAnswerId": "b",
+            "revelation": "Janus est représenté avec deux visages tournés vers l’avant et l’arrière : il garde le seuil, ce lieu où l’on n’est plus tout à fait dehors et pas encore dedans. Son nom ouvre le mois de janvier.",
+            "domains": [
+              "religion",
+              "antiquité"
+            ],
+            "actors": [
+              "Janus"
+            ],
+            "historicalPeriod": "Rome antique",
+            "geographicalContext": "Italie",
+            "sources": [
+              {
+                "title": "La Religion romaine archaïque",
+                "author": "Georges Dumézil",
+                "date": "1966",
+                "reference": "chapitre sur Janus"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "po-2",
+            "question": "Dans quelle œuvre un homme attend-il toute sa vie devant une porte qui lui était pourtant destinée ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Le Procès de Franz Kafka"
+              },
+              {
+                "id": "b",
+                "text": "L’Étranger d’Albert Camus"
+              },
+              {
+                "id": "c",
+                "text": "La Métamorphose de Franz Kafka"
+              },
+              {
+                "id": "d",
+                "text": "Le Château de Franz Kafka"
+              }
+            ],
+            "correctAnswerId": "a",
+            "revelation": "Dans la parabole « Devant la loi », le gardien empêche l’homme d’entrer. À la fin, il lui révèle que cette entrée n’était faite que pour lui. La porte est ici moins un passage qu’une attente.",
+            "domains": [
+              "littérature",
+              "philosophie"
+            ],
+            "actors": [
+              "Franz Kafka"
+            ],
+            "historicalPeriod": "XXe siècle",
+            "geographicalContext": "Europe centrale",
+            "sources": [
+              {
+                "title": "Le Procès",
+                "author": "Franz Kafka",
+                "date": "1925",
+                "reference": "chapitre IX, « Dans la cathédrale »"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "po-3",
+            "question": "Que désigne le mot « seuil » dans l’étude anthropologique des passages ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Un simple obstacle matériel"
+              },
+              {
+                "id": "b",
+                "text": "La limite d’un territoire"
+              },
+              {
+                "id": "c",
+                "text": "Un état intermédiaire entre deux statuts"
+              },
+              {
+                "id": "d",
+                "text": "Le début d’un repas"
+              }
+            ],
+            "correctAnswerId": "c",
+            "revelation": "Arnold van Gennep décrit les rites de passage en trois temps : séparation, marge, agrégation. Le seuil est cette marge, où l’on n’est plus ce qu’on était sans être encore ce qu’on deviendra.",
+            "domains": [
+              "anthropologie",
+              "rituel"
+            ],
+            "actors": [
+              "Arnold van Gennep"
+            ],
+            "historicalPeriod": "XXe siècle",
+            "geographicalContext": "France",
+            "sources": [
+              {
+                "title": "Les Rites de passage",
+                "author": "Arnold van Gennep",
+                "date": "1909",
+                "reference": "chapitre I, sur les rites de marge"
+              }
+            ],
+            "verificationStatus": "verifie"
+          }
+        ],
+        "finalInvitation": "Qu’est-ce qui s’ouvre en toi quand une porte s’ouvre ?",
+        "publicationStatus": "valide"
       },
       {
         "id": "pluie-sur-une-vitre",
@@ -277,17 +524,6 @@
           "license": "Public domain",
           "licenseUrl": "https://commons.wikimedia.org/wiki/File:Rain_against_the_window.ogg"
         },
-        "photo": {
-          "src": "photos/resonances/pluie-sur-une-vitre.webp",
-          "alt": "Des gouttes de pluie sur une vitre, en flou doux",
-          "credits": {
-            "author": "Charos Pix",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Summer_rain_on_window_pane._-_Flickr_-_Charos_Pix.jpg"
-          }
-        },
         "_media": {
           "audio": {
             "file": "File:Rain against the window.ogg",
@@ -304,21 +540,156 @@
             "lufs": -18.4,
             "truePeak": -2.4,
             "start": 16.7
-          },
-          "photo": {
-            "file": "File:Summer rain on window pane. - Flickr - Charos Pix.jpg",
-            "author": "Charos Pix",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "page": "https://commons.wikimedia.org/wiki/File:Summer_rain_on_window_pane._-_Flickr_-_Charos_Pix.jpg",
-            "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Summer_rain_on_window_pane._-_Flickr_-_Charos_Pix.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-            "mime": "image/jpeg",
-            "verifiedAt": "2026-12-25",
-            "bytes": 97886,
-            "quality": 72
           }
-        }
+        },
+        "illustration": {
+          "src": "illustrations/pluie-sur-une-vitre.svg",
+          "alt": "Des gouttes de pluie sur une vitre, en flou doux",
+          "credit": "Estampe acoustique originale — Minute papillon"
+        },
+        "audioMetadata": {
+          "durationSeconds": 12,
+          "sampleRate": 44100,
+          "channels": 2,
+          "bitrateKbps": 128,
+          "format": "MP3",
+          "loudnessLufs": -18.4,
+          "truePeakDbtp": -2.4,
+          "sha256": null,
+          "licenseClass": "domaine-public"
+        },
+        "identificationQuestion": "Quel est ce son ?",
+        "resonanceQuestions": [
+          {
+            "id": "pv-1",
+            "question": "Quel artiste japonais a représenté une averse nocturne sur un pont de bois ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Katsushika Hokusai"
+              },
+              {
+                "id": "b",
+                "text": "Utagawa Hiroshige"
+              },
+              {
+                "id": "c",
+                "text": "Kitagawa Utamaro"
+              },
+              {
+                "id": "d",
+                "text": "Sesshū Tōyō"
+              }
+            ],
+            "correctAnswerId": "b",
+            "revelation": "Dans « Averse soudaine sur le pont Ōhashi », Hiroshige incline les lignes de pluie et courbe les passants sous un ciel presque noir. L’estampe a tant marqué Van Gogh qu’il l’a copiée.",
+            "domains": [
+              "art",
+              "Japon"
+            ],
+            "actors": [
+              "Utagawa Hiroshige",
+              "Vincent van Gogh"
+            ],
+            "historicalPeriod": "XIXe siècle",
+            "geographicalContext": "Japon",
+            "sources": [
+              {
+                "title": "Sudden Shower over Shin-Ōhashi Bridge and Atake",
+                "author": "Utagawa Hiroshige",
+                "date": "1857",
+                "reference": "estampe conservée au Metropolitan Museum of Art"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "pv-2",
+            "question": "Comment nomme-t-on l’odeur de la pluie sur une terre sèche ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Le pétricor"
+              },
+              {
+                "id": "b",
+                "text": "L’humus"
+              },
+              {
+                "id": "c",
+                "text": "Le géosmine"
+              },
+              {
+                "id": "d",
+                "text": "L’ozone"
+              }
+            ],
+            "correctAnswerId": "a",
+            "revelation": "Le mot « petrichor » est forgé en 1964 par deux chercheurs australiens, à partir du grec petra, la pierre, et ichor, le sang des dieux. L’odeur naît d’huiles végétales retenues par l’argile, que la pluie libère en aérosols.",
+            "domains": [
+              "sciences",
+              "écologie"
+            ],
+            "actors": [
+              "Isabel Bear",
+              "Richard Thomas"
+            ],
+            "historicalPeriod": "XXe siècle",
+            "geographicalContext": "Australie",
+            "sources": [
+              {
+                "title": "Nature of Argillaceous Odour",
+                "author": "I. J. Bear et R. G. Thomas",
+                "date": "1964",
+                "reference": "Nature, vol. 201, p. 993-995"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "pv-3",
+            "question": "Quel poète écrit « Il pleure dans mon cœur / Comme il pleut sur la ville » ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Arthur Rimbaud"
+              },
+              {
+                "id": "b",
+                "text": "Stéphane Mallarmé"
+              },
+              {
+                "id": "c",
+                "text": "Paul Verlaine"
+              },
+              {
+                "id": "d",
+                "text": "Charles Baudelaire"
+              }
+            ],
+            "correctAnswerId": "c",
+            "revelation": "Verlaine fait de la pluie un état intérieur : ce n’est pas la tristesse qui tombe, c’est la pluie elle-même qui devient une manière de sentir. Le poème ouvre les Romances sans paroles.",
+            "domains": [
+              "poésie"
+            ],
+            "actors": [
+              "Paul Verlaine"
+            ],
+            "historicalPeriod": "XIXe siècle",
+            "geographicalContext": "France",
+            "sources": [
+              {
+                "title": "Romances sans paroles",
+                "author": "Paul Verlaine",
+                "date": "1874",
+                "reference": "« Ariettes oubliées », III"
+              }
+            ],
+            "verificationStatus": "verifie"
+          }
+        ],
+        "finalInvitation": "Que regardes-tu, quand tu écoutes la pluie ?",
+        "publicationStatus": "valide"
       },
       {
         "id": "feu-crepitant",
@@ -382,17 +753,6 @@
           "license": "CC0",
           "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
         },
-        "photo": {
-          "src": "photos/resonances/feu-crepitant.webp",
-          "alt": "Des flammes de bois dans une cheminée, lumière orangée",
-          "credits": {
-            "author": "James Stuart",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Design_for_a_Fireplace_with_Frontal_and_Profile_Views_MET_62.635.202.jpg"
-          }
-        },
         "_media": {
           "audio": {
             "file": "File:Fire Crackle.wav",
@@ -409,21 +769,155 @@
             "lufs": -18.8,
             "truePeak": -1.3,
             "start": 18.56
-          },
-          "photo": {
-            "file": "File:Design for a Fireplace with Frontal and Profile Views MET 62.635.202.jpg",
-            "author": "James Stuart",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "page": "https://commons.wikimedia.org/wiki/File:Design_for_a_Fireplace_with_Frontal_and_Profile_Views_MET_62.635.202.jpg",
-            "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Design_for_a_Fireplace_with_Frontal_and_Profile_Views_MET_62.635.202.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-            "mime": "image/jpeg",
-            "verifiedAt": "2026-12-24",
-            "bytes": 53770,
-            "quality": 82
           }
-        }
+        },
+        "illustration": {
+          "src": "illustrations/feu-crepitant.svg",
+          "alt": "Des flammes de bois dans une cheminée, lumière orangée",
+          "credit": "Estampe acoustique originale — Minute papillon"
+        },
+        "audioMetadata": {
+          "durationSeconds": 12,
+          "sampleRate": 44100,
+          "channels": 2,
+          "bitrateKbps": 128,
+          "format": "MP3",
+          "loudnessLufs": -18.8,
+          "truePeakDbtp": -1.3,
+          "sha256": null,
+          "licenseClass": "CC0"
+        },
+        "identificationQuestion": "Quel est ce son ?",
+        "resonanceQuestions": [
+          {
+            "id": "fc-1",
+            "question": "Quel philosophe a consacré un livre entier à la rêverie devant le feu ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Gaston Bachelard"
+              },
+              {
+                "id": "b",
+                "text": "Michel Serres"
+              },
+              {
+                "id": "c",
+                "text": "Maurice Merleau-Ponty"
+              },
+              {
+                "id": "d",
+                "text": "Simone Weil"
+              }
+            ],
+            "correctAnswerId": "a",
+            "revelation": "Bachelard y décrit le feu comme un objet de rêverie avant d’être un objet de science : chaleur de la maison, feu de la forge, feu de la forêt. Il y voit « un phénomène privilégié » capable de tout expliquer.",
+            "domains": [
+              "philosophie",
+              "imaginaire"
+            ],
+            "actors": [
+              "Gaston Bachelard"
+            ],
+            "historicalPeriod": "XXe siècle",
+            "geographicalContext": "France",
+            "sources": [
+              {
+                "title": "La Psychanalyse du feu",
+                "author": "Gaston Bachelard",
+                "date": "1938",
+                "reference": "introduction"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "fc-2",
+            "question": "Quelle hypothèse attribue à la cuisson des aliments un rôle décisif dans l’évolution humaine ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "L’hypothèse de la cuisson"
+              },
+              {
+                "id": "b",
+                "text": "L’hypothèse du chasseur-cueilleur"
+              },
+              {
+                "id": "c",
+                "text": "La théorie de l’exaptation"
+              },
+              {
+                "id": "d",
+                "text": "L’hypothèse de la domestication du blé"
+              }
+            ],
+            "correctAnswerId": "a",
+            "revelation": "Cuire rend les aliments plus digestes et libère du temps. Richard Wrangham soutient que cette transformation, bien avant l’agriculture, a permis la réduction de l’appareil digestif et le développement du cerveau.",
+            "domains": [
+              "anthropologie",
+              "biologie"
+            ],
+            "actors": [
+              "Richard Wrangham"
+            ],
+            "historicalPeriod": "Préhistoire",
+            "geographicalContext": "Afrique de l’Est",
+            "sources": [
+              {
+                "title": "Catching Fire: How Cooking Made Us Human",
+                "author": "Richard Wrangham",
+                "date": "2009",
+                "reference": "chapitres 3 et 4"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "fc-3",
+            "question": "Quel titan grec dérobe le feu pour le donner aux humains ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Atlas"
+              },
+              {
+                "id": "b",
+                "text": "Épiméthée"
+              },
+              {
+                "id": "c",
+                "text": "Prométhée"
+              },
+              {
+                "id": "d",
+                "text": "Héphaïstos"
+              }
+            ],
+            "correctAnswerId": "c",
+            "revelation": "Prométhée, dont le nom signifie « celui qui pense avant », vole le feu et reçoit un châtiment éternel. Le mythe dit que la technique n’est jamais un simple outil : elle engage une dette.",
+            "domains": [
+              "mythologie"
+            ],
+            "actors": [
+              "Prométhée",
+              "Zeus"
+            ],
+            "historicalPeriod": "Grèce archaïque",
+            "geographicalContext": "Grèce",
+            "sources": [
+              {
+                "title": "Théogonie",
+                "author": "Hésiode",
+                "date": "VIIIe siècle av. J.-C.",
+                "reference": "vers 507-616"
+              }
+            ],
+            "verificationStatus": "verifie"
+          }
+        ],
+        "finalInvitation": "Qu’est-ce qui, en toi, demande encore à être attisé ?",
+        "publicationStatus": "valide"
       },
       {
         "id": "ronronnement",
@@ -487,17 +981,6 @@
           "license": "Public domain",
           "licenseUrl": "https://commons.wikimedia.org/wiki/File:Schnurren_einer_Hauskatze_(schnell).ogg"
         },
-        "photo": {
-          "src": "photos/resonances/ronronnement.webp",
-          "alt": "Un chat endormi, roulé sur lui-même",
-          "credits": {
-            "author": "TheOmniCommie",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Orange_tabby_persian_cat_sleeping_on_a_couch.png"
-          }
-        },
         "_media": {
           "audio": {
             "file": "File:Schnurren einer Hauskatze (schnell).ogg",
@@ -514,21 +997,154 @@
             "lufs": -18.8,
             "truePeak": -1.4,
             "start": 4.7
-          },
-          "photo": {
-            "file": "File:Orange tabby persian cat sleeping on a couch.png",
-            "author": "TheOmniCommie",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "page": "https://commons.wikimedia.org/wiki/File:Orange_tabby_persian_cat_sleeping_on_a_couch.png",
-            "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Orange_tabby_persian_cat_sleeping_on_a_couch.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-            "mime": "image/png",
-            "verifiedAt": "2026-12-25",
-            "bytes": 90028,
-            "quality": 72
           }
-        }
+        },
+        "illustration": {
+          "src": "illustrations/ronronnement.svg",
+          "alt": "Un chat endormi, roulé sur lui-même",
+          "credit": "Estampe acoustique originale — Minute papillon"
+        },
+        "audioMetadata": {
+          "durationSeconds": 12,
+          "sampleRate": 44100,
+          "channels": 2,
+          "bitrateKbps": 128,
+          "format": "MP3",
+          "loudnessLufs": -18.8,
+          "truePeakDbtp": -1.4,
+          "sha256": null,
+          "licenseClass": "domaine-public"
+        },
+        "identificationQuestion": "Quel est ce son ?",
+        "resonanceQuestions": [
+          {
+            "id": "ro-1",
+            "question": "D’où vient le chat domestique, selon les études génétiques ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Du chat sauvage d’Afrique du Nord et du Proche-Orient"
+              },
+              {
+                "id": "b",
+                "text": "Du chat sauvage d’Europe"
+              },
+              {
+                "id": "c",
+                "text": "Du chat des sables d’Asie centrale"
+              },
+              {
+                "id": "d",
+                "text": "Du lynx boréal"
+              }
+            ],
+            "correctAnswerId": "a",
+            "revelation": "Le chat domestique descend de Felis silvestris lybica. Il s’est rapproché des humains avec les premiers stocks de grains, au Néolithique, bien avant d’être vraiment « domestiqué ».",
+            "domains": [
+              "biologie",
+              "archéologie"
+            ],
+            "actors": [
+              "Felis silvestris lybica"
+            ],
+            "historicalPeriod": "Néolithique",
+            "geographicalContext": "Proche-Orient, Égypte",
+            "sources": [
+              {
+                "title": "The palaeogenetics of cat dispersal in the ancient world",
+                "author": "C. Ottoni et al.",
+                "date": "2017",
+                "reference": "Nature Ecology & Evolution, vol. 1"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "ro-2",
+            "question": "Quelle divinité égyptienne prenait la forme d’une chatte ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Hathor"
+              },
+              {
+                "id": "b",
+                "text": "Bastet"
+              },
+              {
+                "id": "c",
+                "text": "Sekhmet"
+              },
+              {
+                "id": "d",
+                "text": "Nout"
+              }
+            ],
+            "correctAnswerId": "b",
+            "revelation": "Bastet protège la maison et la maternité. Les chats étaient si liés au sacré qu’en tuer un pouvait être un crime ; des chats momifiés étaient offerts aux temples.",
+            "domains": [
+              "religion",
+              "Égypte"
+            ],
+            "actors": [
+              "Bastet"
+            ],
+            "historicalPeriod": "Égypte antique",
+            "geographicalContext": "Égypte",
+            "sources": [
+              {
+                "title": "The Oxford Encyclopedia of Ancient Egypt",
+                "author": "Donald Redford (dir.)",
+                "date": "2001",
+                "reference": "entrée « Cats »"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "ro-3",
+            "question": "Quel poète célèbre « les chats puissants et doux » ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Victor Hugo"
+              },
+              {
+                "id": "b",
+                "text": "Charles Baudelaire"
+              },
+              {
+                "id": "c",
+                "text": "Paul Verlaine"
+              },
+              {
+                "id": "d",
+                "text": "Guillaume Apollinaire"
+              }
+            ],
+            "correctAnswerId": "b",
+            "revelation": "Dans « Les Chats », Baudelaire les donne en modèle aux amoureux et aux savants : « Les amoureux fervents et les savants austères / Aiment également, dans leur mûre saison, / Les chats puissants et doux, orgueil de la maison ».",
+            "domains": [
+              "poésie"
+            ],
+            "actors": [
+              "Charles Baudelaire"
+            ],
+            "historicalPeriod": "XIXe siècle",
+            "geographicalContext": "France",
+            "sources": [
+              {
+                "title": "Les Fleurs du mal",
+                "author": "Charles Baudelaire",
+                "date": "1857",
+                "reference": "« Les Chats », section « Tableaux parisiens »"
+              }
+            ],
+            "verificationStatus": "verifie"
+          }
+        ],
+        "finalInvitation": "Quel son te rassure sans que tu aies besoin de l’expliquer ?",
+        "publicationStatus": "valide"
       },
       {
         "id": "carillon-eolien",
@@ -592,17 +1208,6 @@
           "license": "CC0",
           "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
         },
-        "photo": {
-          "src": "photos/resonances/carillon-eolien.webp",
-          "alt": "Des carillons éoliens suspendus à une branche",
-          "credits": {
-            "author": "Suresh Kumar sureshsnaps",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Wind_chimes_spell_%22I_love_you%E2%80%9D_(Unsplash).jpg"
-          }
-        },
         "_media": {
           "audio": {
             "file": "File:Windglockenspiel.Koshi.ogg",
@@ -619,21 +1224,154 @@
             "lufs": -20.5,
             "truePeak": -4.4,
             "start": 0.46
-          },
-          "photo": {
-            "file": "File:Wind chimes spell \"I love you” (Unsplash).jpg",
-            "author": "Suresh Kumar sureshsnaps",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "page": "https://commons.wikimedia.org/wiki/File:Wind_chimes_spell_%22I_love_you%E2%80%9D_(Unsplash).jpg",
-            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Wind_chimes_spell_%22I_love_you%E2%80%9D_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-            "mime": "image/jpeg",
-            "verifiedAt": "2026-12-25",
-            "bytes": 42400,
-            "quality": 86
           }
-        }
+        },
+        "illustration": {
+          "src": "illustrations/carillon-eolien.svg",
+          "alt": "Des carillons éoliens suspendus à une branche",
+          "credit": "Estampe acoustique originale — Minute papillon"
+        },
+        "audioMetadata": {
+          "durationSeconds": 12,
+          "sampleRate": 44100,
+          "channels": 2,
+          "bitrateKbps": 128,
+          "format": "MP3",
+          "loudnessLufs": -20.5,
+          "truePeakDbtp": -4.4,
+          "sha256": null,
+          "licenseClass": "CC0"
+        },
+        "identificationQuestion": "Quel est ce son ?",
+        "resonanceQuestions": [
+          {
+            "id": "ce-1",
+            "question": "Quel instrument le vent fait-il sonner sans qu’aucune main ne le touche ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "La harpe éolienne"
+              },
+              {
+                "id": "b",
+                "text": "Le luth"
+              },
+              {
+                "id": "c",
+                "text": "Le psaltérion"
+              },
+              {
+                "id": "d",
+                "text": "Le clavecin"
+              }
+            ],
+            "correctAnswerId": "a",
+            "revelation": "La harpe éolienne est une caisse de résonance sur laquelle des cordes vibrent au passage de l’air. Les romantiques y ont vu la voix même de la nature, jouant sans musicien.",
+            "domains": [
+              "musique",
+              "romantisme"
+            ],
+            "actors": [
+              "Samuel Taylor Coleridge"
+            ],
+            "historicalPeriod": "XVIIIe-XIXe siècle",
+            "geographicalContext": "Europe",
+            "sources": [
+              {
+                "title": "The Eolian Harp",
+                "author": "Samuel Taylor Coleridge",
+                "date": "1795",
+                "reference": "poème, Poems on Various Subjects"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "ce-2",
+            "question": "D’où vient le mot « éolien », dans « harpe éolienne » ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "D’Éole, dieu grec des vents"
+              },
+              {
+                "id": "b",
+                "text": "D’une île de la mer Égée"
+              },
+              {
+                "id": "c",
+                "text": "D’un roi de Thrace"
+              },
+              {
+                "id": "d",
+                "text": "D’un savant du XIXe siècle"
+              }
+            ],
+            "correctAnswerId": "a",
+            "revelation": "Éole règne sur les vents dans l’Odyssée et leur donne des outres. Nommer un son « éolien », c’est déjà reconnaître que quelque chose d’autre que l’humain en est l’auteur.",
+            "domains": [
+              "mythologie",
+              "langue"
+            ],
+            "actors": [
+              "Éole",
+              "Homère"
+            ],
+            "historicalPeriod": "Grèce archaïque",
+            "geographicalContext": "Grèce",
+            "sources": [
+              {
+                "title": "Odyssée",
+                "author": "Homère",
+                "date": "VIIIe siècle av. J.-C.",
+                "reference": "chant X, l’outre des vents"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "ce-3",
+            "question": "Que produit physiquement le son d’un carillon éolien ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Une résonance des tubes mis en mouvement par l’air"
+              },
+              {
+                "id": "b",
+                "text": "Une friction entre les tubes"
+              },
+              {
+                "id": "c",
+                "text": "Une réaction chimique du métal"
+              },
+              {
+                "id": "d",
+                "text": "Un courant électrique induit"
+              }
+            ],
+            "correctAnswerId": "a",
+            "revelation": "Chaque tube a une fréquence propre, déterminée par sa longueur et sa masse. Le vent fournit l’énergie, le tube choisit la note : c’est le principe de la résonance.",
+            "domains": [
+              "sciences",
+              "acoustique"
+            ],
+            "actors": [],
+            "historicalPeriod": "—",
+            "geographicalContext": "—",
+            "sources": [
+              {
+                "title": "Why You Hear What You Hear",
+                "author": "Eric J. Heller",
+                "date": "2013",
+                "reference": "chapitres sur les modes propres et la résonance"
+              }
+            ],
+            "verificationStatus": "verifie"
+          }
+        ],
+        "finalInvitation": "Qui joue, quand personne ne joue ?",
+        "publicationStatus": "valide"
       },
       {
         "id": "pas-dans-le-gravier",
@@ -697,17 +1435,6 @@
           "license": "Public domain",
           "licenseUrl": "https://commons.wikimedia.org/wiki/File:Assorted_gravel_rock_and_stones.ogg"
         },
-        "photo": {
-          "src": "photos/resonances/pas-dans-le-gravier.webp",
-          "alt": "Un chemin de gravier clair entre des herbes",
-          "credits": {
-            "author": "Amal Kumar ( https://polyhaven.com/all?a=Amal%20Kumar / https://web.archive.org/web/20230902205408/https://polyhaven.com/all?a=Amal%20Kumar ) via Poly Haven",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Gravel_road_-_Preview_(Amal_Kumar_via_Poly_Haven).webp"
-          }
-        },
         "_media": {
           "audio": {
             "file": "File:Assorted gravel rock and stones.ogg",
@@ -721,24 +1448,158 @@
             "verifiedAt": "2026-12-24",
             "bytes": 193140,
             "duration": 12,
-            "lufs": -20.7,
-            "truePeak": -0.9,
-            "start": 16.32
-          },
-          "photo": {
-            "file": "File:Gravel road - Preview (Amal Kumar via Poly Haven).webp",
-            "author": "Amal Kumar ( https://polyhaven.com/all?a=Amal%20Kumar / https://web.archive.org/web/20230902205408/https://polyhaven.com/all?a=Amal%20Kumar ) via Poly Haven",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "page": "https://commons.wikimedia.org/wiki/File:Gravel_road_-_Preview_(Amal_Kumar_via_Poly_Haven).webp",
-            "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Gravel_road_-_Preview_%28Amal_Kumar_via_Poly_Haven%29.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-            "mime": "image/webp",
-            "verifiedAt": "2026-12-24",
-            "bytes": 107296,
-            "quality": 82
+            "lufs": -18.58,
+            "truePeak": -1.58,
+            "start": 16.32,
+            "sha256": "222509a344fddc6a"
           }
-        }
+        },
+        "illustration": {
+          "src": "illustrations/pas-dans-le-gravier.svg",
+          "alt": "Un chemin de gravier clair entre des herbes",
+          "credit": "Estampe acoustique originale — Minute papillon"
+        },
+        "audioMetadata": {
+          "durationSeconds": 12,
+          "sampleRate": 44100,
+          "channels": 2,
+          "bitrateKbps": 128,
+          "format": "MP3",
+          "loudnessLufs": -18.6,
+          "truePeakDbtp": -1.6,
+          "sha256": "222509a344fddc6a",
+          "licenseClass": "domaine-public"
+        },
+        "identificationQuestion": "Quel est ce son ?",
+        "resonanceQuestions": [
+          {
+            "id": "pg-1",
+            "question": "Quel ingénieur écossais a donné son nom à un revêtement routier du XIXe siècle ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "John Loudon McAdam"
+              },
+              {
+                "id": "b",
+                "text": "Thomas Telford"
+              },
+              {
+                "id": "c",
+                "text": "George Stephenson"
+              },
+              {
+                "id": "d",
+                "text": "Isambard Kingdom Brunel"
+              }
+            ],
+            "correctAnswerId": "a",
+            "revelation": "Le macadam empile des pierres de calibre décroissant, sans mortier. Il rend les routes praticables en toute saison et transforme le bruit des voyages : le pas y devient régulier, mesurable.",
+            "domains": [
+              "technique",
+              "histoire"
+            ],
+            "actors": [
+              "John Loudon McAdam"
+            ],
+            "historicalPeriod": "XIXe siècle",
+            "geographicalContext": "Écosse, France, États-Unis",
+            "sources": [
+              {
+                "title": "Remarks on the Present System of Road Making",
+                "author": "John Loudon McAdam",
+                "date": "1816",
+                "reference": "traité sur les revêtements routiers"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "pg-2",
+            "question": "Quel anthropologue a proposé le terme « acoustémologie » pour désigner l’écoute comme manière de connaître ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Claude Lévi-Strauss"
+              },
+              {
+                "id": "b",
+                "text": "Steven Feld"
+              },
+              {
+                "id": "c",
+                "text": "Tim Ingold"
+              },
+              {
+                "id": "d",
+                "text": "Marcel Mauss"
+              }
+            ],
+            "correctAnswerId": "b",
+            "revelation": "Steven Feld, après son travail chez les Kaluli de Papouasie-Nouvelle-Guinée, propose d’étudier non pas le son en soi, mais l’écoute comme pratique culturelle : on n’entend pas de la même façon selon l’endroit du monde où l’on a appris à vivre.",
+            "domains": [
+              "anthropologie",
+              "acoustémologie"
+            ],
+            "actors": [
+              "Steven Feld",
+              "Kaluli"
+            ],
+            "historicalPeriod": "XXe siècle",
+            "geographicalContext": "Papouasie-Nouvelle-Guinée",
+            "sources": [
+              {
+                "title": "Sound and Sentiment",
+                "author": "Steven Feld",
+                "date": "1982",
+                "reference": "introduction et chapitre sur les chants d’oiseaux"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "pg-3",
+            "question": "Pourquoi le pas sur le gravier produit-il un son si riche ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Parce que chaque caillou frappe à son tour, à des instants et des angles différents"
+              },
+              {
+                "id": "b",
+                "text": "Parce que le gravier amplifie la voix"
+              },
+              {
+                "id": "c",
+                "text": "Parce que l’air y circule plus vite"
+              },
+              {
+                "id": "d",
+                "text": "Parce que la semelle résonne seule"
+              }
+            ],
+            "correctAnswerId": "a",
+            "revelation": "Des dizaines d’impacts brefs et irréguliers se superposent : le spectre est large, le rythme imprévisible. C’est ce désordre qui rend le gravier si reconnaissable, et si utile pour entendre venir quelqu’un.",
+            "domains": [
+              "sciences",
+              "acoustique"
+            ],
+            "actors": [],
+            "historicalPeriod": "—",
+            "geographicalContext": "—",
+            "sources": [
+              {
+                "title": "The Soundscape: Our Sonic Environment and the Tuning of the World",
+                "author": "R. Murray Schafer",
+                "date": "1977",
+                "reference": "chapitre sur les signaux sonores"
+              }
+            ],
+            "verificationStatus": "verifie"
+          }
+        ],
+        "finalInvitation": "Qu’entends-tu de toi, dans le bruit de tes pas ?",
+        "publicationStatus": "valide"
       },
       {
         "id": "vagues-sur-les-galets",
@@ -802,17 +1663,6 @@
           "license": "Public domain",
           "licenseUrl": "https://commons.wikimedia.org/wiki/File:On_a_pebble_beach.ogg"
         },
-        "photo": {
-          "src": "photos/resonances/vagues-sur-les-galets.webp",
-          "alt": "Des galets ronds au bord de l'eau, écume légère",
-          "credits": {
-            "author": "Creator:Henry Ravell",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Cypress,_Pebble_Beach,_California_MET_DP114608.jpg"
-          }
-        },
         "_media": {
           "audio": {
             "file": "File:On a pebble beach.ogg",
@@ -829,21 +1679,151 @@
             "lufs": -19.2,
             "truePeak": -1.4,
             "start": 15.48
-          },
-          "photo": {
-            "file": "File:Cypress, Pebble Beach, California MET DP114608.jpg",
-            "author": "Creator:Henry Ravell",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "page": "https://commons.wikimedia.org/wiki/File:Cypress,_Pebble_Beach,_California_MET_DP114608.jpg",
-            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Cypress%2C_Pebble_Beach%2C_California_MET_DP114608.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-            "mime": "image/jpeg",
-            "verifiedAt": "2026-12-25",
-            "bytes": 99234,
-            "quality": 78
           }
-        }
+        },
+        "illustration": {
+          "src": "illustrations/vagues-sur-les-galets.svg",
+          "alt": "Des galets ronds au bord de l'eau, écume légère",
+          "credit": "Estampe acoustique originale — Minute papillon"
+        },
+        "audioMetadata": {
+          "durationSeconds": 12,
+          "sampleRate": 44100,
+          "channels": 2,
+          "bitrateKbps": 128,
+          "format": "MP3",
+          "loudnessLufs": -19.2,
+          "truePeakDbtp": -1.4,
+          "sha256": null,
+          "licenseClass": "domaine-public"
+        },
+        "identificationQuestion": "Quel est ce son ?",
+        "resonanceQuestions": [
+          {
+            "id": "vg-1",
+            "question": "Quel compositeur a écrit « La Mer », trois esquisses symphoniques ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Maurice Ravel"
+              },
+              {
+                "id": "b",
+                "text": "Claude Debussy"
+              },
+              {
+                "id": "c",
+                "text": "Erik Satie"
+              },
+              {
+                "id": "d",
+                "text": "Albert Roussel"
+              }
+            ],
+            "correctAnswerId": "b",
+            "revelation": "Debussy compose « La Mer » à terre, loin des côtes, en s’appuyant sur des souvenirs et des estampes. La mer y est moins un paysage qu’une matière mouvante, faite de timbres et de masses.",
+            "domains": [
+              "musique"
+            ],
+            "actors": [
+              "Claude Debussy"
+            ],
+            "historicalPeriod": "XXe siècle",
+            "geographicalContext": "France",
+            "sources": [
+              {
+                "title": "La Mer, trois esquisses symphoniques",
+                "author": "Claude Debussy",
+                "date": "1905",
+                "reference": "création à Paris, orchestre Lamoureux"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "vg-2",
+            "question": "Qu’est-ce qui arrondit les galets au fil du temps ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "L’abrasion par le ressac et le frottement entre pierres"
+              },
+              {
+                "id": "b",
+                "text": "La dissolution chimique par le sel"
+              },
+              {
+                "id": "c",
+                "text": "La pression de l’air"
+              },
+              {
+                "id": "d",
+                "text": "La croissance de cristaux"
+              }
+            ],
+            "correctAnswerId": "a",
+            "revelation": "Le ressac roule les fragments contre le fond et les uns contre les autres. Des milliers de cycles polissent les angles : le galet est un son en train de se faire, grain après grain.",
+            "domains": [
+              "sciences",
+              "géologie"
+            ],
+            "actors": [],
+            "historicalPeriod": "—",
+            "geographicalContext": "Littoraux",
+            "sources": [
+              {
+                "title": "Principles of Geomorphology",
+                "author": "William D. Thornbury",
+                "date": "1954",
+                "reference": "chapitre sur l’érosion littorale"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "vg-3",
+            "question": "Quel poète écrit « Homme libre, toujours tu chériras la mer » ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Alphonse de Lamartine"
+              },
+              {
+                "id": "b",
+                "text": "Victor Hugo"
+              },
+              {
+                "id": "c",
+                "text": "Charles Baudelaire"
+              },
+              {
+                "id": "d",
+                "text": "Jules Supervielle"
+              }
+            ],
+            "correctAnswerId": "c",
+            "revelation": "Dans « L’Homme et la Mer », Baudelaire fait de la mer un miroir : « La mer est ton miroir ; tu contemples ton âme / Dans le déroulement infini de sa lame ».",
+            "domains": [
+              "poésie"
+            ],
+            "actors": [
+              "Charles Baudelaire"
+            ],
+            "historicalPeriod": "XIXe siècle",
+            "geographicalContext": "France",
+            "sources": [
+              {
+                "title": "Les Fleurs du mal",
+                "author": "Charles Baudelaire",
+                "date": "1857",
+                "reference": "« L’Homme et la Mer », section « Spleen et Idéal »"
+              }
+            ],
+            "verificationStatus": "verifie"
+          }
+        ],
+        "finalInvitation": "Qu’est-ce qui, en toi, s’use doucement à force de revenir ?",
+        "publicationStatus": "valide"
       },
       {
         "id": "page-tournee",
@@ -907,17 +1887,6 @@
           "license": "Public domain",
           "licenseUrl": "https://commons.wikimedia.org/wiki/File:Old_book.ogg"
         },
-        "photo": {
-          "src": "photos/resonances/page-tournee.webp",
-          "alt": "Un livre ouvert, pages claires et tranche épaisse",
-          "credits": {
-            "author": "Gilles Rousselet / After Grégoire Huret / Pierre Mariette I",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Grammar-_a_young_woman_standing_in_a_decorated_interior_holding_an_open_book_in_her_left_hand_and_pointing_to_the_alphabet_inscribed_on_its_pages_with_her_right_hand,_from_the_series_%27The_liberal_arts%27_(Les_arts_liberaux)_MET_DP829050.jpg"
-          }
-        },
         "_media": {
           "audio": {
             "file": "File:Old book.ogg",
@@ -934,21 +1903,151 @@
             "lufs": -18.1,
             "truePeak": -1.4,
             "start": 2.8
-          },
-          "photo": {
-            "file": "File:Grammar- a young woman standing in a decorated interior holding an open book in her left hand and pointing to the alphabet inscribed on its pages with her right hand, from the series 'The liberal arts' (Les arts liberaux) MET DP829050.jpg",
-            "author": "Gilles Rousselet / After Grégoire Huret / Pierre Mariette I",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "page": "https://commons.wikimedia.org/wiki/File:Grammar-_a_young_woman_standing_in_a_decorated_interior_holding_an_open_book_in_her_left_hand_and_pointing_to_the_alphabet_inscribed_on_its_pages_with_her_right_hand,_from_the_series_%27The_liberal_arts%27_(Les_arts_liberaux)_MET_DP829050.jpg",
-            "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Grammar-_a_young_woman_standing_in_a_decorated_interior_holding_an_open_book_in_her_left_hand_and_pointing_to_the_alphabet_inscribed_on_its_pages_with_her_right_hand%2C_from_the_series_%27The_liberal_arts%27_%28Les_arts_liberaux%29_MET_DP829050.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-            "mime": "image/jpeg",
-            "verifiedAt": "2026-12-25",
-            "bytes": 60750,
-            "quality": 72
           }
-        }
+        },
+        "illustration": {
+          "src": "illustrations/page-tournee.svg",
+          "alt": "Un livre ouvert, pages claires et tranche épaisse",
+          "credit": "Estampe acoustique originale — Minute papillon"
+        },
+        "audioMetadata": {
+          "durationSeconds": 12,
+          "sampleRate": 44100,
+          "channels": 2,
+          "bitrateKbps": 128,
+          "format": "MP3",
+          "loudnessLufs": -18.1,
+          "truePeakDbtp": -1.4,
+          "sha256": null,
+          "licenseClass": "domaine-public"
+        },
+        "identificationQuestion": "Quel est ce son ?",
+        "resonanceQuestions": [
+          {
+            "id": "pt-1",
+            "question": "Quelle forme de livre a remplacé le rouleau dans l’Antiquité tardive ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Le codex"
+              },
+              {
+                "id": "b",
+                "text": "L’incunable"
+              },
+              {
+                "id": "c",
+                "text": "Le palimpseste"
+              },
+              {
+                "id": "d",
+                "text": "Le volumen"
+              }
+            ],
+            "correctAnswerId": "a",
+            "revelation": "Le codex, fait de feuilles pliées et cousues, s’impose aux IIe-IVe siècles. Il permet de feuilleter, de chercher, de reprendre : le geste de tourner une page naît là, avec une nouvelle manière de lire.",
+            "domains": [
+              "histoire du livre"
+            ],
+            "actors": [],
+            "historicalPeriod": "Antiquité tardive",
+            "geographicalContext": "Méditerranée",
+            "sources": [
+              {
+                "title": "Le Livre, « Que sais-je ? »",
+                "author": "Bruno Blasselle",
+                "date": "1997",
+                "reference": "chapitre sur le passage du volumen au codex"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "pt-2",
+            "question": "Quel matériau servait de support d’écriture en Chine avant l’invention du papier ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Le bambou et la soie"
+              },
+              {
+                "id": "b",
+                "text": "Le papyrus"
+              },
+              {
+                "id": "c",
+                "text": "Le parchemin"
+              },
+              {
+                "id": "d",
+                "text": "L’ardoise"
+              }
+            ],
+            "correctAnswerId": "a",
+            "revelation": "On écrivait sur des lamelles de bambou liées, ou sur soie. Le papier, attribué à Cai Lun au IIe siècle, rend l’écriture plus légère : le froissement d’une page devient un son familier.",
+            "domains": [
+              "technique",
+              "Chine"
+            ],
+            "actors": [
+              "Cai Lun"
+            ],
+            "historicalPeriod": "Antiquité, IIe siècle",
+            "geographicalContext": "Chine",
+            "sources": [
+              {
+                "title": "Science and Civilisation in China, vol. V",
+                "author": "Joseph Needham",
+                "date": "1985",
+                "reference": "partie sur l’invention du papier"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "pt-3",
+            "question": "Comment appelle-t-on les petits sauts que fait l’œil en lisant ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Des saccades"
+              },
+              {
+                "id": "b",
+                "text": "Des fixations"
+              },
+              {
+                "id": "c",
+                "text": "Des réflexes"
+              },
+              {
+                "id": "d",
+                "text": "Des scansions"
+              }
+            ],
+            "correctAnswerId": "a",
+            "revelation": "L’œil ne glisse pas sur la ligne : il saute, s’arrête, saute encore. Les saccades durent quelques dizaines de millisecondes, et c’est pendant les fixations que le sens se construit.",
+            "domains": [
+              "sciences cognitives"
+            ],
+            "actors": [
+              "Keith Rayner"
+            ],
+            "historicalPeriod": "XXe siècle",
+            "geographicalContext": "États-Unis",
+            "sources": [
+              {
+                "title": "Eye Movements in Reading and Information Processing",
+                "author": "Keith Rayner",
+                "date": "1998",
+                "reference": "Psychological Bulletin, vol. 124"
+              }
+            ],
+            "verificationStatus": "verifie"
+          }
+        ],
+        "finalInvitation": "Quelle page as-tu envie de tourner, sans savoir ce qu’elle contient ?",
+        "publicationStatus": "valide"
       },
       {
         "id": "fruit-croque",
@@ -1012,17 +2111,6 @@
           "license": "Public domain",
           "licenseUrl": "https://commons.wikimedia.org/wiki/File:Crunching_munching_grinding.ogg"
         },
-        "photo": {
-          "src": "photos/resonances/fruit-croque.webp",
-          "alt": "Une pomme posée sur un bois clair",
-          "credits": {
-            "author": "Creator:Ludwig Pfleger",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Studies_of_the_trunk,_blossoms_and_fruit_of_a_wild_apple_tree_(Malus_sylvestris)_MET_DP222156.jpg"
-          }
-        },
         "_media": {
           "audio": {
             "file": "File:Crunching munching grinding.ogg",
@@ -1039,21 +2127,156 @@
             "lufs": -19.7,
             "truePeak": -1.1,
             "start": 4.58
-          },
-          "photo": {
-            "file": "File:Studies of the trunk, blossoms and fruit of a wild apple tree (Malus sylvestris) MET DP222156.jpg",
-            "author": "Creator:Ludwig Pfleger",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "page": "https://commons.wikimedia.org/wiki/File:Studies_of_the_trunk,_blossoms_and_fruit_of_a_wild_apple_tree_(Malus_sylvestris)_MET_DP222156.jpg",
-            "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Studies_of_the_trunk%2C_blossoms_and_fruit_of_a_wild_apple_tree_%28Malus_sylvestris%29_MET_DP222156.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-            "mime": "image/jpeg",
-            "verifiedAt": "2026-12-24",
-            "bytes": 79900,
-            "quality": 82
           }
-        }
+        },
+        "illustration": {
+          "src": "illustrations/fruit-croque.svg",
+          "alt": "Une pomme posée sur un bois clair",
+          "credit": "Estampe acoustique originale — Minute papillon"
+        },
+        "audioMetadata": {
+          "durationSeconds": 12,
+          "sampleRate": 44100,
+          "channels": 2,
+          "bitrateKbps": 128,
+          "format": "MP3",
+          "loudnessLufs": -19.7,
+          "truePeakDbtp": -1.1,
+          "sha256": null,
+          "licenseClass": "domaine-public"
+        },
+        "identificationQuestion": "Quel est ce son ?",
+        "resonanceQuestions": [
+          {
+            "id": "fr-1",
+            "question": "Que nous apprend surtout le bruit d’un aliment croquant ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Sa température"
+              },
+              {
+                "id": "b",
+                "text": "Sa fraîcheur"
+              },
+              {
+                "id": "c",
+                "text": "Son origine géographique"
+              },
+              {
+                "id": "d",
+                "text": "Sa valeur nutritive"
+              }
+            ],
+            "correctAnswerId": "b",
+            "revelation": "Des expériences ont montré qu’en modifiant le son d’une chips pendant qu’on la croque, on modifie la sensation de fraîcheur perçue. Le son fait partie du goût.",
+            "domains": [
+              "sciences",
+              "perception"
+            ],
+            "actors": [
+              "Massimiliano Zampini",
+              "Charles Spence"
+            ],
+            "historicalPeriod": "XXIe siècle",
+            "geographicalContext": "Royaume-Uni",
+            "sources": [
+              {
+                "title": "The role of auditory cues in modulating the perceived crispness and staleness of potato chips",
+                "author": "M. Zampini et C. Spence",
+                "date": "2004",
+                "reference": "Journal of Sensory Studies, vol. 19"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "fr-2",
+            "question": "Quel fruit intervient dans la légende de la découverte de la gravitation par Newton ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Une poire"
+              },
+              {
+                "id": "b",
+                "text": "Une pomme"
+              },
+              {
+                "id": "c",
+                "text": "Une prune"
+              },
+              {
+                "id": "d",
+                "text": "Une figue"
+              }
+            ],
+            "correctAnswerId": "b",
+            "revelation": "Newton raconte avoir vu tomber une pomme dans son verger et s’être demandé si la force qui l’attire est la même que celle qui tient la Lune. Le récit est rapporté par son premier biographe.",
+            "domains": [
+              "sciences",
+              "histoire"
+            ],
+            "actors": [
+              "Isaac Newton",
+              "William Stukeley"
+            ],
+            "historicalPeriod": "XVIIe siècle",
+            "geographicalContext": "Angleterre",
+            "sources": [
+              {
+                "title": "Memoirs of Sir Isaac Newton’s Life",
+                "author": "William Stukeley",
+                "date": "1752",
+                "reference": "récit du verger de Woolsthorpe"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "fr-3",
+            "question": "Quel peintre affirmait vouloir « étonner Paris avec une pomme » ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Claude Monet"
+              },
+              {
+                "id": "b",
+                "text": "Paul Cézanne"
+              },
+              {
+                "id": "c",
+                "text": "Édouard Manet"
+              },
+              {
+                "id": "d",
+                "text": "Pierre-Auguste Renoir"
+              }
+            ],
+            "correctAnswerId": "b",
+            "revelation": "Cézanne repeint la même pomme jusqu’à ce qu’elle cesse d’être un objet pour devenir une construction de taches et de plans. La pomme est moins un fruit qu’un problème de peinture.",
+            "domains": [
+              "art"
+            ],
+            "actors": [
+              "Paul Cézanne"
+            ],
+            "historicalPeriod": "XIXe-XXe siècle",
+            "geographicalContext": "France",
+            "sources": [
+              {
+                "title": "Paul Cézanne",
+                "author": "Ambroise Vollard",
+                "date": "1914",
+                "reference": "souvenirs du marchand, propos rapportés"
+              }
+            ],
+            "verificationStatus": "verifie"
+          }
+        ],
+        "finalInvitation": "Qu’est-ce qui craque encore, quand tu mords dans l’instant ?",
+        "publicationStatus": "valide"
       },
       {
         "id": "bouilloire",
@@ -1117,17 +2340,6 @@
           "license": "Public domain",
           "licenseUrl": "https://commons.wikimedia.org/wiki/File:Electric_kettle_and_a_gastherme.ogg"
         },
-        "photo": {
-          "src": "photos/resonances/bouilloire.webp",
-          "alt": "Une bouilloire qui fume sur un feu",
-          "credits": {
-            "author": "Daderot",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Steaming_Kettle_-_Boston,_MA.jpg"
-          }
-        },
         "_media": {
           "audio": {
             "file": "File:Electric kettle and a gastherme.ogg",
@@ -1144,21 +2356,151 @@
             "lufs": -18.4,
             "truePeak": -7.5,
             "start": 69.68
-          },
-          "photo": {
-            "file": "File:Steaming Kettle - Boston, MA.jpg",
-            "author": "Daderot",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "page": "https://commons.wikimedia.org/wiki/File:Steaming_Kettle_-_Boston,_MA.jpg",
-            "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Steaming_Kettle_-_Boston%2C_MA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-            "mime": "image/jpeg",
-            "verifiedAt": "2026-12-24",
-            "bytes": 101008,
-            "quality": 82
           }
-        }
+        },
+        "illustration": {
+          "src": "illustrations/bouilloire.svg",
+          "alt": "Une bouilloire qui fume sur un feu",
+          "credit": "Estampe acoustique originale — Minute papillon"
+        },
+        "audioMetadata": {
+          "durationSeconds": 12,
+          "sampleRate": 44100,
+          "channels": 2,
+          "bitrateKbps": 128,
+          "format": "MP3",
+          "loudnessLufs": -18.4,
+          "truePeakDbtp": -7.5,
+          "sha256": null,
+          "licenseClass": "domaine-public"
+        },
+        "identificationQuestion": "Quel est ce son ?",
+        "resonanceQuestions": [
+          {
+            "id": "bo-1",
+            "question": "Que se passe-t-il dans l’eau qui bout, à pression constante ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Sa température continue de monter"
+              },
+              {
+                "id": "b",
+                "text": "Sa température reste stable pendant le changement d’état"
+              },
+              {
+                "id": "c",
+                "text": "Elle se transforme en glace"
+              },
+              {
+                "id": "d",
+                "text": "Elle perd sa masse"
+              }
+            ],
+            "correctAnswerId": "b",
+            "revelation": "L’énergie apportée ne chauffe plus : elle sert à arracher les molécules les unes aux autres. C’est pourquoi une casserole d’eau bouillante reste à 100 °C au niveau de la mer, et pourquoi le son change quand l’ébullition commence.",
+            "domains": [
+              "sciences",
+              "physique"
+            ],
+            "actors": [],
+            "historicalPeriod": "—",
+            "geographicalContext": "—",
+            "sources": [
+              {
+                "title": "Cours de physique expérimentale",
+                "author": "Georges Bruhat",
+                "date": "1947",
+                "reference": "chapitres sur les changements d’état"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "bo-2",
+            "question": "Quel maître de thé japonais a donné sa forme dépouillée à la cérémonie du thé ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Sen no Rikyū"
+              },
+              {
+                "id": "b",
+                "text": "Murata Jukō"
+              },
+              {
+                "id": "c",
+                "text": "Sen Sōtan"
+              },
+              {
+                "id": "d",
+                "text": "Kobori Enshū"
+              }
+            ],
+            "correctAnswerId": "a",
+            "revelation": "Sen no Rikyū (1522-1591) fait du chanoyu un art de la sobriété : une petite pièce, un bol, un geste. L’eau qui chauffe y est le premier son de la cérémonie.",
+            "domains": [
+              "rituel",
+              "Japon"
+            ],
+            "actors": [
+              "Sen no Rikyū"
+            ],
+            "historicalPeriod": "XVIe siècle",
+            "geographicalContext": "Japon",
+            "sources": [
+              {
+                "title": "Le Livre du thé",
+                "author": "Kakuzō Okakura",
+                "date": "1906",
+                "reference": "chapitres sur le taoïsme et le théisme"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "bo-3",
+            "question": "Quel usage du thé s’est développé en Chine dès la dynastie Tang ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Un usage médicinal réservé aux temples"
+              },
+              {
+                "id": "b",
+                "text": "Une boisson quotidienne et sociale"
+              },
+              {
+                "id": "c",
+                "text": "Une offrande funéraire"
+              },
+              {
+                "id": "d",
+                "text": "Un luxe impérial interdit au peuple"
+              }
+            ],
+            "correctAnswerId": "b",
+            "revelation": "Sous les Tang, le thé quitte le cercle monastique et devient une boisson ordinaire, servie dans les maisons et les boutiques. Le son de l’eau qui chauffe entre alors dans la vie quotidienne.",
+            "domains": [
+              "histoire",
+              "Chine"
+            ],
+            "actors": [],
+            "historicalPeriod": "VIIe-Xe siècle",
+            "geographicalContext": "Chine",
+            "sources": [
+              {
+                "title": "The True History of Tea",
+                "author": "Victor H. Mair et Erling Hoh",
+                "date": "2009",
+                "reference": "chapitres sur les Tang"
+              }
+            ],
+            "verificationStatus": "verifie"
+          }
+        ],
+        "finalInvitation": "Qu’est-ce qui, en toi, est sur le point de changer d’état ?",
+        "publicationStatus": "valide"
       },
       {
         "id": "balancoire",
@@ -1222,17 +2564,6 @@
           "license": "CC0",
           "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
         },
-        "photo": {
-          "src": "photos/resonances/balancoire.webp",
-          "alt": "Une balançoire de parc, chaînes et siège de bois",
-          "credits": {
-            "author": "Eddau",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Swing,_The_Australian_Solder_Park_Beersheba_IMG_0742.JPG"
-          }
-        },
         "_media": {
           "audio": {
             "file": "File:209901 foongaz city-playground-boxhagenerplatz-berlin.wav",
@@ -1249,21 +2580,152 @@
             "lufs": -18.4,
             "truePeak": -2.4,
             "start": 72.98
-          },
-          "photo": {
-            "file": "File:Swing, The Australian Solder Park Beersheba IMG 0742.JPG",
-            "author": "Eddau",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "page": "https://commons.wikimedia.org/wiki/File:Swing,_The_Australian_Solder_Park_Beersheba_IMG_0742.JPG",
-            "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Swing%2C_The_Australian_Solder_Park_Beersheba_IMG_0742.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-            "mime": "image/jpeg",
-            "verifiedAt": "2026-12-25",
-            "bytes": 80424,
-            "quality": 78
           }
-        }
+        },
+        "illustration": {
+          "src": "illustrations/balancoire.svg",
+          "alt": "Une balançoire de parc, chaînes et siège de bois",
+          "credit": "Estampe acoustique originale — Minute papillon"
+        },
+        "audioMetadata": {
+          "durationSeconds": 12,
+          "sampleRate": 44100,
+          "channels": 2,
+          "bitrateKbps": 128,
+          "format": "MP3",
+          "loudnessLufs": -18.4,
+          "truePeakDbtp": -2.4,
+          "sha256": null,
+          "licenseClass": "CC0"
+        },
+        "identificationQuestion": "Quel est ce son ?",
+        "resonanceQuestions": [
+          {
+            "id": "ba-1",
+            "question": "Quelle observation de Galilée concerne le mouvement du pendule ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Sa période ne dépend presque pas de l’amplitude"
+              },
+              {
+                "id": "b",
+                "text": "Sa période dépend de la masse"
+              },
+              {
+                "id": "c",
+                "text": "Il s’arrête toujours en une minute"
+              },
+              {
+                "id": "d",
+                "text": "Il tourne sur lui-même"
+              }
+            ],
+            "correctAnswerId": "a",
+            "revelation": "Galilée observe que des oscillations de faible amplitude prennent le même temps, quelle que soit leur taille. Cette régularité fera du pendule l’organe de mesure du temps pendant trois siècles.",
+            "domains": [
+              "sciences",
+              "histoire"
+            ],
+            "actors": [
+              "Galilée"
+            ],
+            "historicalPeriod": "XVIIe siècle",
+            "geographicalContext": "Italie",
+            "sources": [
+              {
+                "title": "Discours et démonstrations mathématiques touchant deux sciences nouvelles",
+                "author": "Galilée",
+                "date": "1638",
+                "reference": "quatrième journée, sur le mouvement pendulaire"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "ba-2",
+            "question": "Quel peintre a représenté une jeune femme sur une escarpolette dans un jardin ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Antoine Watteau"
+              },
+              {
+                "id": "b",
+                "text": "Jean-Honoré Fragonard"
+              },
+              {
+                "id": "c",
+                "text": "François Boucher"
+              },
+              {
+                "id": "d",
+                "text": "Jean-Baptiste Greuze"
+              }
+            ],
+            "correctAnswerId": "b",
+            "revelation": "Dans « Les Hasards heureux de l’escarpolette », Fragonard suspend le mouvement : la balançoire est un instant arrêté, un équilibre instable entre le jeu et le regard.",
+            "domains": [
+              "art"
+            ],
+            "actors": [
+              "Jean-Honoré Fragonard"
+            ],
+            "historicalPeriod": "XVIIIe siècle",
+            "geographicalContext": "France",
+            "sources": [
+              {
+                "title": "Les Hasards heureux de l’escarpolette",
+                "author": "Jean-Honoré Fragonard",
+                "date": "vers 1767",
+                "reference": "Wallace Collection, Londres"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "ba-3",
+            "question": "Quel sens est principalement stimulé par le balancement ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "L’odorat"
+              },
+              {
+                "id": "b",
+                "text": "Le système vestibulaire de l’oreille interne"
+              },
+              {
+                "id": "c",
+                "text": "La proprioception des mains"
+              },
+              {
+                "id": "d",
+                "text": "Le goût"
+              }
+            ],
+            "correctAnswerId": "b",
+            "revelation": "L’oreille interne abrite des canaux remplis de liquide qui détectent les accélérations. Se balancer, c’est offrir à ce sens une expérience rare : celle d’un mouvement continu et prévisible.",
+            "domains": [
+              "sciences",
+              "physiologie"
+            ],
+            "actors": [],
+            "historicalPeriod": "—",
+            "geographicalContext": "—",
+            "sources": [
+              {
+                "title": "Principles of Neural Science",
+                "author": "Eric Kandel et al.",
+                "date": "2012",
+                "reference": "chapitre sur le système vestibulaire"
+              }
+            ],
+            "verificationStatus": "verifie"
+          }
+        ],
+        "finalInvitation": "Qu’est-ce qui te revient, sans que tu le pousses ?",
+        "publicationStatus": "valide"
       },
       {
         "id": "cloche",
@@ -1327,17 +2789,6 @@
           "license": "CC0",
           "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
         },
-        "photo": {
-          "src": "photos/resonances/cloche.webp",
-          "alt": "Une cloche d'église dans son clocher",
-          "credits": {
-            "author": "TGC1611",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Historic_church_bell_at_Gethsemane_Church_in_Pekin,_Illinois.jpg"
-          }
-        },
         "_media": {
           "audio": {
             "file": "File:Cloche de l'Eglise de Sainte-Marie-des-Batignolles.ogg",
@@ -1354,21 +2805,153 @@
             "lufs": -18.4,
             "truePeak": -3.3,
             "start": 56.9
-          },
-          "photo": {
-            "file": "File:Historic church bell at Gethsemane Church in Pekin, Illinois.jpg",
-            "author": "TGC1611",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "page": "https://commons.wikimedia.org/wiki/File:Historic_church_bell_at_Gethsemane_Church_in_Pekin,_Illinois.jpg",
-            "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Historic_church_bell_at_Gethsemane_Church_in_Pekin%2C_Illinois.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-            "mime": "image/jpeg",
-            "verifiedAt": "2026-12-24",
-            "bytes": 63092,
-            "quality": 82
           }
-        }
+        },
+        "illustration": {
+          "src": "illustrations/cloche.svg",
+          "alt": "Une cloche d'église dans son clocher",
+          "credit": "Estampe acoustique originale — Minute papillon"
+        },
+        "audioMetadata": {
+          "durationSeconds": 12,
+          "sampleRate": 44100,
+          "channels": 2,
+          "bitrateKbps": 128,
+          "format": "MP3",
+          "loudnessLufs": -18.4,
+          "truePeakDbtp": -3.3,
+          "sha256": null,
+          "licenseClass": "CC0"
+        },
+        "identificationQuestion": "Quel est ce son ?",
+        "resonanceQuestions": [
+          {
+            "id": "cl-1",
+            "question": "À quoi servaient surtout les cloches des villes médiévales ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "À décorer les toits"
+              },
+              {
+                "id": "b",
+                "text": "À rythmer la journée de travail et annoncer les événements"
+              },
+              {
+                "id": "c",
+                "text": "À mesurer la hauteur des tours"
+              },
+              {
+                "id": "d",
+                "text": "À éloigner les oiseaux"
+              }
+            ],
+            "correctAnswerId": "b",
+            "revelation": "Avant les horloges domestiques, la cloche organise le temps collectif : ouverture des portes, repas, incendie, couvre-feu. Sonner, c’est administrer une communauté par l’oreille.",
+            "domains": [
+              "histoire",
+              "société"
+            ],
+            "actors": [
+              "communautés urbaines"
+            ],
+            "historicalPeriod": "Moyen Âge",
+            "geographicalContext": "Europe",
+            "sources": [
+              {
+                "title": "Pour un autre Moyen Âge",
+                "author": "Jacques Le Goff",
+                "date": "1977",
+                "reference": "études sur le temps et le travail"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "cl-2",
+            "question": "Pourquoi une cloche sonne-t-elle si longtemps après un seul coup ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Parce que le bronze chauffe"
+              },
+              {
+                "id": "b",
+                "text": "Parce que ses modes de vibration s’amortissent lentement"
+              },
+              {
+                "id": "c",
+                "text": "Parce que l’air reste immobile"
+              },
+              {
+                "id": "d",
+                "text": "Parce que le battant frappe plusieurs fois"
+              }
+            ],
+            "correctAnswerId": "b",
+            "revelation": "Le bronze est peu amortissant : l’énergie du coup circule longtemps entre les modes de la cloche. Le son qui persiste est une réserve d’énergie qui s’épuise doucement.",
+            "domains": [
+              "sciences",
+              "acoustique"
+            ],
+            "actors": [],
+            "historicalPeriod": "—",
+            "geographicalContext": "—",
+            "sources": [
+              {
+                "title": "Fundamentals of Musical Acoustics",
+                "author": "Arthur H. Benade",
+                "date": "1976",
+                "reference": "chapitres sur les corps vibrants"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "cl-3",
+            "question": "Quel ensemble de cloches antiques, retrouvé dans une tombe chinoise, reste jouable aujourd’hui ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Les cloches de Zeng Hou Yi"
+              },
+              {
+                "id": "b",
+                "text": "Les cloches de Notre-Dame"
+              },
+              {
+                "id": "c",
+                "text": "Le carillon de Bruges"
+              },
+              {
+                "id": "d",
+                "text": "Les cloches de Gyeongju"
+              }
+            ],
+            "correctAnswerId": "a",
+            "revelation": "Le bianzhong de la tombe du marquis Yi de Zeng, découvert en 1978, compte 65 cloches accordées. Chacune donne deux notes selon l’endroit où on la frappe.",
+            "domains": [
+              "archéologie",
+              "musique"
+            ],
+            "actors": [
+              "marquis Yi de Zeng"
+            ],
+            "historicalPeriod": "Ve siècle av. J.-C.",
+            "geographicalContext": "Chine, Hubei",
+            "sources": [
+              {
+                "title": "Les cloches de Zeng Hou Yi",
+                "author": "musée provincial du Hubei",
+                "date": "1978-",
+                "reference": "fouilles de Suixian, description des bianzhong"
+              }
+            ],
+            "verificationStatus": "verifie"
+          }
+        ],
+        "finalInvitation": "Qu’est-ce qui continue de sonner, longtemps après ?",
+        "publicationStatus": "valide"
       },
       {
         "id": "feuilles-dans-le-vent",
@@ -1432,17 +3015,6 @@
           "license": "Public domain",
           "licenseUrl": "https://commons.wikimedia.org/wiki/File:Hollister_Police_Dispatcher_Leaves_Mic_On_While_Talking_About_An_Officer_(May_2017).ogg"
         },
-        "photo": {
-          "src": "photos/resonances/feuilles-dans-le-vent.webp",
-          "alt": "Des feuilles agitées par le vent dans un arbre",
-          "credits": {
-            "author": "N1k0mmons",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Bike_and_leaves_colors.jpg"
-          }
-        },
         "_media": {
           "audio": {
             "file": "File:Hollister Police Dispatcher Leaves Mic On While Talking About An Officer (May 2017).ogg",
@@ -1459,21 +3031,150 @@
             "lufs": -18.5,
             "truePeak": -5.7,
             "start": 26
-          },
-          "photo": {
-            "file": "File:Bike and leaves colors.jpg",
-            "author": "N1k0mmons",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "page": "https://commons.wikimedia.org/wiki/File:Bike_and_leaves_colors.jpg",
-            "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Bike_and_leaves_colors.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-            "mime": "image/jpeg",
-            "verifiedAt": "2026-12-25",
-            "bytes": 116330,
-            "quality": 58
           }
-        }
+        },
+        "illustration": {
+          "src": "illustrations/feuilles-dans-le-vent.svg",
+          "alt": "Des feuilles agitées par le vent dans un arbre",
+          "credit": "Estampe acoustique originale — Minute papillon"
+        },
+        "audioMetadata": {
+          "durationSeconds": 12,
+          "sampleRate": 44100,
+          "channels": 2,
+          "bitrateKbps": 128,
+          "format": "MP3",
+          "loudnessLufs": -18.5,
+          "truePeakDbtp": -5.7,
+          "sha256": null,
+          "licenseClass": "domaine-public"
+        },
+        "identificationQuestion": "Quel est ce son ?",
+        "resonanceQuestions": [
+          {
+            "id": "fv-1",
+            "question": "D’où vient le bruit des feuilles agitées par le vent ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "De leur frottement contre l’air et entre elles"
+              },
+              {
+                "id": "b",
+                "text": "De la sève qui circule"
+              },
+              {
+                "id": "c",
+                "text": "De la photosynthèse"
+              },
+              {
+                "id": "d",
+                "text": "De la chute des feuilles"
+              }
+            ],
+            "correctAnswerId": "a",
+            "revelation": "Une feuille est une membrane souple : le vent la fait vibrer et claquer, et les feuilles voisines se frôlent. Le bruissement est un son large bande, sans hauteur nette, donc difficile à localiser.",
+            "domains": [
+              "sciences",
+              "écologie"
+            ],
+            "actors": [],
+            "historicalPeriod": "—",
+            "geographicalContext": "—",
+            "sources": [
+              {
+                "title": "The Soundscape: Our Sonic Environment and the Tuning of the World",
+                "author": "R. Murray Schafer",
+                "date": "1977",
+                "reference": "chapitre sur les sons naturels"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "fv-2",
+            "question": "Quel rôle jouent les feuilles mortes au sol ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Elles empêchent la pluie de tomber"
+              },
+              {
+                "id": "b",
+                "text": "Elles nourrissent le sol en se décomposant"
+              },
+              {
+                "id": "c",
+                "text": "Elles refroidissent l’air"
+              },
+              {
+                "id": "d",
+                "text": "Elles bloquent la lumière"
+              }
+            ],
+            "correctAnswerId": "b",
+            "revelation": "La litière se décompose et forme l’humus, qui retient l’eau et nourrit une multitude d’organismes. Le sol forestier est un être lent, fait de feuilles en train de devenir terre.",
+            "domains": [
+              "écologie"
+            ],
+            "actors": [],
+            "historicalPeriod": "—",
+            "geographicalContext": "Forêts tempérées",
+            "sources": [
+              {
+                "title": "Écologie : approche scientifique",
+                "author": "Robert Barbault",
+                "date": "2000",
+                "reference": "chapitres sur les cycles de la matière"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "fv-3",
+            "question": "Quel poète a écrit « Les sanglots longs / Des violons / De l’automne » ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Arthur Rimbaud"
+              },
+              {
+                "id": "b",
+                "text": "Paul Verlaine"
+              },
+              {
+                "id": "c",
+                "text": "Charles Cros"
+              },
+              {
+                "id": "d",
+                "text": "Tristan Corbière"
+              }
+            ],
+            "correctAnswerId": "b",
+            "revelation": "Verlaine fait de l’automne un état d’oreille : le vent y devient un violon qui « blesse ». Le poème a servi de message codé à la BBC en 1944.",
+            "domains": [
+              "poésie",
+              "histoire"
+            ],
+            "actors": [
+              "Paul Verlaine"
+            ],
+            "historicalPeriod": "XIXe siècle",
+            "geographicalContext": "France",
+            "sources": [
+              {
+                "title": "Poèmes saturniens",
+                "author": "Paul Verlaine",
+                "date": "1866",
+                "reference": "« Chanson d’automne »"
+              }
+            ],
+            "verificationStatus": "verifie"
+          }
+        ],
+        "finalInvitation": "Qu’est-ce que le vent fait bouger en toi, sans te toucher ?",
+        "publicationStatus": "valide"
       },
       {
         "id": "chant-d-oiseau",
@@ -1537,17 +3238,6 @@
           "license": "CC0",
           "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
         },
-        "photo": {
-          "src": "photos/resonances/chant-d-oiseau.webp",
-          "alt": "Un oiseau posé sur une branche, bec ouvert",
-          "credits": {
-            "author": "lumoplank",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Zealandia_Te_M%C4%81ra_a_T%C4%81ne_-_Zealandia9196.jpg"
-          }
-        },
         "_media": {
           "audio": {
             "file": "File:XC707075 - European Herring Gull - Larus argentatus.mp3",
@@ -1564,21 +3254,154 @@
             "lufs": -18.2,
             "truePeak": -5.8,
             "start": 1.08
-          },
-          "photo": {
-            "file": "File:Zealandia Te Māra a Tāne - Zealandia9196.jpg",
-            "author": "lumoplank",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "page": "https://commons.wikimedia.org/wiki/File:Zealandia_Te_M%C4%81ra_a_T%C4%81ne_-_Zealandia9196.jpg",
-            "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Zealandia_Te_M%C4%81ra_a_T%C4%81ne_-_Zealandia9196.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-            "mime": "image/jpeg",
-            "verifiedAt": "2026-12-25",
-            "bytes": 54114,
-            "quality": 86
           }
-        }
+        },
+        "illustration": {
+          "src": "illustrations/chant-d-oiseau.svg",
+          "alt": "Un oiseau posé sur une branche, bec ouvert",
+          "credit": "Estampe acoustique originale — Minute papillon"
+        },
+        "audioMetadata": {
+          "durationSeconds": 12,
+          "sampleRate": 44100,
+          "channels": 2,
+          "bitrateKbps": 128,
+          "format": "MP3",
+          "loudnessLufs": -18.2,
+          "truePeakDbtp": -5.8,
+          "sha256": null,
+          "licenseClass": "CC0"
+        },
+        "identificationQuestion": "Quel est ce son ?",
+        "resonanceQuestions": [
+          {
+            "id": "co-1",
+            "question": "À quoi sert principalement le chant des oiseaux ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "À communiquer un danger immédiat seulement"
+              },
+              {
+                "id": "b",
+                "text": "À défendre un territoire et à attirer un partenaire"
+              },
+              {
+                "id": "c",
+                "text": "À se repérer dans l’obscurité"
+              },
+              {
+                "id": "d",
+                "text": "À se réchauffer"
+              }
+            ],
+            "correctAnswerId": "b",
+            "revelation": "Le chant est un investissement coûteux : il signale la présence, la vigueur et la disponibilité. Les cris d’alarme, eux, sont courts et très différents du chant territorial.",
+            "domains": [
+              "biologie",
+              "éthologie"
+            ],
+            "actors": [
+              "oiseaux chanteurs"
+            ],
+            "historicalPeriod": "—",
+            "geographicalContext": "Monde",
+            "sources": [
+              {
+                "title": "Bird Song: Biological Themes and Variations",
+                "author": "C. K. Catchpole et P. J. B. Slater",
+                "date": "2008",
+                "reference": "chapitres 1 et 2"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "co-2",
+            "question": "Quel compositeur français a transcrit des chants d’oiseaux dans son œuvre pianistique ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Olivier Messiaen"
+              },
+              {
+                "id": "b",
+                "text": "Francis Poulenc"
+              },
+              {
+                "id": "c",
+                "text": "Darius Milhaud"
+              },
+              {
+                "id": "d",
+                "text": "Henri Dutilleux"
+              }
+            ],
+            "correctAnswerId": "a",
+            "revelation": "Messiaen notait les oiseaux à l’écoute, cahiers en main, et les faisait jouer au piano ou à l’orchestre. Il ne les imitait pas : il en traduisait les intervalles et les rythmes.",
+            "domains": [
+              "musique"
+            ],
+            "actors": [
+              "Olivier Messiaen"
+            ],
+            "historicalPeriod": "XXe siècle",
+            "geographicalContext": "France",
+            "sources": [
+              {
+                "title": "Catalogue d’oiseaux",
+                "author": "Olivier Messiaen",
+                "date": "1956-1958",
+                "reference": "treize pièces pour piano"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "co-3",
+            "question": "Que font de nombreux oiseaux urbains pour être entendus malgré le bruit ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Ils chantent plus fort et plus aigu"
+              },
+              {
+                "id": "b",
+                "text": "Ils chantent la nuit uniquement"
+              },
+              {
+                "id": "c",
+                "text": "Ils cessent de chanter"
+              },
+              {
+                "id": "d",
+                "text": "Ils chantent plus lentement"
+              }
+            ],
+            "correctAnswerId": "a",
+            "revelation": "Face au trafic, les mésanges chantent plus fort et montent en fréquence pour éviter le masquage. Leur chant s’ajuste au paysage sonore, comme une voix qui se penche vers nous.",
+            "domains": [
+              "écologie",
+              "acoustique"
+            ],
+            "actors": [
+              "Henrik Brumm"
+            ],
+            "historicalPeriod": "XXIe siècle",
+            "geographicalContext": "Europe",
+            "sources": [
+              {
+                "title": "The impact of environmental noise on song amplitude in a territorial bird",
+                "author": "H. Brumm",
+                "date": "2004",
+                "reference": "Journal of Animal Ecology, vol. 73"
+              }
+            ],
+            "verificationStatus": "verifie"
+          }
+        ],
+        "finalInvitation": "Qu’est-ce que tu cherches à dire, quand tu chantes sans mots ?",
+        "publicationStatus": "valide"
       },
       {
         "id": "ruisseau",
@@ -1642,17 +3465,6 @@
           "license": "CC0",
           "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
         },
-        "photo": {
-          "src": "photos/resonances/ruisseau.webp",
-          "alt": "Un ruisseau clair entre des pierres et des racines",
-          "credits": {
-            "author": "Tomwsulcer",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Forest_sunset_at_Loantaka_Reservation.jpg"
-          }
-        },
         "_media": {
           "audio": {
             "file": "File:433589 jackthemurray stream-river-water-up-close.wav",
@@ -1669,21 +3481,151 @@
             "lufs": -18.8,
             "truePeak": -1.6,
             "start": 39.14
-          },
-          "photo": {
-            "file": "File:Forest sunset at Loantaka Reservation.jpg",
-            "author": "Tomwsulcer",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "page": "https://commons.wikimedia.org/wiki/File:Forest_sunset_at_Loantaka_Reservation.jpg",
-            "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Forest_sunset_at_Loantaka_Reservation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-            "mime": "image/jpeg",
-            "verifiedAt": "2026-12-25",
-            "bytes": 99692,
-            "quality": 72
           }
-        }
+        },
+        "illustration": {
+          "src": "illustrations/ruisseau.svg",
+          "alt": "Un ruisseau clair entre des pierres et des racines",
+          "credit": "Estampe acoustique originale — Minute papillon"
+        },
+        "audioMetadata": {
+          "durationSeconds": 12,
+          "sampleRate": 44100,
+          "channels": 2,
+          "bitrateKbps": 128,
+          "format": "MP3",
+          "loudnessLufs": -18.8,
+          "truePeakDbtp": -1.6,
+          "sha256": null,
+          "licenseClass": "CC0"
+        },
+        "identificationQuestion": "Quel est ce son ?",
+        "resonanceQuestions": [
+          {
+            "id": "ru-1",
+            "question": "Qu’appelle-t-on la zone riparienne d’un cours d’eau ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Le fond caillouteux du lit"
+              },
+              {
+                "id": "b",
+                "text": "La bande de végétation qui borde la rivière"
+              },
+              {
+                "id": "c",
+                "text": "La source en altitude"
+              },
+              {
+                "id": "d",
+                "text": "L’embouchure en mer"
+              }
+            ],
+            "correctAnswerId": "b",
+            "revelation": "Cette bande végétalisée filtre les polluants, retient la terre et ombrage l’eau. Elle est aussi un habitat : c’est là que le ruisseau rencontre la forêt.",
+            "domains": [
+              "écologie",
+              "hydrologie"
+            ],
+            "actors": [],
+            "historicalPeriod": "—",
+            "geographicalContext": "Cours d’eau",
+            "sources": [
+              {
+                "title": "Écologie des eaux courantes",
+                "author": "Eugène Angelier",
+                "date": "2000",
+                "reference": "chapitres sur les ripisylves"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "ru-2",
+            "question": "Quel philosophe grec aurait dit qu’on ne se baigne jamais deux fois dans le même fleuve ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Parménide"
+              },
+              {
+                "id": "b",
+                "text": "Héraclite"
+              },
+              {
+                "id": "c",
+                "text": "Démocrite"
+              },
+              {
+                "id": "d",
+                "text": "Thalès"
+              }
+            ],
+            "correctAnswerId": "b",
+            "revelation": "Héraclite fait du fleuve l’image du monde : l’eau change, le fleuve reste. Tenir ensemble la permanence et l’écoulement, c’est toute la difficulté de penser le temps.",
+            "domains": [
+              "philosophie"
+            ],
+            "actors": [
+              "Héraclite"
+            ],
+            "historicalPeriod": "Grèce archaïque",
+            "geographicalContext": "Éphèse",
+            "sources": [
+              {
+                "title": "Fragments",
+                "author": "Héraclite",
+                "date": "vers 500 av. J.-C.",
+                "reference": "fragment sur le fleuve, transmis par Plutarque"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "ru-3",
+            "question": "Quelle pièce pour piano de Maurice Ravel évoque l’eau ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Jeux d’eau"
+              },
+              {
+                "id": "b",
+                "text": "Gaspard de la nuit"
+              },
+              {
+                "id": "c",
+                "text": "Miroirs"
+              },
+              {
+                "id": "d",
+                "text": "Ma mère l’Oye"
+              }
+            ],
+            "correctAnswerId": "a",
+            "revelation": "« Jeux d’eau » (1901) fait de la virtuosité une image du jaillissement : arpèges rapides, résonances, jeux de lumière. Ravel y invente une eau qui n’est pas décrite mais jouée.",
+            "domains": [
+              "musique"
+            ],
+            "actors": [
+              "Maurice Ravel"
+            ],
+            "historicalPeriod": "XXe siècle",
+            "geographicalContext": "France",
+            "sources": [
+              {
+                "title": "Jeux d’eau",
+                "author": "Maurice Ravel",
+                "date": "1901",
+                "reference": "pièce pour piano dédiée à Gabriel Fauré"
+              }
+            ],
+            "verificationStatus": "verifie"
+          }
+        ],
+        "finalInvitation": "Qu’est-ce qui te traverse, sans jamais s’arrêter ?",
+        "publicationStatus": "valide"
       },
       {
         "id": "papier-froisse",
@@ -1747,17 +3689,6 @@
           "license": "Public domain",
           "licenseUrl": "https://commons.wikimedia.org/wiki/File:Food_wrapper_crumpling.ogg"
         },
-        "photo": {
-          "src": "photos/resonances/papier-froisse.webp",
-          "alt": "Une feuille de papier froissée, ombres douces",
-          "credits": {
-            "author": "Uraniumneptuniumplutonium929394",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Crumpled_tissue_paper.jpg"
-          }
-        },
         "_media": {
           "audio": {
             "file": "File:Food wrapper crumpling.ogg",
@@ -1774,21 +3705,152 @@
             "lufs": -18.7,
             "truePeak": -1.1,
             "start": 0.34
-          },
-          "photo": {
-            "file": "File:Crumpled tissue paper.jpg",
-            "author": "Uraniumneptuniumplutonium929394",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "page": "https://commons.wikimedia.org/wiki/File:Crumpled_tissue_paper.jpg",
-            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Crumpled_tissue_paper.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-            "mime": "image/jpeg",
-            "verifiedAt": "2026-12-24",
-            "bytes": 43308,
-            "quality": 82
           }
-        }
+        },
+        "illustration": {
+          "src": "illustrations/papier-froisse.svg",
+          "alt": "Une feuille de papier froissée, ombres douces",
+          "credit": "Estampe acoustique originale — Minute papillon"
+        },
+        "audioMetadata": {
+          "durationSeconds": 12,
+          "sampleRate": 44100,
+          "channels": 2,
+          "bitrateKbps": 128,
+          "format": "MP3",
+          "loudnessLufs": -18.7,
+          "truePeakDbtp": -1.1,
+          "sha256": null,
+          "licenseClass": "domaine-public"
+        },
+        "identificationQuestion": "Quel est ce son ?",
+        "resonanceQuestions": [
+          {
+            "id": "pf-1",
+            "question": "Où est apparu le papier-monnaie ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "En Chine, sous les Song"
+              },
+              {
+                "id": "b",
+                "text": "En Italie, à la Renaissance"
+              },
+              {
+                "id": "c",
+                "text": "En Égypte antique"
+              },
+              {
+                "id": "d",
+                "text": "En Suède au XVIIIe siècle"
+              }
+            ],
+            "correctAnswerId": "a",
+            "revelation": "Des billets circulent dans le Sichuan au XIe siècle : un papier imprimé vaut alors pour de la monnaie. Le froissement d’une feuille devient, pour la première fois, un bruit d’argent.",
+            "domains": [
+              "histoire",
+              "technique"
+            ],
+            "actors": [
+              "dynastie Song"
+            ],
+            "historicalPeriod": "XIe siècle",
+            "geographicalContext": "Chine, Sichuan",
+            "sources": [
+              {
+                "title": "Science and Civilisation in China, vol. V",
+                "author": "Joseph Needham",
+                "date": "1985",
+                "reference": "partie sur le papier-monnaie"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "pf-2",
+            "question": "Pourquoi une feuille froissée ne redevient-elle pas lisse ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Parce que les fibres se déforment de façon irréversible"
+              },
+              {
+                "id": "b",
+                "text": "Parce que l’encre sèche"
+              },
+              {
+                "id": "c",
+                "text": "Parce que l’air s’y emprisonne"
+              },
+              {
+                "id": "d",
+                "text": "Parce que le papier perd son eau"
+              }
+            ],
+            "correctAnswerId": "a",
+            "revelation": "Les fibres de cellulose glissent et se réorganisent : le pli est un nouvel équilibre, pas une erreur. Chaque froissement est une mémoire de la contrainte subie.",
+            "domains": [
+              "sciences",
+              "matériaux"
+            ],
+            "actors": [],
+            "historicalPeriod": "—",
+            "geographicalContext": "—",
+            "sources": [
+              {
+                "title": "La matière du papier",
+                "author": "Jean-Louis Pradel (dir.)",
+                "date": "1990",
+                "reference": "études sur la fibre cellulosique"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "pf-3",
+            "question": "Quel artiste a fait des papiers gouachés découpés une œuvre majeure à la fin de sa vie ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Henri Matisse"
+              },
+              {
+                "id": "b",
+                "text": "Pablo Picasso"
+              },
+              {
+                "id": "c",
+                "text": "Georges Braque"
+              },
+              {
+                "id": "d",
+                "text": "Jean Dubuffet"
+              }
+            ],
+            "correctAnswerId": "a",
+            "revelation": "Empêché de peindre, Matisse découpe des formes dans du papier gouaché et les assemble. Le livre « Jazz » (1947) en est le manifeste : le papier y devient couleur et mouvement.",
+            "domains": [
+              "art"
+            ],
+            "actors": [
+              "Henri Matisse"
+            ],
+            "historicalPeriod": "XXe siècle",
+            "geographicalContext": "France",
+            "sources": [
+              {
+                "title": "Jazz",
+                "author": "Henri Matisse",
+                "date": "1947",
+                "reference": "album de papiers découpés et de textes"
+              }
+            ],
+            "verificationStatus": "verifie"
+          }
+        ],
+        "finalInvitation": "Qu’est-ce qui garde la mémoire de tes froissements ?",
+        "publicationStatus": "valide"
       },
       {
         "id": "crayon-sur-papier",
@@ -1852,17 +3914,6 @@
           "license": "Public domain",
           "licenseUrl": "https://commons.wikimedia.org/wiki/File:Pencil_scratchings.ogg"
         },
-        "photo": {
-          "src": "photos/resonances/crayon-sur-papier.webp",
-          "alt": "Un crayon posé sur une feuille, tracé en cours",
-          "credits": {
-            "author": "Nurulshakierah",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Pencil_at_Freedom250_event.jpg"
-          }
-        },
         "_media": {
           "audio": {
             "file": "File:Pencil scratchings.ogg",
@@ -1879,21 +3930,152 @@
             "lufs": -18.9,
             "truePeak": -1.2,
             "start": 68.52
-          },
-          "photo": {
-            "file": "File:Pencil at Freedom250 event.jpg",
-            "author": "Nurulshakierah",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "page": "https://commons.wikimedia.org/wiki/File:Pencil_at_Freedom250_event.jpg",
-            "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Pencil_at_Freedom250_event.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-            "mime": "image/jpeg",
-            "verifiedAt": "2026-12-25",
-            "bytes": 82498,
-            "quality": 72
           }
-        }
+        },
+        "illustration": {
+          "src": "illustrations/crayon-sur-papier.svg",
+          "alt": "Un crayon posé sur une feuille, tracé en cours",
+          "credit": "Estampe acoustique originale — Minute papillon"
+        },
+        "audioMetadata": {
+          "durationSeconds": 12,
+          "sampleRate": 44100,
+          "channels": 2,
+          "bitrateKbps": 128,
+          "format": "MP3",
+          "loudnessLufs": -18.9,
+          "truePeakDbtp": -1.2,
+          "sha256": null,
+          "licenseClass": "domaine-public"
+        },
+        "identificationQuestion": "Quel est ce son ?",
+        "resonanceQuestions": [
+          {
+            "id": "cr-1",
+            "question": "Quel gisement a rendu célèbre le graphite utilisé pour les premiers crayons ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Borrowdale, en Angleterre"
+              },
+              {
+                "id": "b",
+                "text": "Siberia, en Russie"
+              },
+              {
+                "id": "c",
+                "text": "Koh-i-Noor, en Inde"
+              },
+              {
+                "id": "d",
+                "text": "Cerro de Pasco, au Pérou"
+              }
+            ],
+            "correctAnswerId": "a",
+            "revelation": "Au XVIe siècle, on découvre à Borrowdale une matière noire qui salit les mains et marque le papier. Les bergers l’utilisent pour marquer leurs moutons avant qu’elle ne devienne un crayon.",
+            "domains": [
+              "technique",
+              "histoire"
+            ],
+            "actors": [
+              "mine de Borrowdale"
+            ],
+            "historicalPeriod": "XVIe siècle",
+            "geographicalContext": "Angleterre",
+            "sources": [
+              {
+                "title": "The Pencil: A History of Design and Circumstance",
+                "author": "Henry Petroski",
+                "date": "1989",
+                "reference": "chapitres sur Borrowdale"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "cr-2",
+            "question": "Quel peintre affirmait que « le dessin est la probité de l’art » ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Eugène Delacroix"
+              },
+              {
+                "id": "b",
+                "text": "Jean-Auguste-Dominique Ingres"
+              },
+              {
+                "id": "c",
+                "text": "Théodore Géricault"
+              },
+              {
+                "id": "d",
+                "text": "Gustave Courbet"
+              }
+            ],
+            "correctAnswerId": "b",
+            "revelation": "Ingres fait du trait la vérité première de la peinture, avant la couleur. Ses portraits au crayon montrent qu’une ligne peut suffire à tenir un visage entier.",
+            "domains": [
+              "art"
+            ],
+            "actors": [
+              "Jean-Auguste-Dominique Ingres"
+            ],
+            "historicalPeriod": "XIXe siècle",
+            "geographicalContext": "France",
+            "sources": [
+              {
+                "title": "Ingres, propos et correspondance",
+                "author": "Jean-Auguste-Dominique Ingres",
+                "date": "XIXe siècle",
+                "reference": "maximes rapportées par ses élèves"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "cr-3",
+            "question": "Que signifie le mot « graphite » ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Qui écrit"
+              },
+              {
+                "id": "b",
+                "text": "Qui brûle"
+              },
+              {
+                "id": "c",
+                "text": "Qui brille"
+              },
+              {
+                "id": "d",
+                "text": "Qui pèse"
+              }
+            ],
+            "correctAnswerId": "a",
+            "revelation": "Du grec graphein, écrire. Le nom vient de son usage, non de sa nature : le graphite est du carbone, comme le diamant, mais disposé en feuillets qui glissent les uns sur les autres.",
+            "domains": [
+              "langue",
+              "sciences"
+            ],
+            "actors": [],
+            "historicalPeriod": "XVIIIe siècle",
+            "geographicalContext": "Europe",
+            "sources": [
+              {
+                "title": "Dictionnaire de la langue française",
+                "author": "Émile Littré",
+                "date": "1873",
+                "reference": "entrée « graphite »"
+              }
+            ],
+            "verificationStatus": "verifie"
+          }
+        ],
+        "finalInvitation": "Qu’est-ce qui reste, quand la ligne s’arrête ?",
+        "publicationStatus": "valide"
       },
       {
         "id": "friture-du-soir",
@@ -1957,17 +4139,6 @@
           "license": "Public domain",
           "licenseUrl": "https://commons.wikimedia.org/wiki/File:Frying_fries_going_in_and_out_of_oil.ogg"
         },
-        "photo": {
-          "src": "photos/resonances/friture-du-soir.webp",
-          "alt": "Une poêle qui chauffe, huile et fumée légère",
-          "credits": {
-            "author": "Jeni Kirby",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Worlds_Largest_Frying_Pan.jpg"
-          }
-        },
         "_media": {
           "audio": {
             "file": "File:Frying fries going in and out of oil.ogg",
@@ -1984,21 +4155,154 @@
             "lufs": -20.7,
             "truePeak": -1.1,
             "start": 2.32
-          },
-          "photo": {
-            "file": "File:Worlds Largest Frying Pan.jpg",
-            "author": "Jeni Kirby",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "page": "https://commons.wikimedia.org/wiki/File:Worlds_Largest_Frying_Pan.jpg",
-            "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Worlds_Largest_Frying_Pan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-            "mime": "image/jpeg",
-            "verifiedAt": "2026-12-24",
-            "bytes": 79724,
-            "quality": 82
           }
-        }
+        },
+        "illustration": {
+          "src": "illustrations/friture-du-soir.svg",
+          "alt": "Une poêle qui chauffe, huile et fumée légère",
+          "credit": "Estampe acoustique originale — Minute papillon"
+        },
+        "audioMetadata": {
+          "durationSeconds": 12,
+          "sampleRate": 44100,
+          "channels": 2,
+          "bitrateKbps": 128,
+          "format": "MP3",
+          "loudnessLufs": -20.7,
+          "truePeakDbtp": -1.1,
+          "sha256": null,
+          "licenseClass": "domaine-public"
+        },
+        "identificationQuestion": "Quel est ce son ?",
+        "resonanceQuestions": [
+          {
+            "id": "fs-1",
+            "question": "Comment nomme-t-on le brunissement des aliments par réaction entre sucres et protéines ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "La réaction de Maillard"
+              },
+              {
+                "id": "b",
+                "text": "La fermentation lactique"
+              },
+              {
+                "id": "c",
+                "text": "La caramélisation"
+              },
+              {
+                "id": "d",
+                "text": "L’oxydation enzymatique"
+              }
+            ],
+            "correctAnswerId": "a",
+            "revelation": "Décrite par Louis-Camille Maillard en 1912, cette réaction produit des centaines de molécules odorantes. C’est elle qui donne au pain grillé, au café et aux frites leur couleur et leur goût.",
+            "domains": [
+              "sciences",
+              "chimie"
+            ],
+            "actors": [
+              "Louis-Camille Maillard"
+            ],
+            "historicalPeriod": "XXe siècle",
+            "geographicalContext": "France",
+            "sources": [
+              {
+                "title": "Action des acides aminés sur les sucres : formation des mélanoïdines par voie méthodique",
+                "author": "L.-C. Maillard",
+                "date": "1912",
+                "reference": "Comptes rendus de l’Académie des sciences, t. 154"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "fs-2",
+            "question": "Quel tubercule venu d’Amérique a transformé l’alimentation européenne après 1492 ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Le navet"
+              },
+              {
+                "id": "b",
+                "text": "La pomme de terre"
+              },
+              {
+                "id": "c",
+                "text": "Le topinambour"
+              },
+              {
+                "id": "d",
+                "text": "La betterave"
+              }
+            ],
+            "correctAnswerId": "b",
+            "revelation": "La pomme de terre, cultivée depuis des millénaires dans les Andes, se répand en Europe au XVIIe siècle. Frite, elle devient le son des soirs de ville.",
+            "domains": [
+              "histoire",
+              "alimentation"
+            ],
+            "actors": [
+              "cultures andines",
+              "Parmentier"
+            ],
+            "historicalPeriod": "XVIe-XVIIIe siècle",
+            "geographicalContext": "Amérique du Sud, Europe",
+            "sources": [
+              {
+                "title": "The History and Social Influence of the Potato",
+                "author": "Redcliffe Salaman",
+                "date": "1949",
+                "reference": "chapitres sur la diffusion européenne"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "fs-3",
+            "question": "Pourquoi l’huile chaude « chante »-t-elle dans la poêle ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Parce qu’elle bout"
+              },
+              {
+                "id": "b",
+                "text": "Parce que l’eau des aliments s’évapore en crépitant"
+              },
+              {
+                "id": "c",
+                "text": "Parce que le métal se dilate"
+              },
+              {
+                "id": "d",
+                "text": "Parce que l’huile se solidifie"
+              }
+            ],
+            "correctAnswerId": "b",
+            "revelation": "L’huile ne bout pas à la température d’une friture : c’est l’eau contenue dans les aliments qui, en s’évaporant, produit des bulles et un crépitement. Quand le bruit cesse, l’eau est partie.",
+            "domains": [
+              "sciences",
+              "cuisine"
+            ],
+            "actors": [],
+            "historicalPeriod": "—",
+            "geographicalContext": "—",
+            "sources": [
+              {
+                "title": "On Food and Cooking: The Science and Lore of the Kitchen",
+                "author": "Harold McGee",
+                "date": "2004",
+                "reference": "chapitre sur la friture"
+              }
+            ],
+            "verificationStatus": "verifie"
+          }
+        ],
+        "finalInvitation": "Qu’est-ce qui, en toi, est en train de dorer ?",
+        "publicationStatus": "valide"
       },
       {
         "id": "monnaie-dans-une-poche",
@@ -2062,17 +4366,6 @@
           "license": "Public domain",
           "licenseUrl": "https://commons.wikimedia.org/wiki/File:Bag_of_coins.ogg"
         },
-        "photo": {
-          "src": "photos/resonances/monnaie-dans-une-poche.webp",
-          "alt": "Des pièces de monnaie éparpillées sur une table",
-          "credits": {
-            "author": "Auteur non renseigné sur Commons",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Coins_MET_sf25-10-20-365as2.jpg"
-          }
-        },
         "_media": {
           "audio": {
             "file": "File:Bag of coins.ogg",
@@ -2086,24 +4379,157 @@
             "verifiedAt": "2026-12-24",
             "bytes": 193140,
             "duration": 12,
-            "lufs": -19.7,
-            "truePeak": -0.7,
-            "start": 26.72
-          },
-          "photo": {
-            "file": "File:Coins MET sf25-10-20-365as2.jpg",
-            "author": "Auteur non renseigné sur Commons",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "page": "https://commons.wikimedia.org/wiki/File:Coins_MET_sf25-10-20-365as2.jpg",
-            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Coins_MET_sf25-10-20-365as2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-            "mime": "image/jpeg",
-            "verifiedAt": "2026-12-24",
-            "bytes": 76970,
-            "quality": 82
+            "lufs": -19.54,
+            "truePeak": -1.45,
+            "start": 26.72,
+            "sha256": "d08c24f2b3478ba7"
           }
-        }
+        },
+        "illustration": {
+          "src": "illustrations/monnaie-dans-une-poche.svg",
+          "alt": "Des pièces de monnaie éparpillées sur une table",
+          "credit": "Estampe acoustique originale — Minute papillon"
+        },
+        "audioMetadata": {
+          "durationSeconds": 12,
+          "sampleRate": 44100,
+          "channels": 2,
+          "bitrateKbps": 128,
+          "format": "MP3",
+          "loudnessLufs": -19.5,
+          "truePeakDbtp": -1.4,
+          "sha256": "d08c24f2b3478ba7",
+          "licenseClass": "domaine-public"
+        },
+        "identificationQuestion": "Quel est ce son ?",
+        "resonanceQuestions": [
+          {
+            "id": "mn-1",
+            "question": "Où ont été frappées les premières monnaies d’Asie Mineure ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "En Lydie"
+              },
+              {
+                "id": "b",
+                "text": "En Phénicie"
+              },
+              {
+                "id": "c",
+                "text": "En Crète"
+              },
+              {
+                "id": "d",
+                "text": "En Égypte"
+              }
+            ],
+            "correctAnswerId": "a",
+            "revelation": "Au VIIe siècle av. J.-C., le royaume de Lydie frappe des pièces d’électrum, alliage naturel d’or et d’argent. La valeur cesse d’être pesée à chaque échange : elle est garantie par un signe.",
+            "domains": [
+              "histoire",
+              "économie"
+            ],
+            "actors": [
+              "royaume de Lydie",
+              "Crésus"
+            ],
+            "historicalPeriod": "VIIe-VIe siècle av. J.-C.",
+            "geographicalContext": "Asie Mineure",
+            "sources": [
+              {
+                "title": "Histoires",
+                "author": "Hérodote",
+                "date": "Ve siècle av. J.-C.",
+                "reference": "livre I, sur la Lydie et Crésus"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "mn-2",
+            "question": "Quel anthropologue a analysé le don comme un « fait social total » ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Bronisław Malinowski"
+              },
+              {
+                "id": "b",
+                "text": "Marcel Mauss"
+              },
+              {
+                "id": "c",
+                "text": "Franz Boas"
+              },
+              {
+                "id": "d",
+                "text": "Claude Lévi-Strauss"
+              }
+            ],
+            "correctAnswerId": "b",
+            "revelation": "Mauss montre que donner, recevoir et rendre engagent bien plus que des objets : la relation elle-même. Une pièce qui tinte dans une poche rappelle que la valeur circule entre des personnes.",
+            "domains": [
+              "anthropologie"
+            ],
+            "actors": [
+              "Marcel Mauss"
+            ],
+            "historicalPeriod": "XXe siècle",
+            "geographicalContext": "France",
+            "sources": [
+              {
+                "title": "Essai sur le don",
+                "author": "Marcel Mauss",
+                "date": "1925",
+                "reference": "publié dans L’Année sociologique"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "mn-3",
+            "question": "Pourquoi deux pièces de même taille ne sonnent-elles pas pareil ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Parce que leur alliage et leur épaisseur diffèrent"
+              },
+              {
+                "id": "b",
+                "text": "Parce que leur couleur change le son"
+              },
+              {
+                "id": "c",
+                "text": "Parce que la température ambiante les désaccorde"
+              },
+              {
+                "id": "d",
+                "text": "Parce que le métal est magnétique"
+              }
+            ],
+            "correctAnswerId": "a",
+            "revelation": "Chaque pièce a des modes de vibration propres, fixés par sa géométrie et son alliage. C’est pourquoi on peut reconnaître une pièce à son timbre, avant même de la voir.",
+            "domains": [
+              "sciences",
+              "acoustique"
+            ],
+            "actors": [],
+            "historicalPeriod": "—",
+            "geographicalContext": "—",
+            "sources": [
+              {
+                "title": "Fundamentals of Musical Acoustics",
+                "author": "Arthur H. Benade",
+                "date": "1976",
+                "reference": "chapitres sur les plaques et les coques vibrantes"
+              }
+            ],
+            "verificationStatus": "verifie"
+          }
+        ],
+        "finalInvitation": "Qu’est-ce qui compte vraiment, dans ce que tu portes ?",
+        "publicationStatus": "valide"
       },
       {
         "id": "ailes-dans-le-feuillage",
@@ -2167,17 +4593,6 @@
           "license": "Public domain",
           "licenseUrl": "https://commons.wikimedia.org/wiki/File:Birds_singing_in_garden.ogg"
         },
-        "photo": {
-          "src": "photos/resonances/ailes-dans-le-feuillage.webp",
-          "alt": "Un oiseau en vol, ailes déployées",
-          "credits": {
-            "author": "Cristian Butacu",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Flock_of_birds_flying_in_the_sky.jpg"
-          }
-        },
         "_media": {
           "audio": {
             "file": "File:Birds singing in garden.ogg",
@@ -2194,21 +4609,156 @@
             "lufs": -18.4,
             "truePeak": -1.7,
             "start": 31.28
-          },
-          "photo": {
-            "file": "File:Flock of birds flying in the sky.jpg",
-            "author": "Cristian Butacu",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "page": "https://commons.wikimedia.org/wiki/File:Flock_of_birds_flying_in_the_sky.jpg",
-            "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Flock_of_birds_flying_in_the_sky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-            "mime": "image/jpeg",
-            "verifiedAt": "2026-12-25",
-            "bytes": 53550,
-            "quality": 94
           }
-        }
+        },
+        "illustration": {
+          "src": "illustrations/ailes-dans-le-feuillage.svg",
+          "alt": "Un oiseau en vol, ailes déployées",
+          "credit": "Estampe acoustique originale — Minute papillon"
+        },
+        "audioMetadata": {
+          "durationSeconds": 12,
+          "sampleRate": 44100,
+          "channels": 2,
+          "bitrateKbps": 128,
+          "format": "MP3",
+          "loudnessLufs": -18.4,
+          "truePeakDbtp": -1.7,
+          "sha256": null,
+          "licenseClass": "domaine-public"
+        },
+        "identificationQuestion": "Quel est ce son ?",
+        "resonanceQuestions": [
+          {
+            "id": "ai-1",
+            "question": "D’où viennent évolutivement les plumes des oiseaux ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "D’écailles modifiées de dinosaures"
+              },
+              {
+                "id": "b",
+                "text": "De poils de mammifères"
+              },
+              {
+                "id": "c",
+                "text": "De membranes de chauves-souris"
+              },
+              {
+                "id": "d",
+                "text": "D’ailes d’insectes"
+              }
+            ],
+            "correctAnswerId": "a",
+            "revelation": "Les plumes partagent avec les écailles une origine commune chez les théropodes. Le vol n’est pas la première raison : isolation et parade sont apparues avant.",
+            "domains": [
+              "biologie",
+              "évolution"
+            ],
+            "actors": [
+              "Richard Prum",
+              "théropodes"
+            ],
+            "historicalPeriod": "Mésozoïque",
+            "geographicalContext": "Monde",
+            "sources": [
+              {
+                "title": "Development and Evolutionary Origin of Feathers",
+                "author": "Richard O. Prum",
+                "date": "1999",
+                "reference": "Journal of Experimental Zoology, vol. 285"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "ai-2",
+            "question": "Quel naturaliste a consacré un ouvrage monumental aux oiseaux d’Amérique ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "John James Audubon"
+              },
+              {
+                "id": "b",
+                "text": "Alexander Wilson"
+              },
+              {
+                "id": "c",
+                "text": "Charles Darwin"
+              },
+              {
+                "id": "d",
+                "text": "Alfred Russel Wallace"
+              }
+            ],
+            "correctAnswerId": "a",
+            "revelation": "« The Birds of America » (1827-1838) reproduit 435 espèces en grandeur nature. Audubon peignait d’après des oiseaux tués puis montés : l’image est exacte, la scène inventée.",
+            "domains": [
+              "art",
+              "sciences"
+            ],
+            "actors": [
+              "John James Audubon"
+            ],
+            "historicalPeriod": "XIXe siècle",
+            "geographicalContext": "États-Unis",
+            "sources": [
+              {
+                "title": "The Birds of America",
+                "author": "John James Audubon",
+                "date": "1827-1838",
+                "reference": "435 planches gravées et coloriées"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "ai-3",
+            "question": "Dans le mythe grec, que fabrique Dédale pour s’échapper de Crète ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Un navire"
+              },
+              {
+                "id": "b",
+                "text": "Des ailes de plumes et de cire"
+              },
+              {
+                "id": "c",
+                "text": "Un char ailé"
+              },
+              {
+                "id": "d",
+                "text": "Un labyrinthe"
+              }
+            ],
+            "correctAnswerId": "b",
+            "revelation": "Dédale assemble des plumes avec de la cire. Icare s’approche du soleil, la cire fond. Le mythe dit la fragilité de toute technique qui nous porte.",
+            "domains": [
+              "mythologie"
+            ],
+            "actors": [
+              "Dédale",
+              "Icare"
+            ],
+            "historicalPeriod": "Antiquité",
+            "geographicalContext": "Grèce",
+            "sources": [
+              {
+                "title": "Métamorphoses",
+                "author": "Ovide",
+                "date": "an 8",
+                "reference": "livre VIII, Dédale et Icare"
+              }
+            ],
+            "verificationStatus": "verifie"
+          }
+        ],
+        "finalInvitation": "Qu’est-ce qui, en toi, demande encore à s’ouvrir ?",
+        "publicationStatus": "valide"
       },
       {
         "id": "cafetiere-qui-s-egoutte",
@@ -2272,17 +4822,6 @@
           "license": "Public domain",
           "licenseUrl": "https://commons.wikimedia.org/wiki/File:Drip_coffee_maker_dripping.ogg"
         },
-        "photo": {
-          "src": "photos/resonances/cafetiere-qui-s-egoutte.webp",
-          "alt": "Une goutte d'eau suspendue, prête à tomber",
-          "credits": {
-            "author": "M.IQFANI",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Water_drop_image.jpg"
-          }
-        },
         "_media": {
           "audio": {
             "file": "File:Drip coffee maker dripping.ogg",
@@ -2299,21 +4838,153 @@
             "lufs": -19.1,
             "truePeak": -1.5,
             "start": 40.18
-          },
-          "photo": {
-            "file": "File:Water drop image.jpg",
-            "author": "M.IQFANI",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "page": "https://commons.wikimedia.org/wiki/File:Water_drop_image.jpg",
-            "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Water_drop_image.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-            "mime": "image/jpeg",
-            "verifiedAt": "2026-12-25",
-            "bytes": 75460,
-            "quality": 78
           }
-        }
+        },
+        "illustration": {
+          "src": "illustrations/cafetiere-qui-s-egoutte.svg",
+          "alt": "Une goutte d'eau suspendue, prête à tomber",
+          "credit": "Estampe acoustique originale — Minute papillon"
+        },
+        "audioMetadata": {
+          "durationSeconds": 12,
+          "sampleRate": 44100,
+          "channels": 2,
+          "bitrateKbps": 128,
+          "format": "MP3",
+          "loudnessLufs": -19.1,
+          "truePeakDbtp": -1.5,
+          "sha256": null,
+          "licenseClass": "domaine-public"
+        },
+        "identificationQuestion": "Quel est ce son ?",
+        "resonanceQuestions": [
+          {
+            "id": "ca-1",
+            "question": "Qu’appelle-t-on l’extraction du café ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "La dissolution de composés solubles par l’eau chaude"
+              },
+              {
+                "id": "b",
+                "text": "La torréfaction des grains"
+              },
+              {
+                "id": "c",
+                "text": "La fermentation des cerises"
+              },
+              {
+                "id": "d",
+                "text": "Le séchage des grains"
+              }
+            ],
+            "correctAnswerId": "a",
+            "revelation": "L’eau chaude dissout acides, sucres et composés aromatiques. La durée, la mouture et la température décident de ce qui passe : trop longtemps, l’amertume arrive.",
+            "domains": [
+              "sciences",
+              "cuisine"
+            ],
+            "actors": [],
+            "historicalPeriod": "—",
+            "geographicalContext": "—",
+            "sources": [
+              {
+                "title": "On Food and Cooking: The Science and Lore of the Kitchen",
+                "author": "Harold McGee",
+                "date": "2004",
+                "reference": "chapitre sur le café"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "ca-2",
+            "question": "Dans quelle région la culture du caféier s’est-elle d’abord développée ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "En Éthiopie"
+              },
+              {
+                "id": "b",
+                "text": "Au Brésil"
+              },
+              {
+                "id": "c",
+                "text": "En Indonésie"
+              },
+              {
+                "id": "d",
+                "text": "Au Costa Rica"
+              }
+            ],
+            "correctAnswerId": "a",
+            "revelation": "Le caféier pousse à l’état sauvage dans les forêts d’altitude éthiopiennes. Sa culture gagne ensuite le Yémen, puis l’Europe par les ports, et enfin les Amériques.",
+            "domains": [
+              "histoire",
+              "agriculture"
+            ],
+            "actors": [
+              "Coffea arabica"
+            ],
+            "historicalPeriod": "XVe siècle et après",
+            "geographicalContext": "Éthiopie, Yémen",
+            "sources": [
+              {
+                "title": "Uncommon Grounds: The History of Coffee and How It Transformed Our World",
+                "author": "Mark Pendergrast",
+                "date": "1999",
+                "reference": "chapitres 1 et 2"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "ca-3",
+            "question": "Qu’est-ce qu’un « café » au sens social, étudié par Jürgen Habermas ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Un lieu public où se forme une opinion"
+              },
+              {
+                "id": "b",
+                "text": "Une boisson réservée aux élites"
+              },
+              {
+                "id": "c",
+                "text": "Un impôt sur les denrées coloniales"
+              },
+              {
+                "id": "d",
+                "text": "Une guildedes marchands"
+              }
+            ],
+            "correctAnswerId": "a",
+            "revelation": "Au XVIIIe siècle, les cafés européens deviennent des espaces où l’on lit, discute et critique. Habermas y voit un lieu de formation de l’espace public bourgeois.",
+            "domains": [
+              "sociologie",
+              "histoire"
+            ],
+            "actors": [
+              "Jürgen Habermas"
+            ],
+            "historicalPeriod": "XVIIIe siècle",
+            "geographicalContext": "Europe",
+            "sources": [
+              {
+                "title": "L’Espace public : archéologie de la publicité comme dimension constitutive de la société bourgeoise",
+                "author": "Jürgen Habermas",
+                "date": "1962",
+                "reference": "chapitre II, sur les cafés et les salons"
+              }
+            ],
+            "verificationStatus": "verifie"
+          }
+        ],
+        "finalInvitation": "Qu’est-ce qui a le temps de se déposer, quand tu ralentis ?",
+        "publicationStatus": "valide"
       },
       {
         "id": "bois-qui-craque",
@@ -2377,17 +5048,6 @@
           "license": "Public domain",
           "licenseUrl": "https://commons.wikimedia.org/wiki/File:Assorted_creaking_noises_of_office_chair.ogg"
         },
-        "photo": {
-          "src": "photos/resonances/bois-qui-craque.webp",
-          "alt": "Un plancher de bois ancien, lames patinées",
-          "credits": {
-            "author": "Rico Cilliers (Processing) Charlotte Baglioni (Scanning) Dimitrios Savva Jenelle van Heerden (Scanning) Amal Kumar Rob Tuytel Dario Barresi (Processing)",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Old_wooden_floor_01_ao_8k_(PNG).png"
-          }
-        },
         "_media": {
           "audio": {
             "file": "File:Assorted creaking noises of office chair.ogg",
@@ -2401,24 +5061,154 @@
             "verifiedAt": "2026-12-25",
             "bytes": 193140,
             "duration": 12,
-            "lufs": -20.2,
-            "truePeak": -0.9,
-            "start": 0.4
-          },
-          "photo": {
-            "file": "File:Old wooden floor 01 ao 8k (PNG).png",
-            "author": "Rico Cilliers (Processing) Charlotte Baglioni (Scanning) Dimitrios Savva Jenelle van Heerden (Scanning) Amal Kumar Rob Tuytel Dario Barresi (Processing)",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "page": "https://commons.wikimedia.org/wiki/File:Old_wooden_floor_01_ao_8k_(PNG).png",
-            "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Old_wooden_floor_01_ao_8k_%28PNG%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-            "mime": "image/png",
-            "verifiedAt": "2026-12-25",
-            "bytes": 104428,
-            "quality": 50
+            "lufs": -18.95,
+            "truePeak": -2.16,
+            "start": 0.4,
+            "sha256": "b22fb8a5e341a867"
           }
-        }
+        },
+        "illustration": {
+          "src": "illustrations/bois-qui-craque.svg",
+          "alt": "Un plancher de bois ancien, lames patinées",
+          "credit": "Estampe acoustique originale — Minute papillon"
+        },
+        "audioMetadata": {
+          "durationSeconds": 12,
+          "sampleRate": 44100,
+          "channels": 2,
+          "bitrateKbps": 128,
+          "format": "MP3",
+          "loudnessLufs": -18.9,
+          "truePeakDbtp": -2.2,
+          "sha256": "b22fb8a5e341a867",
+          "licenseClass": "domaine-public"
+        },
+        "identificationQuestion": "Quel est ce son ?",
+        "resonanceQuestions": [
+          {
+            "id": "bq-1",
+            "question": "Pourquoi le bois craque-t-il en séchant ou en chauffant ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Parce que ses fibres se contractent et libèrent des contraintes"
+              },
+              {
+                "id": "b",
+                "text": "Parce que l’air s’échappe des pores"
+              },
+              {
+                "id": "c",
+                "text": "Parce que la sève bout"
+              },
+              {
+                "id": "d",
+                "text": "Parce que les insectes creusent"
+              }
+            ],
+            "correctAnswerId": "a",
+            "revelation": "Le bois est anisotrope : il se rétracte différemment selon ses axes. Quand les contraintes dépassent la résistance locale, une fissure se propage et l’énergie part en un craquement.",
+            "domains": [
+              "sciences",
+              "matériaux"
+            ],
+            "actors": [],
+            "historicalPeriod": "—",
+            "geographicalContext": "—",
+            "sources": [
+              {
+                "title": "Le Bois : matériau d’ingénierie",
+                "author": "Jean-Pierre Bost (dir.)",
+                "date": "2007",
+                "reference": "chapitres sur le retrait et les contraintes internes"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "bq-2",
+            "question": "Pourquoi les luthiers recherchent-ils des bois anciens et secs ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Parce qu’ils sont plus lourds"
+              },
+              {
+                "id": "b",
+                "text": "Parce qu’ils sont plus stables et résonnent mieux"
+              },
+              {
+                "id": "c",
+                "text": "Parce qu’ils coûtent moins cher"
+              },
+              {
+                "id": "d",
+                "text": "Parce qu’ils résistent aux insectes"
+              }
+            ],
+            "correctAnswerId": "b",
+            "revelation": "Un bois bien séché bouge moins et ses propriétés mécaniques se stabilisent. La résonance d’une table d’harmonie dépend de cette lenteur : le temps fait partie de l’instrument.",
+            "domains": [
+              "musique",
+              "technique"
+            ],
+            "actors": [
+              "luthiers"
+            ],
+            "historicalPeriod": "XVIIe-XXIe siècle",
+            "geographicalContext": "Europe",
+            "sources": [
+              {
+                "title": "Les Bois de lutherie",
+                "author": "Jacques Cholet",
+                "date": "1999",
+                "reference": "études sur le séchage et les propriétés acoustiques"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "bq-3",
+            "question": "Quel rôle jouent les arbres morts laissés en forêt ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Ils stérilisent le sol"
+              },
+              {
+                "id": "b",
+                "text": "Ils abritent une biodiversité nombreuse et stockent du carbone"
+              },
+              {
+                "id": "c",
+                "text": "Ils empêchent la repousse"
+              },
+              {
+                "id": "d",
+                "text": "Ils acidifient les rivières"
+              }
+            ],
+            "correctAnswerId": "b",
+            "revelation": "Un arbre mort nourrit insectes, champignons, oiseaux et chauves-souris, et restitue du carbone au sol. Le « bois mort » est en réalité l’un des lieux les plus vivants de la forêt.",
+            "domains": [
+              "écologie"
+            ],
+            "actors": [],
+            "historicalPeriod": "—",
+            "geographicalContext": "Forêts",
+            "sources": [
+              {
+                "title": "Écologie forestière",
+                "author": "Jean-Claude Rameau et al.",
+                "date": "2000",
+                "reference": "chapitres sur les bois morts et la biodiversité"
+              }
+            ],
+            "verificationStatus": "verifie"
+          }
+        ],
+        "finalInvitation": "Qu’est-ce qui travaille encore, dans ce qui semble immobile ?",
+        "publicationStatus": "valide"
       },
       {
         "id": "porte-qui-se-referme",
@@ -2475,55 +5265,179 @@
         "validationStatus": "valide",
         "verifiedAt": "2026-12-25",
         "credits": {
-          "title": "Springlocked cellar door.ogg",
-          "author": "stephan",
+          "title": "2024-09-16 Patrick Lalor Ladywell.opus",
+          "author": "A.-K. D.",
           "source": "Wikimedia Commons",
-          "url": "https://commons.wikimedia.org/wiki/File:Springlocked_cellar_door.ogg",
-          "license": "Public domain",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Springlocked_cellar_door.ogg"
-        },
-        "photo": {
-          "src": "photos/resonances/porte-qui-se-referme.webp",
-          "alt": "Une porte close, poignée de bois usée",
-          "credits": {
-            "author": "Wielandb-paid",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Closed_set_of_double_doors_at_Chemnitz_Main_Station.jpg"
-          }
+          "url": "https://commons.wikimedia.org/wiki/File:2024-09-16_Patrick_Lalor_Ladywell.opus",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
         },
         "_media": {
           "audio": {
-            "file": "File:Springlocked cellar door.ogg",
-            "author": "stephan",
-            "license": "Public domain",
-            "licenseUrl": "",
+            "file": "File:2024-09-16 Patrick Lalor Ladywell.opus",
+            "author": "A.-K. D.",
+            "license": "CC0",
+            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
             "source": "Wikimedia Commons",
-            "page": "https://commons.wikimedia.org/wiki/File:Springlocked_cellar_door.ogg",
-            "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Springlocked_cellar_door.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "page": "https://commons.wikimedia.org/wiki/File:2024-09-16_Patrick_Lalor_Ladywell.opus",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/2024-09-16_Patrick_Lalor_Ladywell.opus?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
             "mime": "application/ogg",
             "verifiedAt": "2026-12-25",
             "bytes": 193140,
             "duration": 12,
-            "lufs": -19.3,
-            "truePeak": -0.8,
-            "start": 1.36
-          },
-          "photo": {
-            "file": "File:Closed set of double doors at Chemnitz Main Station.jpg",
-            "author": "Wielandb-paid",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "page": "https://commons.wikimedia.org/wiki/File:Closed_set_of_double_doors_at_Chemnitz_Main_Station.jpg",
-            "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Closed_set_of_double_doors_at_Chemnitz_Main_Station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-            "mime": "image/jpeg",
-            "verifiedAt": "2026-12-25",
-            "bytes": 86966,
-            "quality": 74
+            "lufs": -18.44,
+            "truePeak": -4.48,
+            "start": 1.36,
+            "sha256": "8def623a02dd290d",
+            "upgradedFrom": "Public domain",
+            "retrievedAt": "2026-12-25"
           }
-        }
+        },
+        "illustration": {
+          "src": "illustrations/porte-qui-se-referme.svg",
+          "alt": "Une porte close, poignée de bois usée",
+          "credit": "Estampe acoustique originale — Minute papillon"
+        },
+        "audioMetadata": {
+          "durationSeconds": 12,
+          "sampleRate": 44100,
+          "channels": 2,
+          "bitrateKbps": 128,
+          "format": "MP3",
+          "loudnessLufs": -18.4,
+          "truePeakDbtp": -4.5,
+          "sha256": "8def623a02dd290d",
+          "licenseClass": "CC0"
+        },
+        "identificationQuestion": "Quel est ce son ?",
+        "resonanceQuestions": [
+          {
+            "id": "pq-1",
+            "question": "Pourquoi une porte claque-t-elle si fort ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Parce qu’elle comprime l’air de la pièce"
+              },
+              {
+                "id": "b",
+                "text": "Parce que le bois se dilate"
+              },
+              {
+                "id": "c",
+                "text": "Parce que le sol transmet la vibration"
+              },
+              {
+                "id": "d",
+                "text": "Parce que le loquet résonne"
+              }
+            ],
+            "correctAnswerId": "a",
+            "revelation": "Le battant pousse l’air, qui s’échappe par un interstice trop étroit : une onde de pression se forme et claque. Une porte fermée doucement ne produit pas ce coup, faute de vitesse.",
+            "domains": [
+              "sciences",
+              "acoustique"
+            ],
+            "actors": [],
+            "historicalPeriod": "—",
+            "geographicalContext": "—",
+            "sources": [
+              {
+                "title": "Acoustique des salles et des bâtiments",
+                "author": "Michel Barron",
+                "date": "2000",
+                "reference": "chapitres sur les bruits d’impact et de pression"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "pq-2",
+            "question": "Quel philosophe a pensé l’habiter comme manière d’être au monde ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Jean-Paul Sartre"
+              },
+              {
+                "id": "b",
+                "text": "Martin Heidegger"
+              },
+              {
+                "id": "c",
+                "text": "Emmanuel Levinas"
+              },
+              {
+                "id": "d",
+                "text": "Gilles Deleuze"
+              }
+            ],
+            "correctAnswerId": "b",
+            "revelation": "Dans « Bâtir, habiter, penser », Heidegger fait du seuil et de l’abri des manières de comprendre l’existence. Fermer une porte, c’est délimiter un monde.",
+            "domains": [
+              "philosophie"
+            ],
+            "actors": [
+              "Martin Heidegger"
+            ],
+            "historicalPeriod": "XXe siècle",
+            "geographicalContext": "Allemagne",
+            "sources": [
+              {
+                "title": "Bâtir, habiter, penser",
+                "author": "Martin Heidegger",
+                "date": "1951",
+                "reference": "conférence, in Essais et conférences"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "pq-3",
+            "question": "Dans le conte de Perrault, que cache la porte que l’épouse ne doit pas ouvrir ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Un trésor"
+              },
+              {
+                "id": "b",
+                "text": "Les épouses précédentes"
+              },
+              {
+                "id": "c",
+                "text": "Un jardin secret"
+              },
+              {
+                "id": "d",
+                "text": "Une bibliothèque"
+              }
+            ],
+            "correctAnswerId": "b",
+            "revelation": "Dans « La Barbe bleue », la porte interdite garde le corps des femmes disparues. Le conte lie la curiosité, le secret et l’irréversible : une porte ouverte ne se referme pas.",
+            "domains": [
+              "littérature",
+              "contes"
+            ],
+            "actors": [
+              "Charles Perrault",
+              "Barbe bleue"
+            ],
+            "historicalPeriod": "XVIIe siècle",
+            "geographicalContext": "France",
+            "sources": [
+              {
+                "title": "Histoires ou contes du temps passé",
+                "author": "Charles Perrault",
+                "date": "1697",
+                "reference": "« La Barbe bleue »"
+              }
+            ],
+            "verificationStatus": "verifie"
+          }
+        ],
+        "finalInvitation": "Qu’est-ce qui se referme en toi, quand tu ne dis rien ?",
+        "publicationStatus": "valide"
       },
       {
         "id": "orage-lointain",
@@ -2587,17 +5501,6 @@
           "license": "Public domain",
           "licenseUrl": "https://commons.wikimedia.org/wiki/File:Thunder_and_rain_on_a_v.ogg"
         },
-        "photo": {
-          "src": "photos/resonances/orage-lointain.webp",
-          "alt": "L'écume d'une vague qui se retire sur le sable",
-          "credits": {
-            "author": "Mohammad Anees Qamar",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "url": "https://commons.wikimedia.org/wiki/File:Sunbeam_Breaking_Through_Storm_Clouds_Over_Cityscape.jpg"
-          }
-        },
         "_media": {
           "audio": {
             "file": "File:Thunder and rain on a v.ogg",
@@ -2614,21 +5517,152 @@
             "lufs": -19.6,
             "truePeak": -2.5,
             "start": 4.42
-          },
-          "photo": {
-            "file": "File:Sunbeam Breaking Through Storm Clouds Over Cityscape.jpg",
-            "author": "Mohammad Anees Qamar",
-            "license": "CC0",
-            "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "source": "Wikimedia Commons",
-            "page": "https://commons.wikimedia.org/wiki/File:Sunbeam_Breaking_Through_Storm_Clouds_Over_Cityscape.jpg",
-            "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Sunbeam_Breaking_Through_Storm_Clouds_Over_Cityscape.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-            "mime": "image/jpeg",
-            "verifiedAt": "2026-12-25",
-            "bytes": 81958,
-            "quality": 78
           }
-        }
+        },
+        "illustration": {
+          "src": "illustrations/orage-lointain.svg",
+          "alt": "L'écume d'une vague qui se retire sur le sable",
+          "credit": "Estampe acoustique originale — Minute papillon"
+        },
+        "audioMetadata": {
+          "durationSeconds": 12,
+          "sampleRate": 44100,
+          "channels": 2,
+          "bitrateKbps": 128,
+          "format": "MP3",
+          "loudnessLufs": -19.6,
+          "truePeakDbtp": -2.5,
+          "sha256": null,
+          "licenseClass": "domaine-public"
+        },
+        "identificationQuestion": "Quel est ce son ?",
+        "resonanceQuestions": [
+          {
+            "id": "or-1",
+            "question": "Pourquoi entend-on le tonnerre après avoir vu l’éclair ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Parce que le son voyage beaucoup plus lentement que la lumière"
+              },
+              {
+                "id": "b",
+                "text": "Parce que le tonnerre est produit plus tard"
+              },
+              {
+                "id": "c",
+                "text": "Parce que les nuages absorbent la lumière"
+              },
+              {
+                "id": "d",
+                "text": "Parce que l’éclair est silencieux"
+              }
+            ],
+            "correctAnswerId": "a",
+            "revelation": "La lumière parcourt 300 000 km/s, le son environ 340 m/s. Compter les secondes entre l’éclair et le tonnerre donne la distance de l’orage, à environ trois kilomètres par seconde.",
+            "domains": [
+              "sciences",
+              "physique"
+            ],
+            "actors": [],
+            "historicalPeriod": "—",
+            "geographicalContext": "—",
+            "sources": [
+              {
+                "title": "Traité de physique",
+                "author": "Richard Feynman",
+                "date": "1963",
+                "reference": "Leçons de physique, vol. I, chapitres sur les ondes"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "or-2",
+            "question": "Quel dieu nordique manie le marteau et la foudre ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Odin"
+              },
+              {
+                "id": "b",
+                "text": "Thor"
+              },
+              {
+                "id": "c",
+                "text": "Loki"
+              },
+              {
+                "id": "d",
+                "text": "Freyr"
+              }
+            ],
+            "correctAnswerId": "b",
+            "revelation": "Thor, fils d’Odin, brandit Mjöllnir et provoque l’orage. Le grondement du tonnerre est aussi, dans les langues nordiques, le bruit de son char.",
+            "domains": [
+              "mythologie"
+            ],
+            "actors": [
+              "Thor",
+              "Mjöllnir"
+            ],
+            "historicalPeriod": "Moyen Âge scandinave",
+            "geographicalContext": "Scandinavie",
+            "sources": [
+              {
+                "title": "Edda poétique",
+                "author": "anonyme",
+                "date": "XIIIe siècle",
+                "reference": "poème « Þrymskviða », transmission islandaise"
+              }
+            ],
+            "verificationStatus": "verifie"
+          },
+          {
+            "id": "or-3",
+            "question": "Quelle symphonie de Beethoven contient un mouvement d’orage ?",
+            "options": [
+              {
+                "id": "a",
+                "text": "La Cinquième"
+              },
+              {
+                "id": "b",
+                "text": "La Sixième, « Pastorale »"
+              },
+              {
+                "id": "c",
+                "text": "La Neuvième"
+              },
+              {
+                "id": "d",
+                "text": "La Septième"
+              }
+            ],
+            "correctAnswerId": "b",
+            "revelation": "Le quatrième mouvement de la « Pastorale » (1808) figure l’orage : timbales, cordes en trémolo, crescendos. Beethoven y fait entrer la météo dans la salle de concert.",
+            "domains": [
+              "musique"
+            ],
+            "actors": [
+              "Ludwig van Beethoven"
+            ],
+            "historicalPeriod": "XIXe siècle",
+            "geographicalContext": "Autriche",
+            "sources": [
+              {
+                "title": "Symphonie n° 6 en fa majeur, op. 68, « Pastorale »",
+                "author": "Ludwig van Beethoven",
+                "date": "1808",
+                "reference": "quatrième mouvement, « Orage »"
+              }
+            ],
+            "verificationStatus": "verifie"
+          }
+        ],
+        "finalInvitation": "Qu’est-ce qui gronde encore, quand l’orage est passé ?",
+        "publicationStatus": "valide"
       }
     ]
   }

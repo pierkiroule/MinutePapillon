@@ -26,7 +26,6 @@ export interface ExperimentState {
   sharesTriggered: number;
   creationsMade: number;
   /** Propositions de photos préparées sur cet appareil, jamais transmises seules. */
-  photoProposals: number;
   answers: SeasonAnswers;
 }
 
@@ -40,7 +39,6 @@ export function createExperiment(nowIso: string): ExperimentState {
     invitationsOpened: 0,
     sharesTriggered: 0,
     creationsMade: 0,
-    photoProposals: 0,
     answers: { noticedSound: '', wantedToShare: '', nextSeason: '' },
   };
 }
@@ -97,10 +95,6 @@ export function noteDiscoveryDay(
   return withMetrics(state, mysteryId, { discoveredDay: day });
 }
 
-export function notePhotoProposal(state: ExperimentState): ExperimentState {
-  return { ...state, photoProposals: state.photoProposals + 1 };
-}
-
 export function noteInvitation(state: ExperimentState): ExperimentState {
   return { ...state, invitationsOpened: state.invitationsOpened + 1 };
 }
@@ -146,7 +140,6 @@ export function exportExperiment(state: ExperimentState, nowIso: string): string
     invitationsOpened: state.invitationsOpened,
     sharesTriggered: state.sharesTriggered,
     creationsMade: state.creationsMade,
-    photoProposals: state.photoProposals,
     answers: state.answers,
   };
   return JSON.stringify(payload, null, 2);

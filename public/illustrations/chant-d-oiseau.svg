@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="t-chant-d-oiseau d-chant-d-oiseau">
+  <title id="t-chant-d-oiseau">L'expression</title>
+  <desc id="d-chant-d-oiseau">Le chant d'un oiseau — estampe acoustique originale</desc>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+
+    <path d="M88 128 C88 108 108 96 130 100 C150 104 158 120 150 134 C140 150 108 152 96 142 Z" fill="#9BB8C5" opacity="0.2"/>
+    <path d="M88 128C88 108 108 96 130 100C150 104 158 120 150 134C140 150 108 152 96 142Z" fill="none" stroke="#303D37" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M150 110c8-4 14-2 18 2-6 2-10 4-14 8" fill="none" stroke="#303D37" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <circle cx="126" cy="114" r="2" fill="#303D37" opacity="0.8"/>
+    <path d="M96 142c-4 8-2 16 4 20" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+    <path d="M120 152c-2 8 0 14 4 18" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+    <path d="M60 100c14-8 22-18 24-30" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.3"/>
+    <ellipse cx="168" cy="96" rx="14" ry="7.7" fill="none" stroke="#D4A45F" stroke-width="0.9" opacity="0.3"/><ellipse cx="168" cy="96" rx="26" ry="14.3" fill="none" stroke="#D4A45F" stroke-width="0.9" opacity="0.22999999999999998"/><ellipse cx="168" cy="96" rx="38" ry="20.9" fill="none" stroke="#D4A45F" stroke-width="0.9" opacity="0.15999999999999998"/>
+    <circle cx="74" cy="168" r="1.1" fill="#8FA78D" opacity="0.24"/><circle cx="140" cy="176" r="0.9" fill="#8FA78D" opacity="0.24"/>
+  </g>
+</svg>

@@ -39,30 +39,32 @@ describe('catalogue des résonances', () => {
     }
   });
 
-  it('associe chaque son et chaque photo à une licence CC0 ou domaine public', () => {
+  it('associe chaque son à une licence libre nommée et documentée', () => {
     for (const mystery of season.mysteries) {
       expect(mystery.credits.license).toMatch(/^(cc0|public domain)/i);
       expect(mystery.credits.url).toMatch(/^https:\/\/commons\.wikimedia\.org\//);
-      expect(mystery.photo?.credits.license).toMatch(/^(cc0|public domain)/i);
-      expect(mystery.photo?.credits.url).toMatch(/^https:\/\/commons\.wikimedia\.org\//);
-      expect(mystery.association).toBe('composition-editoriale');
+      expect(['CC0', 'domaine-public']).toContain(mystery.audioMetadata?.licenseClass);
+      // La classe de licence doit refléter la licence déclarée, jamais l'arrondir.
+      const declared = /^cc0/i.test(mystery.credits.license) ? 'CC0' : 'domaine-public';
+      expect(mystery.audioMetadata?.licenseClass).toBe(declared);
+      expect(mystery.photo).toBeUndefined();
     }
   });
 
   it('pointe vers des médias réellement présents dans le dépôt', () => {
     for (const mystery of season.mysteries) {
       const audio = statSync(`public/${mystery.audioSrc}`);
-      const photo = statSync(`public/${mystery.photo!.src}`);
+      const illustration = statSync(`public/${mystery.illustration!.src}`);
       expect(audio.size).toBeGreaterThan(10_000);
       expect(audio.size).toBeLessThan(210 * 1024);
-      expect(photo.size).toBeGreaterThan(15 * 1024);
-      expect(photo.size).toBeLessThan(125 * 1024);
+      expect(illustration.size).toBeGreaterThan(500);
+      expect(illustration.size).toBeLessThan(12 * 1024);
     }
   });
 
   it('reste sous huit mégaoctets au total', () => {
     const total = season.mysteries.reduce(
-      (sum, m) => sum + statSync(`public/${m.audioSrc}`).size + statSync(`public/${m.photo!.src}`).size,
+      (sum, m) => sum + statSync(`public/${m.audioSrc}`).size + statSync(`public/${m.illustration!.src}`).size,
       0,
     );
     expect(total).toBeLessThan(8 * 1024 * 1024);
@@ -73,7 +75,7 @@ describe('catalogue des résonances', () => {
     const parsed = JSON.parse(raw) as { season: Season };
     for (const mystery of parsed.season.mysteries) {
       expect(mystery.audioSrc).not.toMatch(/^https?:/);
-      expect(mystery.photo!.src).not.toMatch(/^https?:/);
+      expect(mystery.illustration!.src).not.toMatch(/^https?:/);
     }
   });
 
@@ -185,7 +187,7 @@ describe('studio', () => {
     const payload = JSON.parse(exportCatalog(season, createStudio()));
     expect(payload.mysteries).toHaveLength(25);
     expect(payload.mysteries[0].audio.license).toBeTruthy();
-    expect(payload.mysteries[0].photo.license).toBeTruthy();
+    expect(payload.mysteries[0].audio.license).toBeTruthy();
     expect(JSON.stringify(payload)).not.toMatch(/word|thought|note/i);
   });
 });

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="t-ailes-dans-le-feuillage d-ailes-dans-le-feuillage">
+  <title id="t-ailes-dans-le-feuillage">La liberté</title>
+  <desc id="d-ailes-dans-le-feuillage">Des ailes dans le feuillage — estampe acoustique originale</desc>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+
+    <path d="M40 168 C54 130 92 112 132 120 C120 148 92 176 40 168 Z" fill="#8FA78D" opacity="0.18"/>
+    <path d="M40 168C54 130 92 112 132 120C120 148 92 176 40 168Z" fill="none" stroke="#303D37" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M132 120c-16 12-38 34-56 44" fill="none" stroke="#303D37" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+    <path d="M96 84 C126 66 168 74 182 96 C160 118 122 120 100 106 Z" fill="#9BB8C5" opacity="0.2"/>
+    <path d="M96 84C126 66 168 74 182 96C160 118 122 120 100 106Z" fill="none" stroke="#303D37" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M96 84c28 8 56 12 86 12" fill="none" stroke="#303D37" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+    <path d="M100 106c26-4 52-10 76-10" fill="none" stroke="#303D37" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.3"/>
+    <path d="M120 86l-6 18" fill="none" stroke="#303D37" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.22"/><path d="M134 88l-6 18" fill="none" stroke="#303D37" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.22"/><path d="M148 90l-6 18" fill="none" stroke="#303D37" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.22"/><path d="M162 92l-6 18" fill="none" stroke="#303D37" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.22"/>
+    <circle cx="64" cy="132" r="1.2" fill="#8FA78D" opacity="0.28"/><circle cx="152" cy="132" r="1" fill="#8FA78D" opacity="0.28"/><circle cx="178" cy="140" r="0.9" fill="#8FA78D" opacity="0.28"/><circle cx="88" cy="152" r="0.8" fill="#8FA78D" opacity="0.28"/>
+  </g>
+</svg>

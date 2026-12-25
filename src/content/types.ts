@@ -112,7 +112,68 @@ export interface Mystery {
   listeningHint?: string;
   /** Photo de la source, révélée avec le nom. Absente tant que la base n'est pas nourrie. */
   photo?: MysteryPhoto;
+  /** L'estampe acoustique, révélée avec le nom de la source. */
+  illustration?: Illustration;
+  audioMetadata?: AudioMetadata;
+  /** La question d'identification, formulée sans révéler la réponse. */
+  identificationQuestion?: string;
+  /** Les trois énigmes de résonance, posées après l'identification. */
+  resonanceQuestions?: ResonanceQuestion[];
+  /** L'invitation à la seconde écoute, ouverte et sans réponse attendue. */
+  finalInvitation?: string;
+  /** Un mystère en brouillon ne sort jamais du tirage. */
+  publicationStatus?: PublicationStatus;
 }
+
+
+/** Une énigme de résonance : elle ne demande jamais de reconnaître le son. */
+export interface ResonanceSource {
+  title: string;
+  author: string;
+  date: string;
+  reference: string;
+}
+
+export interface ResonanceOption {
+  id: string;
+  text: string;
+}
+
+export interface ResonanceQuestion {
+  id: string;
+  question: string;
+  options: ResonanceOption[];
+  correctAnswerId: string;
+  revelation: string;
+  domains: string[];
+  actors: string[];
+  historicalPeriod: string;
+  geographicalContext: string;
+  sources: ResonanceSource[];
+  /** `verifie` pour un fait établi, `interpretation` pour une lecture assumée. */
+  verificationStatus: 'verifie' | 'interpretation';
+}
+
+/** L'estampe acoustique : une illustration originale, jamais une photographie. */
+export interface Illustration {
+  src: string;
+  alt: string;
+  credit: string;
+}
+
+export interface AudioMetadata {
+  durationSeconds: number;
+  sampleRate: number;
+  channels: number;
+  bitrateKbps: number;
+  format: string;
+  loudnessLufs: number | null;
+  truePeakDbtp: number | null;
+  sha256: string | null;
+  licenseClass: 'CC0' | 'domaine-public';
+}
+
+export type PublicationStatus = 'brouillon' | 'valide';
 
 export interface Season {
   id: string;

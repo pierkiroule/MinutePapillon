@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="t-ruisseau d-ruisseau">
+  <title id="t-ruisseau">La continuité</title>
+  <desc id="d-ruisseau">Un ruisseau — estampe acoustique originale</desc>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+
+    <path d="M32 92 C74 78 168 84 208 96 L208 148 C168 136 74 142 32 130 Z" fill="#9BB8C5" opacity="0.16"/>
+    <path d="M36 100c30-8 52 6 84-2s54 6 86-2" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/><path d="M36 109c30-8 52 6 84-2s54 6 86-2" fill="none" stroke="#303D37" stroke-width="0.7200000000000001" stroke-linecap="round" stroke-linejoin="round" opacity="0.34"/><path d="M36 118c30-8 52 6 84-2s54 6 86-2" fill="none" stroke="#303D37" stroke-width="0.64" stroke-linecap="round" stroke-linejoin="round" opacity="0.28"/><path d="M36 127c30-8 52 6 84-2s54 6 86-2" fill="none" stroke="#303D37" stroke-width="0.56" stroke-linecap="round" stroke-linejoin="round" opacity="0.22000000000000003"/><path d="M36 136c30-8 52 6 84-2s54 6 86-2" fill="none" stroke="#303D37" stroke-width="0.48000000000000004" stroke-linecap="round" stroke-linejoin="round" opacity="0.16000000000000003"/>
+      <ellipse cx="78" cy="166" rx="14" ry="9" fill="#C6A98F" opacity="0.35" transform="rotate(10 78 166)"/>
+      <path d="M66.8 166a14 9 0 0 1 21 0" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+      <ellipse cx="124" cy="176" rx="18" ry="10" fill="#C6A98F" opacity="0.35" transform="rotate(-8 124 176)"/>
+      <path d="M109.6 176a18 10 0 0 1 27 0" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+      <ellipse cx="172" cy="164" rx="11" ry="7" fill="#C6A98F" opacity="0.35" transform="rotate(16 172 164)"/>
+      <path d="M163.2 164a11 7 0 0 1 16.5 0" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+    <path d="M56 130c10-4 18 4 28 0s18 4 28 0" fill="none" stroke="#303D37" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.25"/>
+    <circle cx="64" cy="84" r="1" fill="#9BB8C5" opacity="0.3"/><circle cx="140" cy="76" r="1.1" fill="#9BB8C5" opacity="0.3"/><circle cx="186" cy="88" r="0.9" fill="#9BB8C5" opacity="0.3"/>
+  </g>
+</svg>

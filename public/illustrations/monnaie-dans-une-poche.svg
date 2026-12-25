@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="t-monnaie-dans-une-poche d-monnaie-dans-une-poche">
+  <title id="t-monnaie-dans-une-poche">La monnaie</title>
+  <desc id="d-monnaie-dans-une-poche">De la monnaie dans une poche — estampe acoustique originale</desc>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+
+    <path d="M78 86 C74 126 78 168 98 180 C114 190 138 188 152 176 C168 162 168 120 162 88 C146 98 94 98 78 86 Z" fill="#A9805C" opacity="0.16"/>
+    <path d="M78 86C74 126 78 168 98 180C114 190 138 188 152 176C168 162 168 120 162 88" fill="none" stroke="#303D37" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M78 86C94 98 146 98 162 88" fill="none" stroke="#303D37" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M84 92c2 26 2 60 8 82" fill="none" stroke="#303D37" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.25" stroke-dasharray="3 5"/>
+    <ellipse cx="104" cy="126" rx="12" ry="12" fill="#D4A45F" opacity="0.35"/>
+    <path d="M92 126a12 12 0 1 1 24 0" fill="none" stroke="#303D37" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M98 122c3 4 8 5 12 3" fill="none" stroke="#303D37" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+    <ellipse cx="140" cy="112" rx="8" ry="8" fill="#D4A45F" opacity="0.3"/>
+    <path d="M132 112a8 8 0 1 1 16 0" fill="none" stroke="#303D37" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+    <ellipse cx="150" cy="148" rx="7" ry="7" fill="#D4A45F" opacity="0.28"/>
+    <path d="M143 148a7 7 0 1 1 14 0" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+    <path d="M104 146c-2 10-2 18 0 26" fill="none" stroke="#303D37" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.2" stroke-dasharray="3 5"/>
+    <circle cx="90" cy="164" r="1" fill="#D4A45F" opacity="0.24"/><circle cx="148" cy="166" r="0.9" fill="#D4A45F" opacity="0.24"/>
+  </g>
+</svg>

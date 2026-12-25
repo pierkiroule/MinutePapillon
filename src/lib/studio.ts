@@ -67,8 +67,8 @@ export function exportCatalog(season: Season, studio: StudioState): string {
   return `${JSON.stringify(payload, null, 2)}\n`;
 }
 
-export function downloadText(filename: string, text: string): void {
-  const blob = new Blob([text], { type: 'application/json' });
+export function downloadText(filename: string, text: string, type = 'application/json'): void {
+  const blob = new Blob([text], { type });
   const url = URL.createObjectURL(blob);
   const link = document.createElement('a');
   link.href = url;

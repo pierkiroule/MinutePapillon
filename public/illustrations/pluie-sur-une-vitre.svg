@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="t-pluie-sur-une-vitre d-pluie-sur-une-vitre">
+  <title id="t-pluie-sur-une-vitre">Le refuge</title>
+  <desc id="d-pluie-sur-une-vitre">Pluie sur une vitre — estampe acoustique originale</desc>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+
+    <path d="M40 44 L200 44 L200 196 L40 196 Z" fill="#9BB8C5" opacity="0.1"/>
+    <path d="M40 44L200 44L200 196L40 196Z" fill="none" stroke="#303D37" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M120 44L120 196" fill="none" stroke="#303D37" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.28"/>
+    <path d="M40 120L200 120" fill="none" stroke="#303D37" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.28"/>
+    <path d="M72 79.4 C77.4 87.8 78 94.4 72 98 C66 94.4 66.6 87.8 72 79.4Z" fill="#9BB8C5" opacity="0.45"/>
+    <path d="M148 64.55 C152.05 70.85 152.5 75.8 148 78.5 C143.5 75.8 143.95 70.85 148 64.55Z" fill="#9BB8C5" opacity="0.4"/>
+    <path d="M96 139.5 C100.5 146.5 101 152 96 155 C91 152 91.5 146.5 96 139.5Z" fill="#9BB8C5" opacity="0.42"/>
+    <path d="M170 123.3 C176.3 133.1 177 140.8 170 145 C163 140.8 163.7 133.1 170 123.3Z" fill="#9BB8C5" opacity="0.35"/>
+    <path d="M72 100c2 14-4 22 2 34" fill="none" stroke="#303D37" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.4"/>
+    <path d="M96 158c-3 12 3 20-1 30" fill="none" stroke="#303D37" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+    <path d="M170 148c2 10-3 16 1 24" fill="none" stroke="#303D37" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.3"/>
+    <path d="M40 176 C86 168 148 184 200 174 L200 196 L40 196 Z" fill="#9BB8C5" opacity="0.2"/>
+  </g>
+</svg>

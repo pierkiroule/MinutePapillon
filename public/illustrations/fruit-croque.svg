@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="t-fruit-croque d-fruit-croque">
+  <title id="t-fruit-croque">Le croquant</title>
+  <desc id="d-fruit-croque">Un fruit qu'on croque — estampe acoustique originale</desc>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+
+    <path d="M120 74 C154 74 176 102 174 134 C172 168 148 190 120 190 C92 190 68 168 66 134 C64 102 86 74 120 74 Z" fill="#BF8978" opacity="0.18"/>
+    <path d="M120 74C154 74 176 102 174 134C172 168 148 190 120 190C92 190 68 168 66 134C64 102 86 74 120 74Z" fill="none" stroke="#303D37" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M150 82 C168 92 176 112 174 132 C168 108 160 94 146 86 Z" fill="#D4A45F" opacity="0.16"/>
+    <path d="M120 74c2-12 10-18 20-20" fill="none" stroke="#303D37" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M138 48 C152 40 168 46 170 58 C160 66 144 62 138 48 Z" fill="#8FA78D" opacity="0.3"/>
+    <path d="M138 48C152 40 168 46 170 58C160 66 144 62 138 48Z" fill="none" stroke="#303D37" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M104 96c-8 10-10 26-6 40" fill="none" stroke="#303D37" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.3"/>
+    <path d="M120 96a16 16 0 1 0 0.1 0" fill="none" stroke="#303D37" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" opacity="0"/>
+    <path d="M104 120a18 18 0 0 1 26-12" fill="none" stroke="#303D37" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+    <circle cx="96" cy="150" r="1.1" fill="#BF8978" opacity="0.3"/><circle cx="150" cy="156" r="0.9" fill="#BF8978" opacity="0.3"/><circle cx="120" cy="168" r="0.8" fill="#BF8978" opacity="0.3"/>
+  </g>
+</svg>

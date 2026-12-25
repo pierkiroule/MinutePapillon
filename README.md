@@ -1,206 +1,153 @@
-# La minute du papillon sonore
+# Minute papillon •°
 
-**Posons-nous sur ces ptits riens du quotidien !**
+**En quête du merveilleux du quotidien.**
 
-> Une minute pour jouer. Toute une journée pour s’émerveiller.
+> Une minute pour jouer. Toute une journée pour s'émerveiller.
 
-La minute du papillon sonore est un petit jeu quotidien de curiosité sonore et poétique. Chaque jour, un son mystérieux venu du quotidien : on l’écoute, on tente de le reconnaître, on découvre ce qu’il était vraiment — puis on le réécoute autrement.
+Minute papillon est un jeu quotidien d'écoute sensible. On écoute un son du
+quotidien, on le reconnaît, puis on découvre **trois mondes** qu'il relie : une
+histoire, une société, une science, un poème. Chaque réponse ouvre sa source.
 
-Un même son, deux écoutes. La première pour deviner, la seconde pour s’émerveiller.
+Le son n'est plus la devinette : il est la porte. Ce qui se joue, c'est ce que
+le son réveille — un fait, une mémoire, une image du monde.
 
-Le logotype est **une double lemniscate** : deux infinis croisés, une lemniscate par paire d’ailes, dont le point de croisement tient lieu de corps. Les lobes hauts sont étirés, les lobes bas resserrés — deux ailes antérieures, deux ailes postérieures. Le titre est posé au-dessus, comme sur une planche naturaliste. Les quatre lobes, le corps, l’ocelle et le halo se colorent à l’aquarelle au fil des sons cueillis — jamais selon la réussite aux devinettes.
+Aucun classement, aucun score, aucune série à préserver, aucun échec. Une minute
+de jeu, puis le monde réel.
 
 <p align="center">
-  <img src="docs/captures/home.webp" width="200" alt="Accueil — le logotype en double lemniscate et le bouton Mon mystère du jour" />
-  <img src="docs/captures/guess.webp" width="200" alt="Deviner — extrait sonore, quatre propositions, trois essais" />
-  <img src="docs/captures/contemplate.webp" width="200" alt="Contempler — la source révélée et la réécoute" />
-  <img src="docs/captures/photo.webp" width="200" alt="Proposer une photo — préparation locale et envoi à la modération" />
-  <img src="docs/captures/herbarium.webp" width="200" alt="L’herbier sonore — spécimen avec sa signature acoustique" />
+  <img src="docs/captures/home.webp" width="180" alt="Accueil — le logotype et le bouton Mon mystère du jour" />
+  <img src="docs/captures/guess.webp" width="180" alt="Deviner — extrait sonore, quatre propositions, trois essais" />
+  <img src="docs/captures/reveal.webp" width="180" alt="Révéler — la source, son estampe acoustique, le monde sonore" />
+  <img src="docs/captures/monde.webp" width="180" alt="Un des trois mondes — une énigme de résonance documentée" />
+  <img src="docs/captures/garder.webp" width="180" alt="Garder — le mot emporté rejoint l'herbier" />
+  <img src="docs/captures/herbier.webp" width="180" alt="L'herbier sonore — estampe, signature acoustique, mot gardé" />
 </p>
 
+## Ce qui a changé dans cette refonte
 
-## Les résonances du quotidien (seconde saison)
-
-Vingt-cinq couples **son + photographie**, tous hébergés dans le dépôt, tous sous licence
-CC0 ou domaine public, vérifiés fichier par fichier. Aucun appel réseau n'est nécessaire
-pour jouer : ni API, ni CDN, ni police distante.
-
-Deux parcours partagent la même sonothèque :
-
-- **Le jeu** — deviner la source en trois essais, découvrir, garder un mot dans l'herbier.
-- **La résonance** — écouter sans chercher, voir la photographie, recevoir une question
-  ouverte, garder un mot si on le souhaite (`docs/resonance.md`).
-
-Le mystère du jour est tiré au hasard parmi les sons validés encore inconnus : aucune série
-à préserver, aucune pénalité, aucun échec.
-
-### Le studio
-
-Un lien discret « Studio » ouvre une page locale de contrôle : écouter, lire les licences,
-valider ou écarter un mystère, prévisualiser les deux expériences, exporter le catalogue
-(`docs/studio.md`).
-
-### Chaîne de production des médias
-
-```bash
-node scripts/prospect-media.mjs   # prospection Commons, vérification CC0, téléchargement, optimisation
-node scripts/build-catalog.mjs    # catalogue JSON, CREDITS.md, docs/sonotheque.md
-npm test                          # dont les tests de licences et de poids des médias
-```
-
-Le plan éditorial vit dans `scripts/media-plan.json`, la traçabilité dans
-`scripts/media-manifest.json`, et le résultat publié dans `src/content/resonances.json`.
-Voir `docs/sonotheque.md` pour la liste des fichiers, leurs auteurs et leurs licences.
-
-### Limites assumées
-
-Les photographies illustrent le sujet : elles ne prouvent pas la provenance du son. Chaque
-mystère est donc déclaré `composition-editoriale`, et l'interface ne prétend jamais montrer
-« l'image du son ». Sept sujets prévus n'avaient pas de couple acceptable en CC0 ; ils ont été
-remplacés par des sons équivalents, documentés dans le plan éditorial.
-
-## Ce que le jeu ne fait pas
-
-Aucun classement, aucun score, aucun chronomètre, aucune série à préserver, aucune pénalité, aucun échec, aucune publicité, aucune mécanique de rappel culpabilisant. Le jeu ne demande ni compte, ni e-mail, ni téléphone.
-
-Ce n’est ni un outil thérapeutique, ni un programme de développement personnel, ni une validation scientifique. C’est un jeu, et il doit le rester.
+- **La photographie a disparu du produit.** Aucune photo n'est affichée, aucun
+  champ `photo` n'existe plus dans le catalogue. Le jeu est exclusivement sonore.
+- **Chaque son porte trois énigmes de résonance** (25 sons × 3 = 75), chacune avec
+  sa révélation documentée et ses sources datées.
+- **Les images sont des estampes acoustiques originales**, dessinées en SVG pour
+  ce projet (`scripts/build-illustrations.mjs`), hébergées dans le dépôt.
+- **Un studio documentaire** permet de relire les trois mondes, vérifier les
+  licences, importer une estampe nettoyée et chercher un son libre dans Commons.
+- **Les écrans orphelins ont été retirés** : plus de proposition de photo, plus
+  de second parcours concurrent. Un seul chemin, six temps.
 
 ## Le parcours
 
-1. **Le rendez-vous** — l’accueil, le logotype papillon, un bouton : « Mon mystère du jour ».
-2. **Deviner** — un extrait de 3 à 8 secondes, quatre propositions plausibles, trois essais, des formulations douces.
-3. **Contempler** — la source est révélée, avec son titre poétique et une phrase ; une réécoute de 15 à 30 secondes du même enregistrement est proposée, jamais imposée. Sous le son, « le monde sonore » : six observations très détaillées du signal — densité des événements, attaques, registre, silences — qui s’ouvrent un à un pendant l’écoute.
-4. **Garder** — un mot emporté, ou aucun ; le mystère rejoint l’herbier et une nuance se diffuse dans les ailes du papillon.
-5. **Prolonger** — une invitation à écouter le monde réel, et la possibilité de mystifier un proche.
+1. **Le rendez-vous** — l'accueil, le logotype, un bouton : « Mon mystère du jour ».
+2. **Deviner** — un extrait de 3 à 8 secondes, quatre propositions plausibles,
+   trois essais, des formulations douces, aucun son d'erreur.
+3. **Révéler** — le nom de la source, son titre poétique, l'estampe acoustique,
+   puis « le monde sonore » : des observations concrètes du signal qui s'ouvrent
+   une à une pendant l'écoute.
+4. **Les trois mondes** — trois énigmes de résonance. Chaque réponse, juste ou
+   non, ouvre immédiatement sa révélation et ses sources. Aucun cumul de points.
+5. **Garder** — un mot emporté, ou aucun ; le mystère rejoint l'herbier et une
+   nuance se diffuse dans les ailes du papillon.
+6. **Prolonger** — une invitation à écouter le monde réel, et la possibilité de
+   mystifier un proche.
+
+## La sonothèque
+
+25 enregistrements authentiques, tous dans le dépôt, tous vérifiés fichier par
+fichier sur Wikimedia Commons : **8 en CC0**, **17 en domaine public**. Le
+domaine public n'est jamais requalifié en CC0 : chaque ligne de `CREDITS.md`
+donne la licence réellement constatée.
+
+Traitement : fenêtre de 12 s, normalisation EBU R128 à −18 LUFS, crête bornée,
+fondus de 80 ms, MP3 128 kb/s 44,1 kHz stéréo, métadonnées supprimées. Aucune
+réverbération, aucune spatialisation, aucun effet décoratif.
+
+Poids : **4,7 Mo** d'audio et **54 Ko** d'estampes pour la saison jouable.
 
 ## Stack
 
-React 18 · Vite 5 · TypeScript · CSS natif · SVG · Web Audio API · MediaRecorder · IndexedDB + localStorage · PWA.
+React 18 · Vite 5 · TypeScript · CSS natif · SVG · Web Audio API · MediaRecorder ·
+IndexedDB + localStorage · PWA.
 
-Aucun backend, aucun compte, aucune API payante, aucune IA en production, aucun traqueur, aucune police distante.
+Aucun backend, aucun compte, aucune API payante, aucune IA en production, aucun
+traqueur, aucune police distante.
 
 ## Démarrer
 
 ```bash
 npm install
-npm run dev        # http://localhost:5173/MinutePapillon/
+npm run dev      # http://localhost:5173/MinutePapillon/
+npm test         # 107 tests (vitest)
+npm run build    # dist/ + service worker versionné
+npm run preview  # sert dist/ sur le chemin de GitHub Pages
 ```
 
-```bash
-npm run test       # 85 tests unitaires et d’intégrité
-npm run build      # tsc -b && vite build  → dist/
-npm run preview    # sert le build sur http://localhost:4173/MinutePapillon/
-```
-
-Parcours navigateur automatisés (mobile et bureau), sur le build de production :
-
-```bash
-npm run build
-npm run preview -- --port 4173 &
-node scripts/e2e.mjs http://localhost:4173/MinutePapillon/
-```
-
-Le script utilise le Chromium du système via `playwright-core` (`CHROMIUM_PATH` pour changer de binaire). Les captures sont écrites dans `.e2e-shots/`.
-
-Il couvre : lecture réelle et arrêt, quatre propositions, trois essais sans
-pénalité, révélation, dérive douce, herbier, mode démonstration, mystère
-partagé, navigation clavier, import et découpage, enregistrement au
-microphone (périphérique simulé), export HTML autonome rouvert en `file://`,
-export du bilan et rechargement hors connexion.
-
-## Modes d’URL
+## Modes d'URL
 
 | URL | Effet |
-|-----|-------|
-| `/MinutePapillon/` | jeu quotidien normal |
-| `/MinutePapillon/?demo=1` | démonstration : les sept mystères sont accessibles immédiatement, stockage totalement séparé |
-| `/MinutePapillon/?mystere=<id>` | mystère officiel partagé, jouable tout de suite, sans toucher à la progression du destinataire |
+| --- | --- |
+| `/` | le jeu quotidien |
+| `/?demo=1` | démonstration : les 25 mystères, progression isolée |
+| `/?mystere=<id>` | un mystère partagé, jouable sans toucher à sa progression |
+| `/?studio=1` | le studio documentaire |
 
 ## Structure
 
 ```
 src/
-  content/        catalogue éditorial (aucune logique d’interface)
-    types.ts        types + catégories + zones du papillon
-    season-one.ts   les sept mystères de la saison 1
-    validate.ts     validation des contenus
-    catalog.ts      accès, saisons disponibles, erreurs au démarrage
-    audio-manifest.json  durées réelles des fichiers (vérifiées par les tests)
-  lib/            moteurs indépendants de React
-    audioEngine.ts  lecture, analyse, arrêt, libération des ressources
-    useMysteryPlayer.ts  branchement React du moteur audio
-    progress.ts     calendrier, découvertes, coloration
-    experiment.ts   mesures locales et export
-    quiz.ts         trois essais, ordre stable des propositions
-    signature.ts    enveloppe acoustique → tracé SVG
-    standalone.ts   génération sécurisée d’un mystère HTML autonome
-    share.ts        partage natif, copie, téléchargement
-    photo.ts        redimensionnement, paquet de proposition, canal de modération
-    storage.ts, idb.ts, dates.ts, mode.ts, assets.ts
-  components/     Logotype (double lemniscate + titre), papillon audioréactif, boutons
-  screens/        accueil, deviner, contempler, garder, prolonger, herbier, création, photo, bilan
-  styles/app.css  direction artistique
-public/
-  audio/          les sept enregistrements (MP3)
-  photos/         photos de la base (WebP) — voir docs/photos-et-moderation.md
-  icons/          icônes PWA originales
-  manifest.webmanifest
-scripts/
-  process-audio.mjs  découpe + normalisation EBU R128
-  audio-sources.json sources et fenêtres
-  sw-plugin.ts       service worker versionné par contenu
-  e2e.mjs            parcours navigateur
-tests/            contenus, essais, calendrier, papillon, signatures, export, HTML autonome, audio
+  content/     types, catalogue JSON généré, validation, saison 1 historique
+  lib/         audio, progression, herbier, studio, ateliers, quiz, export
+  screens/     Home, PlayFlow (Deviner → Révéler → 3 mondes → Garder → Prolonger), Herbier, Studio…
+  components/  Papillon SVG audioréactif, boutons, logotype
+scripts/       prospection, estampes, catalogue, contenus de résonance
+public/        audio/, illustrations/, icons/, manifest, service worker
+docs/          sonothèque, ajouter un mystère, studio, estampes, expérimentation
 ```
 
 ## Ajouter un mystère
 
-Procédure complète : [`docs/ajouter-un-mystere.md`](docs/ajouter-un-mystere.md). En résumé :
+Voir `docs/ajouter-un-mystere.md` : le son, l'estampe, les trois énigmes, la
+validation. En résumé :
 
-1. choisir un enregistrement du quotidien et **vérifier sa licence** ;
-2. l’ajouter à `scripts/audio-sources.json`, lancer `node scripts/process-audio.mjs` ;
-3. décrire le mystère dans `src/content/season-one.ts` (ou une nouvelle saison) ;
-4. mettre à jour `src/content/audio-manifest.json` et `CREDITS.md` ;
-5. `npm run test` : la validation refuse les contenus incomplets.
+```bash
+# 1. déposer le son dans public/audio/resonances/<id>.mp3 et le déclarer dans scripts/media-plan.json
+# 2. dessiner l'estampe : public/illustrations/<id>.svg (ou l'importer via le studio)
+# 3. écrire les trois énigmes dans scripts/resonance-content.mjs
+node scripts/build-catalog.mjs
+npm test
+```
 
-## Les photos de la base
-
-La révélation peut s’accompagner d’une photo de la source. Elle est facultative,
-n’apparaît qu’au moment de la révélation, et n’est affichée que si ses crédits
-sont complets (`photo.credits`).
-
-La base n’est pas encore remplie : les photos arrivent par **contributions
-modérées**. Depuis la révélation ou l’accueil, « Proposer une photo » permet de
-photographier ou choisir une image, de la recadrer et de la compresser sur
-l’appareil (WebP, 1400 px au plus), puis de préparer un fichier `proposition-photo-*.json`.
-Rien n’est envoyé automatiquement : le joueur dépose lui-même ce fichier sur le
-dépôt du projet, ou l’envoie par le canal de l’expérimentation.
-
-Procédure de modération, critères de relecture et format d’intégration :
-[`docs/photos-et-moderation.md`](docs/photos-et-moderation.md).
-
-Aucun composant d’interface n’a besoin d’être modifié pour accueillir un nouveau mystère ou une nouvelle saison.
+Le moteur ne change jamais : il lit le catalogue et affiche ce qu'il trouve.
 
 ## Données et vie privée
 
-Tout reste sur l’appareil : progression, mots choisis, mesures d’usage, enregistrements personnels. Rien n’est transmis automatiquement. Le bilan JSON est exporté uniquement sur demande, sans identifiant, sans mots personnels, sans enregistrements. Un bouton permet de tout effacer (`Retour d’expérience`).
+Tout reste sur l'appareil : progression, mots gardés, journal d'expérimentation.
+Aucun identifiant, aucun envoi automatique. L'export du bilan est volontaire et
+ne contient ni les enregistrements personnels ni les mots saisis
+(`docs/experimentation.md`).
 
 ## Déploiement
 
-Le build est prévu pour GitHub Pages avec `base: '/MinutePapillon/'` et un service worker généré à chaque build (version dérivée du contenu, donc jamais bloqué sur une ancienne version).
-
-- Application : <https://pierkiroule.github.io/MinutePapillon/>
-- Démonstration : <https://pierkiroule.github.io/MinutePapillon/?demo=1>
-
-Le workflow `.github/workflows/deploy.yml` installe, teste, compile et publie `dist/` à chaque intégration dans `main`. Il nécessite que GitHub Pages soit réglé sur **GitHub Actions** (Settings → Pages → Build and deployment → Source : GitHub Actions). Ce réglage ne peut pas être fait par le dépôt lui-même.
+GitHub Pages, via `.github/workflows/deploy.yml` : tests, build, publication de
+`dist/` sur `main`. URL : <https://pierkiroule.github.io/MinutePapillon/>.
 
 ## Limites connues
 
-- Safari iOS impose une interaction avant toute lecture : rien ne démarre automatiquement, et le premier son peut demander un second appui si le contexte audio a été suspendu par le système.
-- Les fichiers HTML de mystères personnels s’ouvrent mal depuis certaines messageries et depuis iOS ; il faut alors passer par Fichiers ou un navigateur.
-- Aucun lien public n’est généré pour les créations personnelles : il n’y a pas de backend, donc pas d’hébergement.
-- Les signatures graphiques de l’herbier sont calculées localement au premier affichage puis mises en cache ; la toute première ouverture d’un specimen peut demander un court décodage.
+- Les enregistrements viennent de Commons : leur qualité acoustique est celle du
+  dépôt d'origine, pas d'une prise de son commandée.
+- 17 fichiers sont en domaine public, pas en CC0 : réutilisation libre mais
+  l'attribution reste due selon la licence d'origine, citée dans `CREDITS.md`.
+- Les énigmes marquées `interpretation` dans le studio sont des lectures
+  documentées, pas des faits établis.
+- Aucun test sur appareil physique (iOS Safari, Android Chrome) n'a été mené
+  dans cet environnement : seuls Chromium mobile et desktop ont été vérifiés.
+- La saison 1 historique (« Les petits riens », 7 sons de la première version)
+  reste dans le catalogue pour les liens déjà partagés : elle ajoute 2,5 Mo au
+  build. La retirer consiste à supprimer `seasonOne` de `seasons` dans
+  `src/content/catalog.ts` et les fichiers `public/audio/*.mp3`.
 
 ## Crédits
 
-Voir [`CREDITS.md`](CREDITS.md). Sept enregistrements, tous sous CC0 1.0, provenant de Freesound, découpés et normalisés sans traitement décoratif.
+`CREDITS.md` (sons, licences, traitements) et `docs/sonotheque.md` (tableau
+complet, poids, mesure de sonie). Les estampes sont des créations originales du
+projet.

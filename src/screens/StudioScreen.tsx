@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react';
 import { assetUrl } from '../lib/assets';
 import { exportCatalog, downloadText, effectiveStatus, toggleMystery, setStatus } from '../lib/studio';
 import type { StudioState } from '../lib/studio';
+import { StudioAteliers } from './StudioAteliers';
 import type { Season } from '../content/types';
 
 interface StudioScreenProps {
@@ -73,9 +74,15 @@ export function StudioScreen({ season, studio, onUpdate, onBack, onPreview }: St
               {open ? (
                 <div className="studio__body">
                   <audio controls preload="none" src={assetUrl(mystery.audioSrc)} />
-                  {mystery.photo ? (
-                    <figure className="photo-card photo-card--studio">
-                      <img src={assetUrl(mystery.photo.src)} alt={mystery.photo.alt} loading="lazy" decoding="async" />
+                  {mystery.illustration ? (
+                    <figure className="studio-estampe">
+                      <img
+                        src={assetUrl(mystery.illustration.src)}
+                        alt={mystery.illustration.alt}
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <figcaption className="tiny">{mystery.illustration.credit}</figcaption>
                     </figure>
                   ) : null}
                   <dl className="studio__credits">
@@ -90,22 +97,49 @@ export function StudioScreen({ season, studio, onUpdate, onBack, onPreview }: St
                         licence
                       </a>
                     </dd>
-                    {mystery.photo ? (
-                      <>
-                        <dt>Photographie</dt>
-                        <dd>
-                          {mystery.photo.credits.author} · {mystery.photo.credits.license} ·{' '}
-                          <a href={mystery.photo.credits.url} target="_blank" rel="noreferrer">
-                            source
-                          </a>
-                        </dd>
-                      </>
-                    ) : null}
+                    <dt>Licence</dt>
+                    <dd>
+                      {mystery.audioMetadata?.licenseClass === 'CC0'
+                        ? 'CC0 — réutilisation libre'
+                        : 'Domaine public — pas du CC0, cité tel quel'}
+                      {mystery.audioMetadata
+                        ? ` · ${mystery.audioMetadata.durationSeconds.toFixed(1)} s · ${mystery.audioMetadata.loudnessLufs ?? '—'} LUFS · crête ${mystery.audioMetadata.truePeakDbtp ?? '—'} dBTP`
+                        : ''}
+                    </dd>
                     <dt>Question</dt>
                     <dd>{mystery.resonanceQuestion ?? '—'}</dd>
                     <dt>Vérifié le</dt>
                     <dd>{mystery.verifiedAt ?? '—'}</dd>
                   </dl>
+                  <div className="studio__mondes">
+                    <p className="eyebrow">Les trois mondes</p>
+                    {(mystery.resonanceQuestions ?? []).map((question, index) => (
+                      <section key={question.id} className="studio-monde">
+                        <p className="tiny">
+                          {index + 1} · {question.domains.join(' · ')} · {question.verificationStatus}
+                        </p>
+                        <p>
+                          <strong>{question.question}</strong>
+                        </p>
+                        <p className="tiny">
+                          Réponse :{' '}
+                          {question.options.find((option) => option.id === question.correctAnswerId)?.text ?? '—'}
+                        </p>
+                        <p className="muted">{question.revelation}</p>
+                        <ul className="studio-monde__sources">
+                          {question.sources.map((source) => (
+                            <li key={`${source.title}-${source.date}`}>
+                              {source.title} — {source.author}, {source.date}. {source.reference}
+                            </li>
+                          ))}
+                        </ul>
+                      </section>
+                    ))}
+                    {(mystery.resonanceQuestions ?? []).length === 0 ? (
+                      <p className="tiny">Aucune énigme : ce mystère ne peut pas être publié.</p>
+                    ) : null}
+                    <p className="tiny">Invitation finale : {mystery.finalInvitation ?? '—'}</p>
+                  </div>
                   <div className="actions actions--wrap">
                     <button type="button" className="btn btn--ghost" onClick={() => onPreview(mystery.id, 'jeu')}>
                       Prévisualiser le jeu
@@ -130,6 +164,8 @@ export function StudioScreen({ season, studio, onUpdate, onBack, onPreview }: St
           );
         })}
       </ul>
+
+      <StudioAteliers />
     </div>
   );
 }

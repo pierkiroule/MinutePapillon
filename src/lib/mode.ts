@@ -7,6 +7,7 @@ export type Mode =
 
 export const DEMO_QUERY = 'demo';
 export const SHARED_QUERY = 'mystere';
+export const STUDIO_QUERY = 'studio';
 
 /** `?demo=1` isole complètement la démonstration ; `?mystere=<id>` ouvre un mystère partagé. */
 export function resolveMode(search: string): Mode {

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="t-tic-tac-horloge d-tic-tac-horloge">
+  <title id="t-tic-tac-horloge">Le temps suspendu</title>
+  <desc id="d-tic-tac-horloge">Tic-tac d'une horloge — estampe acoustique originale</desc>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+
+    <ellipse cx="120" cy="118" rx="76" ry="76" fill="#D4A45F" opacity="0.1"/>
+    <path d="M120 42a76 76 0 1 1-0.1 0" fill="none" stroke="#303D37" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M120 52a66 66 0 1 1-0.1 0" fill="none" stroke="#303D37" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+    <path d="M120 64L120 52" fill="none" stroke="#303D37" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/><path d="M150 66.04L153 60.84" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/><path d="M171.96 88L177.16 85" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/><path d="M174 118L186 118" fill="none" stroke="#303D37" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/><path d="M171.96 148L177.16 151" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/><path d="M150 169.96L153 175.16" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/><path d="M120 172L120 184" fill="none" stroke="#303D37" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/><path d="M90 169.96L87 175.16" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/><path d="M68.04 148L62.84 151" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/><path d="M66 118L54 118" fill="none" stroke="#303D37" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/><path d="M68.04 88L62.84 85" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/><path d="M90 66.04L87 60.84" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+    <path d="M120 118L120 74" fill="none" stroke="#303D37" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <path d="M120 118L158 132" fill="none" stroke="#303D37" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+    <circle cx="120" cy="118" r="3.2" fill="#303D37" opacity="0.7"/>
+    <path d="M78 168a44 44 0 0 1 84 0" fill="none" stroke="#303D37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.35" stroke-dasharray="2 5"/>
+    <path d="M120 156v34" fill="none" stroke="#303D37" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+    <ellipse cx="120" cy="192" rx="12" ry="6" fill="#D4A45F" opacity="0.35"/>
+    <circle cx="72" cy="96" r="1.1" fill="#D4A45F" opacity="0.22"/><circle cx="166" cy="104" r="0.9" fill="#D4A45F" opacity="0.22"/><circle cx="96" cy="168" r="1" fill="#D4A45F" opacity="0.22"/><circle cx="150" cy="176" r="0.8" fill="#D4A45F" opacity="0.22"/><circle cx="120" cy="60" r="0.9" fill="#D4A45F" opacity="0.22"/>
+  </g>
+</svg>
