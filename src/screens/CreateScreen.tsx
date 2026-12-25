@@ -324,7 +324,7 @@ export function CreateScreen({
       mysteryEnd: trim.end,
       contemplationStart: trim.start,
       contemplationEnd: Math.min(source.duration, trim.start + 20),
-      creditsLine: 'Mystère créé avec La minute du papillon sonore. Enregistrement personnel, partagé par son auteur.',
+      creditsLine: 'Mystère créé avec Minute papillon •°. Enregistrement personnel, partagé par son auteur.',
       accent: accentColor,
     });
     const slug = (title.trim() || 'mystere')
@@ -384,7 +384,7 @@ export function CreateScreen({
         <button type="button" className="linkish" onClick={onBack}>
           ← Retour
         </button>
-        <p className="topbar__brand">La minute du papillon sonore</p>
+        <p className="topbar__brand">Minute papillon •°</p>
       </div>
 
       <div className="stack stack--loose">

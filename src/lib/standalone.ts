@@ -85,7 +85,7 @@ export function buildStandaloneHtml(input: StandaloneInput): string {
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>${escapeHtml(input.title)} — La minute du papillon sonore</title>
+<title>${escapeHtml(input.title)} — Minute papillon •°</title>
 <style>
   :root { --ivory:#F7F3E9; --ink:#303D37; --accent:${accent}; }
   * { box-sizing: border-box; }
@@ -121,7 +121,7 @@ export function buildStandaloneHtml(input: StandaloneInput): string {
 </head>
 <body>
 <main>
-  <p class="brand">La minute du papillon sonore</p>
+  <p class="brand">Minute papillon •°</p>
   <svg class="butterfly" viewBox="0 0 200 160" role="img" aria-label="Papillon à l'encre">
     <g fill="none" stroke="#303D37" stroke-width="1.4" stroke-linecap="round">
       <path d="M100 62c-6-26-30-42-52-40-18 2-26 18-20 34 5 14 20 22 38 24 14 2 26-2 34-18z" fill="rgba(143,167,141,.16)"/>
@@ -142,7 +142,7 @@ export function buildStandaloneHtml(input: StandaloneInput): string {
     <p class="poem" id="poem"></p>
     <button id="again" type="button">L'écouter autrement</button>
   </section>
-  <p class="credits">${escapeHtml(input.creditsLine)}<br />Créé avec La minute du papillon sonore — Posons-nous sur ces ptits riens du quotidien !</p>
+  <p class="credits">${escapeHtml(input.creditsLine)}<br />Créé avec Minute papillon •° — En quête du merveilleux du quotidien.</p>
   <p class="footer">Les petits riens continuent dehors.</p>
 </main>
 <audio id="audio" preload="auto" src="${escapeHtml(input.audioDataUrl)}"></audio>

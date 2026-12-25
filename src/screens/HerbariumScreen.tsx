@@ -147,7 +147,7 @@ export function HerbariumScreen({ season, progress, onBack, onOpenMystery }: Her
         <button type="button" className="linkish" onClick={onBack}>
           ← Retour
         </button>
-        <p className="topbar__brand">La minute du papillon sonore</p>
+        <p className="topbar__brand">Minute papillon •°</p>
       </div>
 
       <div className="stack stack--loose">

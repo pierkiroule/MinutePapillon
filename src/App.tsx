@@ -153,7 +153,7 @@ export function App() {
     async (mystery: Mystery) => {
       const url = buildShareUrl(window.location.href, mystery.id);
       const outcome = await shareOrCopy({
-        title: 'La minute du papillon sonore',
+        title: 'Minute papillon •°',
         text: 'Un petit mystère sonore t’attend. Écoute, devine, puis découvre.',
         url,
       });

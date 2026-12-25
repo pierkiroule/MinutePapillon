@@ -47,7 +47,7 @@ export function HomeScreen({
 
       <div className="stack stack--loose">
         <header className="center stack" style={{ gap: '0.35rem' }}>
-          <p className="signature">Posons-nous sur ces ptits riens du quotidien !</p>
+          <p className="signature">En quête du merveilleux du quotidien.</p>
         </header>
 
         <p className="tagline center">

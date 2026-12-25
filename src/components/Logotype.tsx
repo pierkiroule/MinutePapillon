@@ -69,8 +69,9 @@ export function Logotype({ coloring = [], className }: LogotypeProps) {
   return (
     <div className={className ? `logotype ${className}` : 'logotype'}>
       <h1 className="logotype__title">
-        <span className="logotype__main">La minute</span>
-        <span className="logotype__sub">du papillon sonore</span>
+        <span className="logotype__main">Minute papillon</span>
+        <span className="logotype__sub" aria-hidden="true">•°</span>
+        <span className="sr-only">Minute papillon</span>
       </h1>
 
       <svg className="logotype__symbol" viewBox="85.7 32.1 188.6 175.5" aria-hidden="true" focusable="false">

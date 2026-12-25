@@ -291,10 +291,13 @@ body {
 }
 
 .logotype__sub {
-  font-size: clamp(0.82rem, 3.5vw, 0.98rem);
-  font-style: italic;
+  /* Le symbole •° fait partie du nom : il se pose comme un sceau, jamais comme un ornement. */
+  font-size: clamp(1.15rem, 4.6vw, 1.35rem);
+  font-style: normal;
   color: var(--ink-soft);
-  letter-spacing: 0.015em;
+  letter-spacing: 0.12em;
+  line-height: 1;
+  margin-top: 0.15rem;
 }
 
 .logotype__symbol {
@@ -818,7 +821,7 @@ input[type='range'] {
   position: fixed;
   left: 50%;
   /* Le message se pose en haut de l'écran : il ne recouvre jamais les actions. */
-  top: calc(0.75rem + env(safe-area-inset-top, 0px));
+  top: calc(4.4rem + env(safe-area-inset-top, 0px));
   bottom: auto;
   transform: translateX(-50%);
   pointer-events: none;
