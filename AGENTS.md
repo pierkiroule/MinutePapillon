@@ -8,7 +8,7 @@ hébergé sur GitHub Pages (`https://pierkiroule.github.io/MinutePapillon/`).
 ```bash
 npm install
 npm run dev      # http://localhost:5173/MinutePapillon/
-npm test         # vitest, 107 tests
+npm test         # vitest, 100 tests
 npm run build    # tsc -b + vite build + service worker versionné
 npm run preview  # sert dist/ sur /MinutePapillon/
 ```
@@ -19,6 +19,8 @@ Chromium pour les vérifications visuelles : `/usr/bin/chromium` avec `playwrigh
 ## Règles du produit
 
 - Aucun score, aucun chronomètre, aucune série, aucune pénalité, aucun échec.
+- Aucun calendrier : `drawMystery` tire au hasard parmi les sons encore inconnus,
+  autant de fois qu'on veut (`seasonStatus`, pas de statut « demain »).
 - Le son est un seuil, pas une devinette : après la reconnaissance viennent les
   trois mondes documentés (`resonanceQuestions`).
 - Aucune photographie, aucune reconnaissance d'image : les images sont des
@@ -36,8 +38,9 @@ Estampes : `node scripts/build-illustrations.mjs`.
 
 ## Pièges connus
 
-- `src/content/season-one.ts` est la saison 1 historique (7 sons, 2,5 Mo) encore
-  servie pour les liens partagés ; les tests s'en servent comme fixture.
+- Le catalogue ne contient qu'une saison (`resonances.json`, 25 sons Wikimedia).
+  Les anciens identifiants de la saison 1 n'existent plus : `?mystere=<id>`
+  inconnu retombe sur le jeu.
 - Les chemins d'images et d'audio passent par `src/lib/assets.ts` (base Vite).
 - Le service worker est régénéré au build : ne pas éditer `public/sw.js`.
 - `prefers-reduced-motion` doit rester respecté dans toute animation nouvelle.
