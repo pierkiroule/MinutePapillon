@@ -14,9 +14,10 @@
       "verifiedAt": "2026-12-24",
       "bytes": 193140,
       "duration": 12,
-      "lufs": -19.6,
-      "truePeak": 0.7,
-      "start": 24.36
+      "lufs": -19.93,
+      "truePeak": -1.23,
+      "start": 24.36,
+      "sha256": "2c92cd7c7b344d57"
     },
     "photo": {
       "file": "File:Pendulum clock MET 36167.jpg",
@@ -296,9 +297,10 @@
       "verifiedAt": "2026-12-24",
       "bytes": 193140,
       "duration": 12,
-      "lufs": -20.7,
-      "truePeak": -0.9,
-      "start": 16.32
+      "lufs": -18.58,
+      "truePeak": -1.58,
+      "start": 16.32,
+      "sha256": "222509a344fddc6a"
     },
     "photo": {
       "file": "File:Gravel road - Preview (Amal Kumar via Poly Haven).webp",
@@ -908,9 +910,10 @@
       "verifiedAt": "2026-12-24",
       "bytes": 193140,
       "duration": 12,
-      "lufs": -19.7,
-      "truePeak": -0.7,
-      "start": 26.72
+      "lufs": -19.54,
+      "truePeak": -1.45,
+      "start": 26.72,
+      "sha256": "d08c24f2b3478ba7"
     },
     "photo": {
       "file": "File:Coins MET sf25-10-20-365as2.jpg",
@@ -1049,9 +1052,10 @@
       "verifiedAt": "2026-12-25",
       "bytes": 193140,
       "duration": 12,
-      "lufs": -20.2,
-      "truePeak": -0.9,
-      "start": 0.4
+      "lufs": -18.95,
+      "truePeak": -2.16,
+      "start": 0.4,
+      "sha256": "b22fb8a5e341a867"
     },
     "photo": {
       "file": "File:Old wooden floor 01 ao 8k (PNG).png",
@@ -1085,20 +1089,23 @@
     "id": "porte-qui-se-referme",
     "status": "valide",
     "audio": {
-      "file": "File:Springlocked cellar door.ogg",
-      "author": "stephan",
-      "license": "Public domain",
-      "licenseUrl": "",
+      "file": "File:2024-09-16 Patrick Lalor Ladywell.opus",
+      "author": "A.-K. D.",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "Wikimedia Commons",
-      "page": "https://commons.wikimedia.org/wiki/File:Springlocked_cellar_door.ogg",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Springlocked_cellar_door.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "page": "https://commons.wikimedia.org/wiki/File:2024-09-16_Patrick_Lalor_Ladywell.opus",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/2024-09-16_Patrick_Lalor_Ladywell.opus?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "mime": "application/ogg",
       "verifiedAt": "2026-12-25",
       "bytes": 193140,
       "duration": 12,
-      "lufs": -19.3,
-      "truePeak": -0.8,
-      "start": 1.36
+      "lufs": -18.44,
+      "truePeak": -4.48,
+      "start": 1.36,
+      "sha256": "8def623a02dd290d",
+      "upgradedFrom": "Public domain",
+      "retrievedAt": "2026-12-25"
     },
     "photo": {
       "file": "File:Closed set of double doors at Chemnitz Main Station.jpg",
